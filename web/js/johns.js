@@ -26,6 +26,7 @@ export const JOHN = {
 
 export const DEFAULTS = {
   haveDogs: true, needLargeDogs: true, // John's pitbull + malamute
+  hideAffordable: true, // John earns too much to qualify for income-restricted housing
   workAddress: "", work: null, // {lat, lon, label}
   w: { commute: 1, parks: 1, space: 1, quality: 1, parking: 1, outdoor: 1, hood: 1 },
   movingCost: 3000,

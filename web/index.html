@@ -6,7 +6,7 @@
   <title>John's House — the truth about SF apartments</title>
   <meta name="description" content="Free building report cards for San Francisco rentals, built from public city data: complaints, violations, evictions, real reported rents, transit and flood risk." />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=9295a63b" />
+  <link rel="stylesheet" href="styles.css?v=f922d171" />
   <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -46,6 +46,7 @@
         <select name="pets" aria-label="Animals"><option value="">Any pet policy</option><option value="cats">🐈 Cats OK</option><option value="dogs">🐕 Dogs OK</option><option value="large">🐕 Large dogs OK</option><option value="known">Pet policy listed</option></select>
         <select name="src" aria-label="Source"><option value="all">All sources</option><option value="market">Market rate</option><option value="affordable">Affordable lotteries</option><option value="mine">Added by me</option></select>
         <select name="sort" aria-label="Sort"><option value="john">Best vs John's House</option><option value="value">Best value vs market</option><option value="grade">Best building</option><option value="cheapest">Cheapest</option><option value="newest">Newest</option></select>
+        <label class="cb"><input type="checkbox" name="hideAffordable" checked /> Hide income-restricted housing</label>
         <label class="cb"><input type="checkbox" name="better" /> Only better than John's</label>
         <label class="cb"><input type="checkbox" name="rc" /> Likely rent-controlled</label>
         <label class="cb"><input type="checkbox" name="saved" /> ★ Saved</label>
@@ -161,6 +162,6 @@
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script type="module" src="js/app.js?v=9295a63b"></script>
+  <script type="module" src="js/app.js?v=f922d171"></script>
 </body>
 </html>

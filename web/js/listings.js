@@ -1,8 +1,8 @@
 // Listings tab: graded listings from the nightly pipeline + listings the user
 // adds themselves (Craigslist bookmarklet or paste-any-listing).
-import { findAddress, soql, lit } from "./datasf.js?v=9295a63b";
-import { buildReport } from "./report.js?v=9295a63b";
-import { JOHN, compare, pctLabel, scoreColor, loadSettings, loadParks, renderTuner } from "./johns.js?v=9295a63b";
+import { findAddress, soql, lit } from "./datasf.js?v=f922d171";
+import { buildReport } from "./report.js?v=f922d171";
+import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=f922d171";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -38,6 +38,10 @@ export async function initListings(bench) {
   });
   renderJohnCard();
   $("#f-hood").innerHTML = `<option value="">Any neighborhood</option>` + hoods.map((h) => `<option>${esc(h)}</option>`).join("");
+  const ha = $("#listings-filters").hideAffordable;
+  ha.checked = SETTINGS.hideAffordable;
+  ha.addEventListener("change", () => { SETTINGS.hideAffordable = ha.checked; saveSettings(SETTINGS); if (ha.checked && $("#listings-filters").src.value === "affordable") $("#listings-filters").src.value = "all"; onSettingsChange(); });
+  $("#listings-filters").src.addEventListener("change", (e) => { if (e.target.value === "affordable" && ha.checked) { ha.checked = false; SETTINGS.hideAffordable = false; saveSettings(SETTINGS); onSettingsChange(); } });
   $("#listings-filters").addEventListener("input", renderListings);
   $("#listings-filters").addEventListener("change", renderListings);
   $("#toggle-map").addEventListener("click", () => { $("#listings-map").hidden = !$("#listings-map").hidden; renderListings(); });
@@ -48,7 +52,8 @@ export async function initListings(bench) {
 export function johnBuilding() { return DATA?.john_building; }
 
 export function allListings() {
-  return [...mine.get(), ...DATA.listings];
+  const L = [...mine.get(), ...DATA.listings];
+  return SETTINGS.hideAffordable ? L.filter((l) => !l.affordable) : L;
 }
 
 function filtered() {
