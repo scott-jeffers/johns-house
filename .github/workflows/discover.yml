@@ -19,7 +19,7 @@ jobs:
         run: |
           git config user.name "johns-house-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add pipeline/listings/discovered.json
+          git add pipeline/listings/discovered.json pipeline/listings/other_platforms.json
           git diff --cached --quiet || git commit -m "data: discovered SF property managers $(date -u +%F)"
           git pull --rebase
           git push

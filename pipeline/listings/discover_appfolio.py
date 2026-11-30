@@ -31,7 +31,7 @@ import urllib.robotparser  # noqa: E402
 
 OUT = Path(__file__).parent / "discovered.json"
 CC = "https://index.commoncrawl.org"
-N_CRAWLS = 4
+N_CRAWLS = 200  # every crawl back to 2013: each one only catches ~100 AppFolio hosts
 HOST_RE = re.compile(r"^https?://([a-z0-9-]+)\.appfolio\.com/", re.I)
 SKIP = {"www", "help", "status", "engineering", "investors", "blog", "careers", "learn", "go", "info", "app", "api", "images", "listings"}
 
@@ -52,7 +52,7 @@ def cc_get(url: str, tries: int = 6) -> str:
 
 
 def subdomains_from_common_crawl() -> set[str]:
-    crawls = json.loads(cc_get(f"{CC}/collinfo.json") or "[]")[:N_CRAWLS]
+    crawls = [c for c in json.loads(cc_get(f"{CC}/collinfo.json") or "[]") if c["id"] >= "CC-MAIN-2013"][:N_CRAWLS]
     subs: set[str] = set()
     for c in crawls:
         api = c["cdx-api"]
@@ -74,9 +74,36 @@ def subdomains_from_common_crawl() -> set[str]:
                     continue
                 if m and m.group(1).lower() not in SKIP:
                     subs.add(m.group(1).lower())
-            time.sleep(1)  # be gentle with Common Crawl too
+            time.sleep(0.5)  # be gentle with Common Crawl too
         print(f"  {c['id']}: +{len(subs) - before} subdomains (total {len(subs)})", file=sys.stderr)
     return subs
+
+
+OTHER_PLATFORMS = {  # recorded for evaluation; not crawled yet
+    "buildium": ("*.managebuilding.com", "~url:.*(?i)rentals.*", re.compile(r"^https?://([a-z0-9-]+)\.managebuilding\.com/", re.I)),
+    "rentvine": ("*.rentvine.com", "~url:.*(?i)listing.*", re.compile(r"^https?://([a-z0-9-]+)\.rentvine\.com/", re.I)),
+}
+
+
+def other_platform_hosts(n_crawls: int = 6) -> dict:
+    crawls = json.loads(cc_get(f"{CC}/collinfo.json") or "[]")[:n_crawls]
+    out = {}
+    for name, (pattern, flt, rx) in OTHER_PLATFORMS.items():
+        hosts, sample = set(), {}
+        for c in crawls:
+            q = {"url": pattern, "output": "json", "fl": "url", "filter": flt, "limit": "5000"}
+            for line in cc_get(f"{c['cdx-api']}?{urllib.parse.urlencode(q)}").splitlines():
+                try:
+                    u = json.loads(line)["url"]
+                except Exception:
+                    continue
+                m = rx.match(u)
+                if m:
+                    hosts.add(m.group(1).lower()); sample.setdefault(m.group(1).lower(), u)
+            time.sleep(0.5)
+        out[name] = {"hosts": len(hosts), "sample_urls": sorted(sample.values())[:40]}
+        print(f"  {name}: {len(hosts)} hosts", file=sys.stderr)
+    return out
 
 
 def probe(sub: str) -> dict | None:
@@ -126,6 +153,10 @@ def main() -> int:
     cutoff = (dt.date.today() - dt.timedelta(days=365)).isoformat()
     managers = sorted((m for m in known.values() if m.get("last_seen_sf", "") >= cutoff), key=lambda m: m["subdomain"])
     OUT.write_text(json.dumps({"updated": dt.date.today().isoformat(), "probed": len(subs), "appfolio": managers}, indent=1))
+    try:
+        (Path(__file__).parent / "other_platforms.json").write_text(json.dumps(other_platform_hosts(), indent=1))
+    except Exception as e:
+        print(f"other platforms survey failed: {e}", file=sys.stderr)
     print(f"wrote {OUT}: {len(managers)} SF managers ({len(found)} with SF listings today)", file=sys.stderr)
     return 0
 
