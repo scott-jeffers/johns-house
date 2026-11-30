@@ -8,6 +8,7 @@
     { "subdomain": "gordon", "name": "Gordon Property Management" },
     { "subdomain": "luminor", "name": "Luminor" },
     { "subdomain": "vestaassetmgmt", "name": "Vesta Asset Management" },
-    { "subdomain": "fadcal", "name": "FADCAL" }
+    { "subdomain": "fadcal", "name": "FADCAL" },
+    { "subdomain": "amore", "name": "Amore Property Management" }
   ]
 }

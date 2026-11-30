@@ -84,7 +84,7 @@ const BUILDERS = {
       const b = l.building; if (!b?.lat) continue;
       Lf.circleMarker([b.lat, b.lon], { radius: 9, color: "#fff", weight: 2, fillColor: GRADE_COLORS[b.grade] || "#888", fillOpacity: 0.95 })
         .bindTooltip(`${money(l.rent)} · ${esc(l.beds_label || "")}`, { direction: "top" })
-        .bindPopup(`<div class="pop"><span class="grade ${b.grade} xs">${b.grade}</span> <b>${money(l.rent)}</b> · ${esc(l.beds_label || "")}${l.affordable ? " · affordable lottery" : ""}<br>${esc(l.title || "")}<br><span class="muted">${esc(title(b.address))} · ${esc(b.nhood || "")}</span>${l.vs_market != null && !l.affordable ? `<br>${l.vs_market <= 0 ? `${-l.vs_market}% below` : `${l.vs_market}% above`} what new tenants pay nearby` : ""}<br><a href="#/r/${encodeURIComponent(title(b.address))}">Building report</a>${l.url ? ` · <a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">Listing ↗</a>` : ""}</div>`)
+        .bindPopup(`<div class="pop"><span class="grade ${b.grade} xs">${b.grade}</span> <b>${money(l.rent)}</b> · ${esc(l.beds_label || "")}${l.affordable ? " · affordable lottery" : ""}${l.pet_flags?.large_dogs ? " · 🐕 large dogs OK" : l.pet_flags?.dogs ? " · 🐕 dogs OK" : l.pet_flags?.cats ? " · 🐈 cats OK" : ""}<br>${esc(l.title || "")}<br><span class="muted">${esc(title(b.address))} · ${esc(b.nhood || "")}</span>${l.vs_market != null && !l.affordable ? `<br>${l.vs_market <= 0 ? `${-l.vs_market}% below` : `${l.vs_market}% above`} what new tenants pay nearby` : ""}<br><a href="#/r/${encodeURIComponent(title(b.address))}">Building report</a>${l.url ? ` · <a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">Listing ↗</a>` : ""}</div>`)
         .addTo(g);
     }
     return g;

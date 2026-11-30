@@ -40,7 +40,7 @@ export function allListings() {
 function filtered() {
   const f = $("#listings-filters");
   const beds = f.beds.value, max = parseFloat(f.max.value) || Infinity, hood = f.hood.value;
-  const minGrade = f.grade.value, src = f.src.value, rc = f.rc.checked, onlySaved = f.saved.checked;
+  const minGrade = f.grade.value, src = f.src.value, rc = f.rc.checked, onlySaved = f.saved.checked, pets = f.pets.value;
   const savedSet = saved.get();
   let L = allListings().filter((l) => {
     if (beds && l.beds_label !== beds) return false;
@@ -52,6 +52,11 @@ function filtered() {
     if (src === "mine" && !l.mine) return false;
     if (rc && !l.building?.rentControlLikely) return false;
     if (onlySaved && !savedSet.has(l.id)) return false;
+    const p = l.pet_flags;
+    if (pets === "cats" && !p?.cats) return false;
+    if (pets === "dogs" && !p?.dogs) return false;
+    if (pets === "large" && !p?.large_dogs) return false;
+    if (pets === "known" && !p) return false;
     return true;
   });
   const by = {
@@ -71,6 +76,7 @@ function card(l, savedSet) {
   if (l.mine) chips.push(chip("", l.source_name || "Added by you"));
   if (l.affordable) chips.push(chip("good", `Affordable lottery${l.ami_max ? ` · up to ${l.ami_max}% AMI` : ""}`));
   if (l.vs_market != null && !l.affordable) chips.push(l.vs_market <= -10 ? chip("good", `${-l.vs_market}% below market`) : l.vs_market >= 15 ? chip("warn", `${l.vs_market}% above market`) : chip("", "Market rate"));
+  chips.push(...petChips(l.pet_flags));
   if (g?.rentControlLikely) chips.push(chip("good", "Likely rent-controlled"));
   if (l.price_drop) chips.push(chip("good", `Price cut ${money(l.price_drop)}`));
   if (l.days_listed != null && !l.mine) chips.push(chip("", l.days_listed <= 1 ? "New today" : `Listed ${l.days_listed} days`));
@@ -105,6 +111,8 @@ export function renderListings() {
   if (!DATA) return;
   const list = filtered(), savedSet = saved.get();
   $("#listings-count").textContent = `${list.length} of ${allListings().length} listings · updated ${DATA.updated}`;
+  const pv = $("#listings-filters").pets.value;
+  $("#pets-note").hidden = !pv;
   $("#listings-out").innerHTML = list.length ? list.map((l) => card(l, savedSet)).join("") : `<p class="muted">No listings match. Try loosening the filters.</p>`;
   $("#listings-out").querySelectorAll("[data-star]").forEach((b) => b.addEventListener("click", () => { b.textContent = saved.toggle(b.dataset.star) ? "★" : "☆"; }));
   $("#listings-out").querySelectorAll("[data-rm]").forEach((b) => b.addEventListener("click", () => { mine.set(mine.get().filter((x) => x.id !== b.dataset.rm)); renderListings(); }));
@@ -127,6 +135,33 @@ function drawMap(list) {
       .bindPopup(`<b>${money(l.rent)} · ${esc(l.beds_label || "")}</b><br>${esc(title(g.address))}<br>Grade ${g.grade}${l.url ? `<br><a href="${esc(l.url)}" target="_blank" rel="noopener">View listing ↗</a>` : ""}`);
   }
   setTimeout(() => map.invalidateSize(), 50);
+}
+
+// ---------------- pets ----------------
+export function parsePets(text) {
+  if (!text) return null;
+  const t = String(text).toLowerCase();
+  if (/\bno pets\b|pets not allowed|no animals/.test(t)) return { cats: false, dogs: false, large_dogs: false };
+  const out = { cats: null, dogs: null, large_dogs: null };
+  if (/cats? not allowed|no cats/.test(t)) out.cats = false;
+  else if (/cats? (allowed|ok|are ok|welcome)|cat[- ]friendly/.test(t)) out.cats = true;
+  if (/dogs? not allowed|no dogs/.test(t)) out.dogs = out.large_dogs = false;
+  else if (/small dogs? (allowed|ok|only)/.test(t) && !/(large|big) dogs? (allowed|ok)/.test(t)) { out.dogs = true; out.large_dogs = false; }
+  else if (/(large |big )?dogs? (allowed|ok|are ok|welcome)|dog[- ]friendly/.test(t)) { out.dogs = true; out.large_dogs = /(large|big) dogs?|dogs allowed/.test(t) ? true : null; }
+  if (/pet[- ]friendly|pets (allowed|ok|welcome)/.test(t)) { if (out.cats === null) out.cats = true; if (out.dogs === null) out.dogs = true; }
+  return Object.values(out).some((v) => v !== null) ? out : null;
+}
+
+function petChips(p) {
+  if (!p) return [];
+  if (p.cats === false && p.dogs === false) return [chip("bad", "No pets")];
+  const c = [];
+  if (p.cats) c.push(chip("good", "🐈 Cats OK"));
+  if (p.large_dogs) c.push(chip("good", "🐕 Large dogs OK"));
+  else if (p.dogs && p.large_dogs === false) c.push(chip("warn", "🐕 Small dogs only"));
+  else if (p.dogs) c.push(chip("good", "🐕 Dogs OK"));
+  else if (p.dogs === false) c.push(chip("bad", "No dogs"));
+  return c;
 }
 
 // ---------------- adding listings (Craigslist & anything else) ----------------
@@ -173,8 +208,9 @@ export async function addListing(input) {
   if (!hit) scamFlags.push("Address not found in the city registry");
   if (b && rent && rent < b.p25 * 0.7) scamFlags.push("Rent far below what new tenants pay nearby");
   const src = input.src === "craigslist" || /craigslist\.org/.test(input.url || p.url || "") ? "Craigslist" : "Added by you";
+  const pet_flags = parsePets([input.attrs, input.title, input.housing, input.text].filter(Boolean).join(" \n "));
   const item = {
-    id: "mine:" + (input.url || p.url || address) , mine: true, source: "mine", source_name: src,
+    id: "mine:" + (input.url || p.url || address) , mine: true, pet_flags, source: "mine", source_name: src,
     url: input.url || p.url, title: input.title || "", address_full: approx ? `Near ${title(address)} (approx.)` : title(address),
     rent, beds, beds_label: key, baths: p.baths, sqft: p.sqft,
     market_median: b?.median ?? null, vs_market: b && rent ? Math.round(((rent - b.median) / b.median) * 100) : null,
@@ -186,7 +222,7 @@ export async function addListing(input) {
 
 function bookmarkletCode() {
   const base = location.href.split("#")[0];
-  const js = `(()=>{const q=s=>document.querySelector(s),t=s=>((q(s)||{}).textContent||'').trim(),m=q('#map');const d={src:'craigslist',url:location.href.split('?')[0],title:t('#titletextonly')||document.title,price:t('.price'),housing:t('.housing'),address:t('.mapaddress'),lat:m&&m.dataset.latitude,lon:m&&m.dataset.longitude,text:t('#postingbody').slice(0,800)};window.open(${JSON.stringify(base)}+'#/add/'+encodeURIComponent(JSON.stringify(d)))})()`;
+  const js = `(()=>{const q=s=>document.querySelector(s),t=s=>((q(s)||{}).textContent||'').trim(),m=q('#map');const d={src:'craigslist',url:location.href.split('?')[0],title:t('#titletextonly')||document.title,price:t('.price'),housing:t('.housing'),address:t('.mapaddress'),lat:m&&m.dataset.latitude,lon:m&&m.dataset.longitude,text:t('#postingbody').slice(0,800),attrs:[...document.querySelectorAll('.attrgroup span,.attrgroup .attr,.attrgroup .valu')].map(e=>e.textContent.trim()).join(' | ').slice(0,400)};window.open(${JSON.stringify(base)}+'#/add/'+encodeURIComponent(JSON.stringify(d)))})()`;
   return "javascript:" + encodeURIComponent(js);
 }
 

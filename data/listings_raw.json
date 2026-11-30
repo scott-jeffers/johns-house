@@ -16,6 +16,7 @@
    "sqft": 503,
    "available": "Apply by 2026-12-09",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 70.0,
    "units_available": 4.0,
@@ -42,6 +43,7 @@
    "sqft": 769,
    "available": "Apply by 2026-12-09",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 70.0,
    "units_available": 11.0,
@@ -68,6 +70,7 @@
    "sqft": 1022,
    "available": "Apply by 2026-12-09",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 70.0,
    "units_available": 6.0,
@@ -94,6 +97,7 @@
    "sqft": 450,
    "available": "Apply by 2026-12-04",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 120.0,
    "units_available": 34.0,
@@ -120,6 +124,7 @@
    "sqft": 610,
    "available": "Apply by 2026-12-04",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 120.0,
    "units_available": 3.0,
@@ -146,6 +151,7 @@
    "sqft": 646,
    "available": "Apply by 2026-12-02",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 60.0,
    "units_available": 0.0,
@@ -172,6 +178,7 @@
    "sqft": 695,
    "available": "Apply by 2026-12-02",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 60.0,
    "units_available": 1.0,
@@ -198,6 +205,7 @@
    "sqft": 893,
    "available": "Apply by 2026-12-02",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 60.0,
    "units_available": 1.0,
@@ -224,6 +232,7 @@
    "sqft": 1204,
    "available": "Apply by 2026-12-02",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 60.0,
    "units_available": 0.0,
@@ -250,6 +259,7 @@
    "sqft": 405,
    "available": "Apply by 2026-11-20",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 64.0,
    "units_available": 15.0,
@@ -276,6 +286,7 @@
    "sqft": 545,
    "available": "Apply by 2026-11-20",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 64.0,
    "units_available": 10.0,
@@ -302,6 +313,7 @@
    "sqft": 738,
    "available": "Apply by 2026-11-20",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 77.0,
    "units_available": 14.0,
@@ -328,6 +340,7 @@
    "sqft": 1048,
    "available": "Apply by 2026-11-20",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 80.0,
    "units_available": 18.0,
@@ -354,6 +367,7 @@
    "sqft": 365,
    "available": "Apply by 2026-11-14",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 130.0,
    "units_available": 1.0,
@@ -380,6 +394,7 @@
    "sqft": 450,
    "available": "Apply by 2026-11-14",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 130.0,
    "units_available": 0.0,
@@ -406,6 +421,7 @@
    "sqft": 700,
    "available": "Apply by 2026-11-14",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 130.0,
    "units_available": 2.0,
@@ -432,6 +448,7 @@
    "sqft": 900,
    "available": "Apply by 2026-11-14",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 130.0,
    "units_available": 1.0,
@@ -458,6 +475,7 @@
    "sqft": 516,
    "available": "Apply by 2026-10-23",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 60.0,
    "units_available": 6.0,
@@ -484,6 +502,7 @@
    "sqft": 740,
    "available": "Apply by 2026-10-23",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 60.0,
    "units_available": 15.0,
@@ -510,6 +529,7 @@
    "sqft": 1002,
    "available": "Apply by 2026-10-23",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 60.0,
    "units_available": 2.0,
@@ -536,6 +556,7 @@
    "sqft": 450,
    "available": "Apply by 2026-09-19",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 80.0,
    "units_available": 0.0,
@@ -562,6 +583,7 @@
    "sqft": 722,
    "available": "Apply by 2026-09-19",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 100.0,
    "units_available": 0.0,
@@ -588,6 +610,7 @@
    "sqft": 1227,
    "available": "Apply by 2026-09-19",
    "pets": null,
+   "pet_flags": null,
    "affordable": true,
    "ami_max": 100.0,
    "units_available": 0.0,
@@ -611,7 +634,12 @@
    "baths": 3.0,
    "sqft": null,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -633,7 +661,12 @@
    "baths": 1.0,
    "sqft": 832,
    "available": "12/4/26",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -656,6 +689,7 @@
    "sqft": 1500,
    "available": "12/1/26",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -677,7 +711,12 @@
    "baths": 1.0,
    "sqft": null,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -699,7 +738,12 @@
    "baths": 2.0,
    "sqft": 1250,
    "available": "12/1/26",
-   "pets": "",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -721,7 +765,12 @@
    "baths": 3.5,
    "sqft": 2050,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -744,6 +793,7 @@
    "sqft": 1088,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -766,6 +816,7 @@
    "sqft": 580,
    "available": "1/12/27",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -787,7 +838,12 @@
    "baths": 1.0,
    "sqft": 597,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -810,6 +866,7 @@
    "sqft": 1250,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -831,7 +888,12 @@
    "baths": 1.0,
    "sqft": 750,
    "available": "12/5/26",
-   "pets": "",
+   "pets": "Cats allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": null,
+    "large_dogs": null
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -854,6 +916,7 @@
    "sqft": 2226,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -876,6 +939,7 @@
    "sqft": 1694,
    "available": "12/1/26",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -898,6 +962,7 @@
    "sqft": 2000,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -920,6 +985,7 @@
    "sqft": 400,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -942,6 +1008,7 @@
    "sqft": null,
    "available": "12/1/26",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -963,7 +1030,12 @@
    "baths": 2.0,
    "sqft": 1000,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -985,7 +1057,12 @@
    "baths": 1.0,
    "sqft": 390,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1007,7 +1084,12 @@
    "baths": 2.0,
    "sqft": 965,
    "available": "12/1/26",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1029,7 +1111,12 @@
    "baths": 2.0,
    "sqft": 950,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1051,7 +1138,12 @@
    "baths": 1.0,
    "sqft": 390,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": []
@@ -1068,7 +1160,12 @@
    "baths": 2.0,
    "sqft": 1450,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1090,7 +1187,12 @@
    "baths": 1.5,
    "sqft": 1800,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1112,7 +1214,12 @@
    "baths": 2.0,
    "sqft": 1366,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1134,7 +1241,12 @@
    "baths": 1.0,
    "sqft": null,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1156,7 +1268,12 @@
    "baths": 1.0,
    "sqft": null,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1178,7 +1295,12 @@
    "baths": 1.0,
    "sqft": null,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1200,7 +1322,12 @@
    "baths": 1.0,
    "sqft": 927,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1222,7 +1349,12 @@
    "baths": 1.0,
    "sqft": 850,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1244,7 +1376,12 @@
    "baths": 1.0,
    "sqft": 931,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": null,
+    "large_dogs": null
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1267,6 +1404,7 @@
    "sqft": 832,
    "available": null,
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1289,6 +1427,7 @@
    "sqft": 2000,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1310,7 +1449,12 @@
    "baths": 1.0,
    "sqft": 866,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1332,7 +1476,12 @@
    "baths": 2.0,
    "sqft": null,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1354,7 +1503,12 @@
    "baths": 1.0,
    "sqft": 1461,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1376,7 +1530,12 @@
    "baths": 1.0,
    "sqft": 844,
    "available": "NOW",
-   "pets": "",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1399,6 +1558,7 @@
    "sqft": 592,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
@@ -1421,12 +1581,86 @@
    "sqft": 396,
    "available": "NOW",
    "pets": null,
+   "pet_flags": null,
    "affordable": false,
    "first_seen": "2026-11-29",
    "price_history": [
     [
      "2026-11-29",
      3500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amore:0f9c2426-769d-459b-9205-7579abc36de5",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/0f9c2426-769d-459b-9205-7579abc36de5",
+   "title": "Spacious Pacific Heights Top Floor 1 Bedroom w/ City Views!",
+   "address_full": "3057 Sacramento Street #18, San Francisco, CA 94115",
+   "rent": 3800,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 813,
+   "available": "12/1/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amore:935d4833-5a12-44d5-bb4c-a7d6cf0e7252",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/935d4833-5a12-44d5-bb4c-a7d6cf0e7252",
+   "title": "Not vacant, roommate replacement only",
+   "address_full": "1165 Francisco Street #1, San Francisco, CA 94109",
+   "rent": 4800,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1188,
+   "available": null,
+   "pets": null,
+   "pet_flags": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     4800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amore:2a043ad3-c8c6-4a0c-a3ef-21604bc1b817",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/2a043ad3-c8c6-4a0c-a3ef-21604bc1b817",
+   "title": "Not vacant, roommate replacement only",
+   "address_full": "1165 Francisco Street #4, San Francisco, CA 94109",
+   "rent": 3800,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 972,
+   "available": null,
+   "pets": null,
+   "pet_flags": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3800
     ]
    ]
   }

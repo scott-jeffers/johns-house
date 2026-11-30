@@ -41,11 +41,13 @@
         <input name="max" type="number" step="100" min="0" placeholder="Max rent" aria-label="Max rent" />
         <select name="hood" id="f-hood" aria-label="Neighborhood"></select>
         <select name="grade" aria-label="Minimum building grade"><option value="">Any grade</option><option value="A">A only</option><option value="B">B or better</option><option value="C">C or better</option></select>
+        <select name="pets" aria-label="Animals"><option value="">Any pet policy</option><option value="cats">🐈 Cats OK</option><option value="dogs">🐕 Dogs OK</option><option value="large">🐕 Large dogs OK</option><option value="known">Pet policy listed</option></select>
         <select name="src" aria-label="Source"><option value="all">All sources</option><option value="market">Market rate</option><option value="affordable">Affordable lotteries</option><option value="mine">Added by me</option></select>
         <select name="sort" aria-label="Sort"><option value="value">Best value vs market</option><option value="grade">Best building</option><option value="cheapest">Cheapest</option><option value="newest">Newest</option></select>
         <label class="cb"><input type="checkbox" name="rc" /> Likely rent-controlled</label>
         <label class="cb"><input type="checkbox" name="saved" /> ★ Saved</label>
       </form>
+      <p id="pets-note" class="muted small" hidden>🐾 Showing only listings whose pet policy says so; listings that don't mention pets are hidden. Always ask about breed and weight limits: many buildings and insurers restrict breeds like pit bulls and malamutes.</p>
       <div class="row-between"><span id="listings-count" class="muted"></span><button id="toggle-map" class="btn small ghost" type="button">Map</button></div>
       <div id="listings-map" hidden></div>
       <details id="add-panel" class="card add-panel">

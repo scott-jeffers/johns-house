@@ -24,18 +24,34 @@ import html
 import json
 import re
 import sys
+import threading
 import time
 import urllib.request
 import urllib.robotparser
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 UA = "JohnsHouseBot/0.2 (+https://github.com/scott-jeffers/johns-house; free renter tool)"
 TODAY = dt.date.today().isoformat()
-MIN_DELAY = 10  # seconds between requests to AppFolio, per their Crawl-delay
+MIN_DELAY = 10  # Crawl-delay AppFolio asks for, per host (we make 2 requests per host per run)
+GLOBAL_RPS = 2.0  # never more than ~2 requests/second across all of AppFolio
+SF_ZIP = re.compile(r"\bCA\s*941\d\d\b")  # 941xx zips are the City of San Francisco only
+
+_lock = threading.Lock()
+_last = [0.0]
+
+
+def throttle() -> None:
+    with _lock:
+        wait = _last[0] + 1 / GLOBAL_RPS - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last[0] = time.time()
 
 
 def get(url: str, timeout: int = 60) -> str:
+    throttle()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", errors="replace")
@@ -63,6 +79,32 @@ def parse_bed_bath(s: str) -> tuple[float | None, float | None]:
     return beds, baths
 
 
+# ---------------- pets ----------------
+def parse_pets(text: str | None) -> dict | None:
+    """Turn 'Cats allowed, Small dogs allowed' / 'cats are OK - purrr' / 'No pets' into flags."""
+    if not text:
+        return None
+    t = text.lower()
+    out = {"cats": None, "dogs": None, "large_dogs": None}
+    if re.search(r"\bno pets\b|pets not allowed|no animals", t):
+        return {"cats": False, "dogs": False, "large_dogs": False}
+    if re.search(r"cats? not allowed|no cats", t):
+        out["cats"] = False
+    elif re.search(r"cats? (allowed|ok|are ok|welcome)|cat[- ]friendly", t):
+        out["cats"] = True
+    if re.search(r"dogs? not allowed|no dogs", t):
+        out["dogs"] = out["large_dogs"] = False
+    elif re.search(r"small dogs? (allowed|ok|only)", t) and not re.search(r"(large|big) dogs? (allowed|ok)", t):
+        out["dogs"], out["large_dogs"] = True, False
+    elif re.search(r"(large |big )?dogs? (allowed|ok|are ok|welcome)|dog[- ]friendly", t):
+        out["dogs"] = True
+        out["large_dogs"] = True if re.search(r"(large|big) dogs?|dogs allowed", t) else None
+    if re.search(r"pet[- ]friendly|pets (allowed|ok|welcome)", t):
+        out["cats"] = True if out["cats"] is None else out["cats"]
+        out["dogs"] = True if out["dogs"] is None else out["dogs"]
+    return out if any(v is not None for v in out.values()) else None
+
+
 # ---------------- AppFolio ----------------
 def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
     out = []
@@ -79,10 +121,12 @@ def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
         title = re.search(r'js-listing-title">\s*<a[^>]*>(.*?)</a>', c, re.S)
         beds, baths = parse_bed_bath(facts.get("bed / bath", ""))
         sqft = re.sub(r"[^\d.]", "", facts.get("square feet", "")) or None
-        pets = re.search(r'js-listing-pet-policy">(.*?)<', c, re.S)
+        pets = re.search(r'js-listing-pet-policy">.*?Pet Policy:\s*</span>\s*([^<]+)', c, re.S)
+        desc = re.search(r'js-listing-description">(.*?)</p>', c, re.S)
+        pet_text = text(pets.group(1)) if pets else None
         full_addr = text(addr.group(1))
-        # City of SF only (not South San Francisco), residential only (has a bed/bath line)
-        if not re.search(r"(^|,)\s*San Francisco,\s*CA", full_addr, re.I) or beds is None:
+        # City of SF only (941xx zip), residential only (has a bed/bath line)
+        if not SF_ZIP.search(full_addr) or beds is None:
             continue
         out.append({
             "id": f"appfolio:{sub}:{href.group(2)}",
@@ -96,37 +140,45 @@ def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
             "baths": baths,
             "sqft": round(float(sqft)) if sqft else None,
             "available": facts.get("available"),
-            "pets": text(pets.group(1)).replace("Pet Policy:", "").strip() if pets else None,
+            "pets": pet_text,
+            # pet flags: from the structured policy if present, else from the title/description
+            "pet_flags": parse_pets(pet_text) or parse_pets((text(title.group(1)) if title else "") + " " + (text(desc.group(1)) if desc else "")),
             "affordable": False,
         })
     return out
 
 
+def fetch_one_appfolio(s: dict) -> list[dict]:
+    sub, name = s["subdomain"], s.get("name") or s["subdomain"]
+    base = f"https://{sub}.appfolio.com"
+    url = f"{base}/listings/listings"
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        rp.parse(get(f"{base}/robots.txt").splitlines())
+    except Exception as e:  # can't read robots -> don't crawl
+        print(f"  {sub}: robots.txt unreadable ({e}); skipping", file=sys.stderr)
+        return []
+    if not rp.can_fetch(UA, url):
+        print(f"  {sub}: disallowed by robots.txt; skipping", file=sys.stderr)
+        return []
+    time.sleep(max(MIN_DELAY, rp.crawl_delay(UA) or 0))  # honor per-host Crawl-delay
+    try:
+        got = parse_appfolio(get(url), sub, name)
+        print(f"  {sub}: {len(got)} SF listings", file=sys.stderr)
+        return got
+    except Exception as e:
+        print(f"  {sub}: failed ({e})", file=sys.stderr)
+        return []
+
+
 def fetch_appfolio(sources: list[dict]) -> list[dict]:
-    listings = []
-    for i, s in enumerate(sources):
-        sub, name = s["subdomain"], s["name"]
-        base = f"https://{sub}.appfolio.com"
-        url = f"{base}/listings/listings"
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            rp.parse(get(f"{base}/robots.txt").splitlines())
-        except Exception as e:  # can't read robots -> don't crawl
-            print(f"  {sub}: robots.txt unreadable ({e}); skipping", file=sys.stderr)
-            continue
-        if not rp.can_fetch(UA, url):
-            print(f"  {sub}: disallowed by robots.txt; skipping", file=sys.stderr)
-            continue
-        delay = max(MIN_DELAY, rp.crawl_delay(UA) or 0)
-        if i:
-            time.sleep(delay)
-        try:
-            got = parse_appfolio(get(url), sub, name)
-            print(f"  {sub}: {len(got)} SF listings", file=sys.stderr)
-            listings += got
-        except Exception as e:
-            print(f"  {sub}: failed ({e})", file=sys.stderr)
-    return listings
+    seen, uniq = set(), []
+    for s in sources:
+        if s["subdomain"] not in seen:
+            seen.add(s["subdomain"]); uniq.append(s)
+    with ThreadPoolExecutor(max_workers=12) as pool:  # parallel across hosts; global throttle keeps it gentle
+        results = list(pool.map(fetch_one_appfolio, uniq))
+    return [l for r in results for l in r]
 
 
 # ---------------- DAHLIA (affordable) ----------------
@@ -159,6 +211,7 @@ def fetch_dahlia() -> list[dict]:
                 "sqft": u.get("minSquareFt"),
                 "available": f"Apply by {x['Application_Due_Date'][:10]}" if x.get("Application_Due_Date") else None,
                 "pets": None,
+                "pet_flags": None,
                 "affordable": True,
                 "ami_max": u.get("maxQualifyingAMI"),
                 "units_available": u.get("availability"),
@@ -186,15 +239,19 @@ def update_state(listings: list[dict]) -> None:
 
 
 def main() -> int:
-    sources = json.loads((Path(__file__).parent / "sources.json").read_text())
+    here = Path(__file__).parent
+    sources = json.loads((here / "sources.json").read_text())["appfolio"]
+    disc = here / "discovered.json"
+    if disc.exists():  # managers found by discover_appfolio.py
+        sources += json.loads(disc.read_text())["appfolio"]
     listings: list[dict] = []
     print("DAHLIA…", file=sys.stderr)
     try:
         listings += fetch_dahlia()
     except Exception as e:
         print(f"  dahlia failed: {e}", file=sys.stderr)
-    print("AppFolio property managers…", file=sys.stderr)
-    listings += fetch_appfolio(sources["appfolio"])
+    print(f"AppFolio property managers ({len(sources)})…", file=sys.stderr)
+    listings += fetch_appfolio(sources)
     update_state(listings)
     out = ROOT / "data" / "listings_raw.json"
     out.write_text(json.dumps({"fetched": TODAY, "listings": listings}, indent=1))

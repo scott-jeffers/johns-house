@@ -1,0 +1,25 @@
+name: Discover property managers
+# Finds every AppFolio property manager with San Francisco listings (via the
+# Common Crawl index), then commits pipeline/listings/discovered.json.
+on:
+  schedule: [{ cron: "41 9 * * 1" }]   # weekly, Monday ~2am Pacific
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python -u pipeline/listings/discover_appfolio.py
+      - name: Commit if changed
+        run: |
+          git config user.name "johns-house-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add pipeline/listings/discovered.json
+          git diff --cached --quiet || git commit -m "data: discovered SF property managers $(date -u +%F)"
+          git pull --rebase
+          git push

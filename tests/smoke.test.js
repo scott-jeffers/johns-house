@@ -3,7 +3,10 @@
 import { findAddress, normalizeAddress } from "../web/js/datasf.js";
 import { buildReport } from "../web/js/report.js";
 import assert from "node:assert/strict";
-import { parseListingText } from "../web/js/listings.js";
+import { parseListingText, parsePets } from "../web/js/listings.js";
+assert.deepEqual(parsePets("Cats allowed, Small dogs allowed"), { cats: true, dogs: true, large_dogs: false });
+assert.deepEqual(parsePets("cats are OK - purrr | dogs are OK - wooof"), { cats: true, dogs: true, large_dogs: null });
+assert.equal(parsePets("Sunny 1BR"), null);
 
 const pl = parseListingText("$3,100 / 2br - 900ft2 - Bright flat\nAddress: 1340 9th Ave\nhttps://sfbay.craigslist.org/sfc/apa/d/x/1.html");
 assert.deepEqual([pl.rent, pl.beds, pl.sqft, pl.address, pl.url], [3100, 2, 900, "1340 9th Ave", "https://sfbay.craigslist.org/sfc/apa/d/x/1.html"]);
