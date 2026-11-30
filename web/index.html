@@ -6,7 +6,7 @@
   <title>John's House — the truth about SF apartments</title>
   <meta name="description" content="Free building report cards for San Francisco rentals, built from public city data: complaints, violations, evictions, real reported rents, transit and flood risk." />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=ed939bb8" />
+  <link rel="stylesheet" href="styles.css?v=baa626e7" />
   <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -15,6 +15,7 @@
       <a class="brand" href="./"><img src="img/logo.svg" alt="" width="28" height="28" /> John's House</a>
       <nav>
         <button data-tab="listings" class="tab active">Listings</button>
+        <button data-tab="compare" class="tab">Compare deals</button>
         <button data-tab="map" class="tab">Map</button>
         <button data-tab="report" class="tab">Building report</button>
         <button data-tab="cost" class="tab">True cost</button>
@@ -66,6 +67,21 @@
       </details>
       <div id="listings-out" class="listings-grid"></div>
       <p class="muted small">Sources: <a href="https://housing.sfgov.org/">DAHLIA</a> (the city's affordable housing portal) and the public listing pages of SF property managers, refreshed nightly. We link to the original listing and don't copy photos or descriptions.</p>
+    </section>
+
+    <!-- COMPARE -->
+    <section id="tab-compare" class="panel">
+      <h2>Who has the better deal?</h2>
+      <p class="muted">No listing needed. Enter your place and your friends' places (neighborhood, bedrooms, baths, rent) and see how each stacks up against John's House and against what new tenants pay in that neighborhood.</p>
+      <div id="cmp-places"></div>
+      <div class="cmp-actions">
+        <button type="button" class="btn" id="cmp-add">+ Add a friend's place</button>
+        <button type="button" class="btn ghost" id="cmp-share">Share with friends</button>
+        <button type="button" class="btn ghost" id="cmp-reset">Start over</button>
+        <span id="cmp-msg" class="small"></span>
+      </div>
+      <div id="cmp-results"></div>
+      <p class="muted small">Saved on this device only. Share links contain just what's entered here (no names of buildings or addresses).</p>
     </section>
 
     <!-- MAP -->
@@ -162,6 +178,6 @@
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script type="module" src="js/app.js?v=ed939bb8"></script>
+  <script type="module" src="js/app.js?v=baa626e7"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
 // Listings tab: graded listings from the nightly pipeline + listings the user
 // adds themselves (Craigslist bookmarklet or paste-any-listing).
-import { findAddress, soql, lit } from "./datasf.js?v=ed939bb8";
-import { buildReport } from "./report.js?v=ed939bb8";
-import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=ed939bb8";
+import { findAddress, soql, lit } from "./datasf.js?v=baa626e7";
+import { buildReport } from "./report.js?v=baa626e7";
+import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=baa626e7";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -23,8 +23,9 @@ const saved = {
 let DATA = null, BENCH = null, map = null, layer = null;
 export const SETTINGS = loadSettings();
 export const compareTo = (l) => compare(l, SETTINGS);
-let onSettingsChange = () => {};
-export function onTunerChange(fn) { onSettingsChange = fn; }
+const tunerListeners = [];
+const onSettingsChange = () => tunerListeners.forEach((f) => f());
+export function onTunerChange(fn) { tunerListeners.push(fn); }
 
 export async function initListings(bench) {
   BENCH = bench;

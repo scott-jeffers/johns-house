@@ -1,7 +1,9 @@
-import { findAddress, DATASETS } from "./datasf.js?v=ed939bb8";
-import { buildReport, walkMinutes } from "./report.js?v=ed939bb8";
-import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js?v=ed939bb8";
-import { initMap, showMap } from "./map.js?v=ed939bb8";
+import { findAddress, DATASETS } from "./datasf.js?v=baa626e7";
+import { buildReport, walkMinutes } from "./report.js?v=baa626e7";
+import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js?v=baa626e7";
+import { initCompare, importShared, setupCompareButtons, refreshCompare } from "./compare.js?v=baa626e7";
+import { SETTINGS, onTunerChange } from "./listings.js?v=baa626e7";
+import { initMap, showMap } from "./map.js?v=baa626e7";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -54,6 +56,9 @@ window.addEventListener("hashchange", route);
 function route() {
   const m = location.hash.match(/^#\/r\/(.+)$/);
   if (m) { showTab("report"); const q = decodeURIComponent(m[1]); $("#q").value = q; search(q); return; }
+  const cmp = location.hash.match(/^#\/compare\/(.+)$/);
+  if (cmp) { showTab("compare"); importShared(cmp[1]); history.replaceState(null, "", location.pathname); return; }
+  if (location.hash === "#/compare") { showTab("compare"); return; }
   const add = location.hash.match(/^#\/add\/(.+)$/);
   if (add) { showTab("listings"); handleAddRoute(decodeURIComponent(add[1])); history.replaceState(null, "", location.pathname); }
 }
@@ -320,5 +325,6 @@ function renderShortlist() {
 }
 
 initCost();
-bench().then(async (b) => { await initListings(b); initMap(b, allListings); }).then(route);
+setupCompareButtons();
+bench().then(async (b) => { await initListings(b); initMap(b, allListings); await initCompare(b, SETTINGS); onTunerChange(refreshCompare); }).then(route);
 if (window.innerWidth < 560) { const box = document.getElementById("map-layers-box"); if (box) box.open = false; }
