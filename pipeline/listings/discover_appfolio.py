@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import re
 import sys
 import time
@@ -106,9 +107,57 @@ def other_platform_hosts(n_crawls: int = 6) -> dict:
     return out
 
 
+GENERIC = {"property", "properties", "prop", "props", "management", "mgmt", "mgt", "realty", "group", "real", "estate", "services", "service",
+           "investments", "investment", "rentals", "rental", "residential", "homes", "home", "housing", "partners", "associates", "company",
+           "co", "inc", "llc", "lp", "llp", "ltd", "corp", "corporation", "the", "of", "and", "sf", "san", "francisco", "bay", "area", "apartments", "apts"}
+
+
+def registry_candidates() -> set[str]:
+    """Likely AppFolio subdomains from SF's business registry (DataSF g8m3-pdis): every active
+    San Francisco business registered as a real-estate firm (NAICS 531*) whose name looks like
+    a property manager, turned into the slugs managers usually pick (gordon, gordonpm, ...)."""
+    q = ("SELECT dba_name, ownership_name, self_reported_naics_code WHERE self_reported_naics_code like '531%' "
+         "AND location_end_date IS NULL AND upper(city) = 'SAN FRANCISCO' LIMIT 50000")
+    url = "https://data.sf.gov/resource/g8m3-pdis.json?" + urllib.parse.urlencode({"$query": q})
+    rows = json.loads(cc_get(url) or "[]")
+    out: set[str] = set()
+    for r in rows:
+        for name in {r.get("dba_name") or "", r.get("ownership_name") or ""}:
+            n = name.lower()
+            if not n or re.match(r"^\d", n):  # "1575 Pine St Apartments" = a single building
+                continue
+            if r.get("self_reported_naics_code") != "531311" and not re.search(r"propert|manag|mgmt|realty|rental|leasing|housing|residential", n):
+                continue
+            toks = re.findall(r"[a-z0-9]+", n)
+            core = [t for t in toks if t not in GENERIC]
+            if not core:
+                continue
+            c = "".join(core)[:30]
+            if len(c) < 3:
+                continue
+            full = "".join(t for t in toks if t not in {"inc", "llc", "lp", "llp", "ltd", "corp", "corporation", "the", "co"})[:40]
+            out |= {c, c + "pm", c + "properties", c + "mgmt", c + "management", c + "realty", full}
+    print(f"  registry: {len(rows)} real-estate businesses -> {len(out)} candidate subdomains", file=sys.stderr)
+    return {x for x in out if re.fullmatch(r"[a-z0-9]{3,40}", x)}
+
+
+def exists(sub: str) -> bool:
+    """Unknown AppFolio subdomains redirect to appfolio.com/page-not-found; one cheap request tells us."""
+    try:
+        req = urllib.request.Request(f"https://{sub}.appfolio.com/robots.txt", headers={"User-Agent": UA})
+        from fetch_listings import throttle
+        throttle()
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return "page-not-found" not in r.geturl() and "www.appfolio.com" not in r.geturl()
+    except Exception:
+        return False
+
+
 def probe(sub: str) -> dict | None:
     base = f"https://{sub}.appfolio.com"
     url = f"{base}/listings/listings"
+    if not exists(sub):
+        return None
     try:
         rp = urllib.robotparser.RobotFileParser()
         rp.parse(get(f"{base}/robots.txt", timeout=30).splitlines())
@@ -146,12 +195,19 @@ def main() -> int:
     # Common Crawl is slow: reuse the candidate list for 30 days instead of re-querying every crawl.
     cached = json.loads(CANDIDATES.read_text()) if CANDIDATES.exists() else {}
     fresh = cached.get("date", "") >= (dt.date.today() - dt.timedelta(days=30)).isoformat()
-    if fresh:
+    if os.environ.get("SKIP_COMMON_CRAWL") == "1":
+        subs = set(cached.get("subdomains", []))
+        print("skipping Common Crawl (SKIP_COMMON_CRAWL=1)", file=sys.stderr)
+    elif fresh:
         subs = set(cached["subdomains"])
         print(f"using cached candidate list ({len(subs)} subdomains from {cached['date']})", file=sys.stderr)
     else:
         subs = subdomains_from_common_crawl()
         CANDIDATES.write_text(json.dumps({"date": dt.date.today().isoformat(), "subdomains": sorted(subs)}))
+    try:
+        subs |= registry_candidates()
+    except Exception as e:
+        print(f"  registry candidates failed: {e}", file=sys.stderr)
     seeds = json.loads((Path(__file__).parent / "sources.json").read_text())["appfolio"]
     subs |= {s["subdomain"] for s in seeds} | set(known)
     print(f"probing {len(subs)} AppFolio subdomains…", file=sys.stderr)
