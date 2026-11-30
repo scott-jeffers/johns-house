@@ -1,8 +1,8 @@
 // Listings tab: graded listings from the nightly pipeline + listings the user
 // adds themselves (Craigslist bookmarklet or paste-any-listing).
-import { findAddress, soql, lit } from "./datasf.js?v=6627d4a8";
-import { buildReport } from "./report.js?v=6627d4a8";
-import { JOHN, compare, pctLabel, scoreColor, loadSettings, loadParks, renderTuner } from "./johns.js?v=6627d4a8";
+import { findAddress, soql, lit } from "./datasf.js?v=9295a63b";
+import { buildReport } from "./report.js?v=9295a63b";
+import { JOHN, compare, pctLabel, scoreColor, loadSettings, loadParks, renderTuner } from "./johns.js?v=9295a63b";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -88,7 +88,7 @@ function filtered() {
 export function renderJohnCard() {
   const el = $("#john-card"); if (!el) return;
   const jb = DATA?.john_building;
-  el.innerHTML = `<img src="img/johns-house.svg" alt="John's House"/>
+  el.innerHTML = `<img src="img/johns-house.svg?v=2" alt="John's House"/>
     <div><div class="muted small">THE BASELINE</div><h3>John's House</h3>
     <div class="lrent">$4,500<span class="muted">/mo</span></div>
     <div class="muted">3BR · 1 ba · 1,400 sq ft · ${esc(JOHN.where)}</div>
