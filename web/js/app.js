@@ -1,7 +1,7 @@
-import { findAddress, DATASETS } from "./datasf.js";
-import { buildReport, walkMinutes } from "./report.js";
-import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js";
-import { initMap, showMap } from "./map.js";
+import { findAddress, DATASETS } from "./datasf.js?v=6627d4a8";
+import { buildReport, walkMinutes } from "./report.js?v=6627d4a8";
+import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js?v=6627d4a8";
+import { initMap, showMap } from "./map.js?v=6627d4a8";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -15,7 +15,7 @@ const ENERGY_BY_BEDS = { Studio: 85, "1BR": 110, "2BR": 145, "3BR": 180, "4BR+":
 
 let BENCH = null;
 async function bench() {
-  if (!BENCH) BENCH = await (await fetch("data/rent_benchmarks.json")).json();
+  if (!BENCH) BENCH = await (await fetch("data/rent_benchmarks.json", { cache: "no-cache" })).json();
   return BENCH;
 }
 function benchFor(hood, beds) {

@@ -1,6 +1,8 @@
 // Full-city map: every data source as a toggleable layer.
-import { soql } from "./datasf.js";
-import { BART, buildReport } from "./report.js";
+import { soql } from "./datasf.js?v=6627d4a8";
+import { BART, buildReport } from "./report.js?v=6627d4a8";
+import { JOHN, pctLabel, scoreColor } from "./johns.js?v=6627d4a8";
+import { compareTo, onTunerChange, johnBuilding } from "./listings.js?v=6627d4a8";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const money = (n) => (n == null || isNaN(n) ? "—" : "$" + Math.round(n).toLocaleString());
@@ -12,8 +14,8 @@ export const GRADE_COLORS = { A: "#2f7d4f", B: "#6a9a3a", C: "#c99a1b", D: "#d06
 let map, BENCH, getListings, layers = {}, hoodsGeo = null, rentBeds = "1BR", zoomLayers = {};
 
 const LAYERS = [
-  { key: "listings", label: "Listings (by building grade)", on: true },
-  { key: "rents", label: "What new tenants pay", on: true },
+  { key: "listings", label: "Listings: % vs John's House", on: true },
+  { key: "rents", label: "What new tenants pay (shading)", on: false },
   { key: "transit", label: "BART + Muni stops (zoom in for Muni)", on: false },
   { key: "affordable", label: "Affordable housing buildings", on: false },
   { key: "evictions", label: "Eviction notices, past year", on: false },
@@ -23,6 +25,7 @@ const LAYERS = [
 
 export function initMap(bench, listingsGetter) {
   BENCH = bench; getListings = listingsGetter;
+  onTunerChange(() => { if (map && layers.listings && map.hasLayer(layers.listings)) refresh("listings"); });
 }
 
 export async function showMap() {
@@ -80,11 +83,19 @@ async function refresh(key) {
 const BUILDERS = {
   listings(Lf) {
     const g = Lf.layerGroup();
+    // John's House: the baseline
+    const jIcon = Lf.icon({ iconUrl: "img/logo.svg", iconSize: [38, 38], iconAnchor: [19, 19], className: "john-marker" });
+    Lf.marker([JOHN.lat, JOHN.lon], { icon: jIcon, zIndexOffset: 1000 })
+      .bindTooltip("John's House (baseline)", { direction: "top", permanent: false })
+      .bindPopup(`<div class="pop"><img class="pop-img" src="img/johns-house.svg" alt=""/><b>John's House</b>: the baseline<br>$4,500 · 3BR/1BA · 1,400 sq ft<br>Parking included · dogs OK<br><span class="muted">${esc(JOHN.where)}${johnBuilding() ? ` · building ${johnBuilding().grade}` : ""}</span></div>`)
+      .addTo(g);
     for (const l of getListings()) {
       const b = l.building; if (!b?.lat) continue;
-      Lf.circleMarker([b.lat, b.lon], { radius: 9, color: "#fff", weight: 2, fillColor: GRADE_COLORS[b.grade] || "#888", fillOpacity: 0.95 })
-        .bindTooltip(`${money(l.rent)} · ${esc(l.beds_label || "")}`, { direction: "top" })
-        .bindPopup(`<div class="pop"><span class="grade ${b.grade} xs">${b.grade}</span> <b>${money(l.rent)}</b> · ${esc(l.beds_label || "")}${l.affordable ? " · affordable lottery" : ""}${l.pet_flags?.large_dogs ? " · 🐕 large dogs OK" : l.pet_flags?.dogs ? " · 🐕 dogs OK" : l.pet_flags?.cats ? " · 🐈 cats OK" : ""}<br>${esc(l.title || "")}<br><span class="muted">${esc(title(b.address))} · ${esc(b.nhood || "")}</span>${l.vs_market != null && !l.affordable ? `<br>${l.vs_market <= 0 ? `${-l.vs_market}% below` : `${l.vs_market}% above`} what new tenants pay nearby` : ""}<br><a href="#/r/${encodeURIComponent(title(b.address))}">Building report</a>${l.url ? ` · <a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">Listing ↗</a>` : ""}</div>`)
+      const c = compareTo(l);
+      const icon = Lf.divIcon({ className: "pct-marker", html: `<span style="background:${scoreColor(c)}">${c ? pctLabel(c) : "?"}</span>`, iconSize: null });
+      Lf.marker([b.lat, b.lon], { icon, zIndexOffset: c ? c.pct * 10 : 0 })
+        .bindTooltip(`${money(l.rent)} · ${esc(l.beds_label || "")}${c ? ` · ${esc(c.verdict)}` : ""}`, { direction: "top" })
+        .bindPopup(`<div class="pop">${l.image ? `<img class="pop-img" src="${esc(l.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"/>` : ""}${c ? `<div class="pop-score" style="color:${scoreColor(c)}">${c.dealbreaker ? esc(c.verdict) : `${pctLabel(c)} vs John's House: ${esc(c.verdict)}`}</div>` : ""}<span class="grade ${b.grade} xs">${b.grade}</span> <b>${money(l.rent)}</b> · ${esc(l.beds_label || "")}${l.affordable ? " · affordable lottery" : ""}${l.pet_flags?.large_dogs ? " · 🐕 large dogs OK" : l.pet_flags?.dogs ? " · 🐕 dogs OK" : l.pet_flags?.cats ? " · 🐈 cats OK" : ""}<br>${esc(l.title || "")}<br><span class="muted">${esc(title(b.address))} · ${esc(b.nhood || "")}</span>${l.vs_market != null && !l.affordable ? `<br>${l.vs_market <= 0 ? `${-l.vs_market}% below` : `${l.vs_market}% above`} what new tenants pay nearby` : ""}<br><a href="#/r/${encodeURIComponent(title(b.address))}">Building report</a>${l.url ? ` · <a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">Listing ↗</a>` : ""}</div>`)
         .addTo(g);
     }
     return g;
@@ -178,7 +189,7 @@ function addLegend() {
   const legend = Lf.control({ position: "bottomleft" });
   legend.onAdd = () => {
     const d = Lf.DomUtil.create("div", "map-legend");
-    d.innerHTML = `<div><b>Building grade</b></div><div class="grades">${Object.entries(GRADE_COLORS).map(([g, c]) => `<span><i style="background:${c}"></i>${g}</span>`).join("")}</div><div id="rent-legend"></div>`;
+    d.innerHTML = `<div><b>Listings vs John's House</b></div><div class="ramp vs"></div><div class="row-between small"><span>worse</span><span>0%</span><span>better</span></div><div class="small muted">🏠 = John's House (baseline)</div><div id="rent-legend"></div>`;
     Lf.DomEvent.disableClickPropagation(d);
     return d;
   };

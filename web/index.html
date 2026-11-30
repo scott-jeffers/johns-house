@@ -6,7 +6,7 @@
   <title>John's House — the truth about SF apartments</title>
   <meta name="description" content="Free building report cards for San Francisco rentals, built from public city data: complaints, violations, evictions, real reported rents, transit and flood risk." />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=6627d4a8" />
   <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -30,12 +30,14 @@
     <section id="tab-listings" class="panel active">
       <div class="hero hero-art">
         <div>
-          <h1>SF rentals, graded.</h1>
-          <p>Every listing comes with its building's record from city data: complaints, violations, evictions, likely rent control, and how its rent compares to what new tenants actually pay nearby.</p>
-          <p class="muted small">John, his pitbull and his malamute say: check the building before you sign.</p>
+          <h1>Is it worth leaving John's House?</h1>
+          <p>Every SF listing is scored against John's place, a 3BR in Dogpatch for $4,500 with parking and room for the dogs. We weigh rent, space, parking, dog rules, parks, commute and the building's record from city data.</p>
+          <p class="muted small">John, his pitbull and his malamute aren't moving unless it's actually better.</p>
         </div>
         <img src="img/johns-house.svg" alt="John waving in front of his San Francisco Victorian with his slim pitbull and fluffy malamute" />
       </div>
+      <div id="john-card" class="card john-card"></div>
+      <details class="card tuner"><summary><b>🎛️ Fine-tuner</b> <span class="muted small">— commute, parks &amp; dog walking, space, parking, neighborhoods…</span></summary><div id="tuner"></div></details>
       <form id="listings-filters" class="filters-row" onsubmit="return false">
         <select name="beds" aria-label="Bedrooms"><option value="">Any size</option><option>Studio</option><option>1BR</option><option>2BR</option><option>3BR</option><option>4BR+</option></select>
         <input name="max" type="number" step="100" min="0" placeholder="Max rent" aria-label="Max rent" />
@@ -43,7 +45,8 @@
         <select name="grade" aria-label="Minimum building grade"><option value="">Any grade</option><option value="A">A only</option><option value="B">B or better</option><option value="C">C or better</option></select>
         <select name="pets" aria-label="Animals"><option value="">Any pet policy</option><option value="cats">🐈 Cats OK</option><option value="dogs">🐕 Dogs OK</option><option value="large">🐕 Large dogs OK</option><option value="known">Pet policy listed</option></select>
         <select name="src" aria-label="Source"><option value="all">All sources</option><option value="market">Market rate</option><option value="affordable">Affordable lotteries</option><option value="mine">Added by me</option></select>
-        <select name="sort" aria-label="Sort"><option value="value">Best value vs market</option><option value="grade">Best building</option><option value="cheapest">Cheapest</option><option value="newest">Newest</option></select>
+        <select name="sort" aria-label="Sort"><option value="john">Best vs John's House</option><option value="value">Best value vs market</option><option value="grade">Best building</option><option value="cheapest">Cheapest</option><option value="newest">Newest</option></select>
+        <label class="cb"><input type="checkbox" name="better" /> Only better than John's</label>
         <label class="cb"><input type="checkbox" name="rc" /> Likely rent-controlled</label>
         <label class="cb"><input type="checkbox" name="saved" /> ★ Saved</label>
       </form>
@@ -158,6 +161,6 @@
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/app.js?v=6627d4a8"></script>
 </body>
 </html>

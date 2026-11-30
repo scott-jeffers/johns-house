@@ -105,6 +105,19 @@ def parse_pets(text: str | None) -> dict | None:
     return out if any(v is not None for v in out.values()) else None
 
 
+def parse_features(text: str) -> dict:
+    """Parking / outdoor space / laundry, read from a listing's title + description."""
+    t = (text or "").lower()
+    parking = None
+    if re.search(r"no parking|street parking only", t):
+        parking = False
+    elif re.search(r"parking (included|space)|garage|carport|\b[12]-car\b|deeded parking|parking spot", t):
+        parking = True
+    outdoor = True if re.search(r"back ?yard|\byard\b|garden|patio|\bdeck\b|terrace|balcony|roof ?deck|outdoor space", t) else None
+    laundry = "in-unit" if re.search(r"in[- ]unit (laundry|washer|w/?d)|washer/dryer in unit|w/d in unit", t) else ("building" if re.search(r"laundry", t) else None)
+    return {"parking": parking, "outdoor": outdoor, "laundry": laundry}
+
+
 # ---------------- AppFolio ----------------
 def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
     out = []
@@ -124,6 +137,8 @@ def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
         pets = re.search(r'js-listing-pet-policy">.*?Pet Policy:\s*</span>\s*([^<]+)', c, re.S)
         desc = re.search(r'js-listing-description">(.*?)</p>', c, re.S)
         pet_text = text(pets.group(1)) if pets else None
+        img = re.search(r'data-original="(https://images\.cdn\.appfolio\.com/[^"]+)"', c)
+        blob = (text(title.group(1)) if title else "") + " " + (text(desc.group(1)) if desc else "")
         full_addr = text(addr.group(1))
         # City of SF only (941xx zip), residential only (has a bed/bath line)
         if not SF_ZIP.search(full_addr) or beds is None:
@@ -142,7 +157,9 @@ def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
             "available": facts.get("available"),
             "pets": pet_text,
             # pet flags: from the structured policy if present, else from the title/description
-            "pet_flags": parse_pets(pet_text) or parse_pets((text(title.group(1)) if title else "") + " " + (text(desc.group(1)) if desc else "")),
+            "pet_flags": parse_pets(pet_text) or parse_pets(blob),
+            "features": parse_features(blob),
+            "image": img.group(1) if img else None,
             "affordable": False,
         })
     return out
@@ -212,6 +229,8 @@ def fetch_dahlia() -> list[dict]:
                 "available": f"Apply by {x['Application_Due_Date'][:10]}" if x.get("Application_Due_Date") else None,
                 "pets": None,
                 "pet_flags": None,
+                "features": {"parking": None, "outdoor": None, "laundry": None},
+                "image": x.get("imageURL"),
                 "affordable": True,
                 "ami_max": u.get("maxQualifyingAMI"),
                 "units_available": u.get("availability"),

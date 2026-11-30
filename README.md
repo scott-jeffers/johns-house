@@ -10,7 +10,7 @@ Listing sites show you photos and an asking price. John's House shows what they 
 
 | Feature | What you get | Why it's different |
 |---|---|---|
-| **Graded listings** | Current SF rentals, each tagged with its building's grade, % above/below what new tenants actually pay nearby, likely rent control, days listed, and price cuts. Filter by size, budget, neighborhood, grade; map view | No listing site shows the building's enforcement record or real market rents |
+| **Graded listings** | Current SF rentals, each tagged with its building's grade, % above/below what new tenants actually pay nearby, likely rent control, pet policy, days listed, and price cuts. Filter by size, budget, neighborhood, grade, **animals (cats / dogs / large dogs)**; map view | No listing site shows the building's enforcement record or real market rents |
 | **City map** | One map with toggleable layers: graded listings, new-tenant rents by neighborhood, BART/Muni, affordable buildings, past-year evictions, building complaints, FEMA flood zones. Tap any building to grade it | Puts every public dataset in one place |
 | **Craigslist & any-site import** | Paste a listing, or use the bookmarklet on a Craigslist posting. It's graded, checked for scam signs, and added to your list | Grades the listings you're already looking at, wherever they are |
 | **Building report card** (A–F) | Building-inspection complaints, sorted into heat / pests / leaks / fire safety and more; open violations; unsafe flags; fire-code violations; seismic retrofit status; evictions on the block; permits | Big listing apps don't show city enforcement records |
@@ -29,10 +29,12 @@ We deliberately **don't** show crime or demographic data, to avoid steering unde
 | Source | How | Notes |
 |---|---|---|
 | **DAHLIA** (housing.sfgov.org) | Official public JSON API | City's affordable-housing lotteries and waitlists |
-| **Property managers' AppFolio pages** | Public listing pages; their robots.txt explicitly allows `/listings/listings`. We re-check robots.txt every run, wait 10 s between requests, and identify ourselves | List in `pipeline/listings/sources.json`. Add a manager by adding its subdomain |
+| **Property managers' AppFolio pages** | Public listing pages; their robots.txt explicitly allows `/listings/listings`. We re-check robots.txt every run, honor the 10 s per-host Crawl-delay, stay under ~2 requests/s overall, and identify ourselves | Managers are found automatically each week (`discover_appfolio.py` searches the Common Crawl index for every AppFolio site and keeps those with 941xx listings), plus hand-added ones in `sources.json` |
 | **Craigslist, Facebook, Zillow…** | **User-initiated only**: you paste a listing or click the bookmarklet while viewing it | We don't crawl these sites. Their terms prohibit automated collection, and Craigslist has sued scrapers |
 
-We store facts (rent, beds, baths, sq ft, address, availability, title) and link back to the original. We don't copy photos or descriptions. Listings you add stay in your browser.
+**Sites we checked and skip:** Equity Residential, AvalonBay, Prometheus, RentCafe/Yardi and RentSFNow (Veritas) actively block automated visitors (403s, Cloudflare or CleanTalk challenges). We treat a block as a "no" and don't try to get around it. Zillow, Apartments.com, Redfin, Zumper and Craigslist prohibit scraping in their terms.
+
+We store facts (rent, beds, baths, sq ft, address, availability, title, pet policy) and link back to the original. We don't copy photos or descriptions. Listings you add stay in your browser.
 
 ## How it works
 
@@ -47,6 +49,7 @@ pipeline/
   build_rent_benchmarks.py    Rent Board inventory → neighborhood × bedroom rents
   listings/fetch_listings.py  DAHLIA + property-manager listings, price history
   listings/grade_listings.js  Grades every listing with the same code as the site
+  listings/discover_appfolio.py  Weekly: finds every AppFolio manager with SF listings
 data/history/            Daily snapshots: our own rent time series grows every day
 .github/workflows/
   pages.yml              Deploys web/ to GitHub Pages

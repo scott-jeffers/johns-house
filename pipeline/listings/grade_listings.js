@@ -76,7 +76,10 @@ for (const l of raw.listings) {
   if (i % 10 === 0) console.error(`  graded ${i}/${raw.listings.length}`);
 }
 
+// John's House: the baseline everything is compared against (900 block of Minnesota St, Dogpatch).
+const john = await gradeAddress("932 Minnesota St, San Francisco, CA") // stand-in address for the 900 block;
+
 writeFileSync(cachePath, JSON.stringify(cache));
-writeFileSync(ROOT + "web/data/listings.json", JSON.stringify({ updated: today, count: out.length, listings: out }, null, 1));
+writeFileSync(ROOT + "web/data/listings.json", JSON.stringify({ updated: today, count: out.length, john_building: john, listings: out }, null, 1));
 const graded = out.filter((x) => x.building).length;
 console.error(`wrote web/data/listings.json: ${out.length} listings, ${graded} matched to a city parcel`);

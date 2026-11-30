@@ -1,6 +1,26 @@
 {
  "updated": "2026-11-30",
- "count": 64,
+ "count": 71,
+ "john_building": {
+  "graded": "2026-11-30",
+  "parcel": "4106006",
+  "address": "932 MINNESOTA ST",
+  "nhood": "Potrero Hill",
+  "lat": 37.758753446222215,
+  "lon": -122.39060927825943,
+  "grade": "A",
+  "score": 100,
+  "reasons": [],
+  "units": 2,
+  "built": 1900,
+  "rentControlLikely": true,
+  "complaints3": 0,
+  "openNovs": 0,
+  "bart": "24th St Mission",
+  "bartMin": 41,
+  "muniStops": 13,
+  "flood": "X"
+ },
  "listings": [
   {
    "id": "dahlia:a0W7y00000L5DdFEAV:1 BR",
@@ -18,6 +38,12 @@
    "available": "Apply by 2026-12-09",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L5DdFEAV-4d6cb06a832d10f245fab358c94fbfd2.jpg",
    "affordable": true,
    "ami_max": 70,
    "units_available": 4,
@@ -64,6 +90,12 @@
    "available": "Apply by 2026-12-09",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L5DdFEAV-4d6cb06a832d10f245fab358c94fbfd2.jpg",
    "affordable": true,
    "ami_max": 70,
    "units_available": 11,
@@ -110,6 +142,12 @@
    "available": "Apply by 2026-12-09",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L5DdFEAV-4d6cb06a832d10f245fab358c94fbfd2.jpg",
    "affordable": true,
    "ami_max": 70,
    "units_available": 6,
@@ -156,6 +194,12 @@
    "available": "Apply by 2026-12-04",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JaZE1EAN-a2cf0c8352217534ab5cfe5ea370b920.jpg",
    "affordable": true,
    "ami_max": 120,
    "units_available": 34,
@@ -206,6 +250,12 @@
    "available": "Apply by 2026-12-04",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JaZE1EAN-a2cf0c8352217534ab5cfe5ea370b920.jpg",
    "affordable": true,
    "ami_max": 120,
    "units_available": 3,
@@ -256,6 +306,12 @@
    "available": "Apply by 2026-12-02",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000IbxrZEAR-9bea36449d7f366cb3650c23f4291158.jpg",
    "affordable": true,
    "ami_max": 60,
    "units_available": 0,
@@ -304,6 +360,12 @@
    "available": "Apply by 2026-12-02",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000IbxrZEAR-9bea36449d7f366cb3650c23f4291158.jpg",
    "affordable": true,
    "ami_max": 60,
    "units_available": 1,
@@ -352,6 +414,12 @@
    "available": "Apply by 2026-12-02",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000IbxrZEAR-9bea36449d7f366cb3650c23f4291158.jpg",
    "affordable": true,
    "ami_max": 60,
    "units_available": 1,
@@ -400,6 +468,12 @@
    "available": "Apply by 2026-12-02",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000IbxrZEAR-9bea36449d7f366cb3650c23f4291158.jpg",
    "affordable": true,
    "ami_max": 60,
    "units_available": 0,
@@ -448,6 +522,12 @@
    "available": "Apply by 2026-11-20",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
    "affordable": true,
    "ami_max": 64,
    "units_available": 15,
@@ -496,6 +576,12 @@
    "available": "Apply by 2026-11-20",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
    "affordable": true,
    "ami_max": 64,
    "units_available": 10,
@@ -544,6 +630,12 @@
    "available": "Apply by 2026-11-20",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
    "affordable": true,
    "ami_max": 77,
    "units_available": 14,
@@ -592,6 +684,12 @@
    "available": "Apply by 2026-11-20",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
    "affordable": true,
    "ami_max": 80,
    "units_available": 18,
@@ -640,6 +738,12 @@
    "available": "Apply by 2026-11-14",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
    "affordable": true,
    "ami_max": 130,
    "units_available": 1,
@@ -688,6 +792,12 @@
    "available": "Apply by 2026-11-14",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
    "affordable": true,
    "ami_max": 130,
    "units_available": 0,
@@ -736,6 +846,12 @@
    "available": "Apply by 2026-11-14",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
    "affordable": true,
    "ami_max": 130,
    "units_available": 2,
@@ -784,6 +900,12 @@
    "available": "Apply by 2026-11-14",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
    "affordable": true,
    "ami_max": 130,
    "units_available": 1,
@@ -832,6 +954,12 @@
    "available": "Apply by 2026-10-23",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000KAajREAT-b5632a86d74473d68cb63dec9acdd02e.jpg",
    "affordable": true,
    "ami_max": 60,
    "units_available": 6,
@@ -880,6 +1008,12 @@
    "available": "Apply by 2026-10-23",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000KAajREAT-b5632a86d74473d68cb63dec9acdd02e.jpg",
    "affordable": true,
    "ami_max": 60,
    "units_available": 15,
@@ -928,6 +1062,12 @@
    "available": "Apply by 2026-10-23",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000KAajREAT-b5632a86d74473d68cb63dec9acdd02e.jpg",
    "affordable": true,
    "ami_max": 60,
    "units_available": 2,
@@ -976,6 +1116,12 @@
    "available": "Apply by 2026-09-19",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JBEBBEA5-c066d6d1f04857e22790f6223414898a.jpg",
    "affordable": true,
    "ami_max": 80,
    "units_available": 0,
@@ -1022,6 +1168,12 @@
    "available": "Apply by 2026-09-19",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JBEBBEA5-c066d6d1f04857e22790f6223414898a.jpg",
    "affordable": true,
    "ami_max": 100,
    "units_available": 0,
@@ -1068,6 +1220,12 @@
    "available": "Apply by 2026-09-19",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JBEBBEA5-c066d6d1f04857e22790f6223414898a.jpg",
    "affordable": true,
    "ami_max": 100,
    "units_available": 0,
@@ -1116,6 +1274,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": false,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/b436a4a6-3a7e-4a32-b83a-4e410e9c9791/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1165,6 +1329,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/f9fc9081-48ac-4fd7-8ef0-60d15cbfa54b/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
@@ -1210,6 +1380,12 @@
    "available": "12/1/26",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/f07f119a-889e-4556-aa48-cffaab0260c5/medium.png",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1256,6 +1432,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/82a221db-05f4-47f6-bfb1-fdddb3374e88/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -1302,6 +1484,12 @@
     "dogs": true,
     "large_dogs": true
    },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/302c1b4f-fd6b-4668-a84b-cb6eae26140c/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -1348,6 +1536,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": true,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/ec4af550-62dc-4e4f-94a2-d2bb5d978a0e/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1392,6 +1586,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/2c7a37b8-c0d8-42f8-ab1b-0b01376a6ffc/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -1436,6 +1636,12 @@
    "available": "1/12/27",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/da522e0e-2e49-450d-8fbe-d74c06a0ed97/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
@@ -1484,6 +1690,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/ef1a3c56-119a-4f0a-b585-191f5c6a0eae/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
@@ -1529,6 +1741,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/47863970-4b91-4966-85c1-50205c8d7cf2/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1575,6 +1793,12 @@
     "dogs": null,
     "large_dogs": null
    },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/59ee2531-4415-4d9e-a254-4093349ce368/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
@@ -1619,6 +1843,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/58e3c429-2646-4879-9cbf-44375215cb1a/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "4BR+",
@@ -1661,6 +1891,12 @@
    "available": "12/1/26",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": true,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/0ee203c0-3281-41ed-ae0b-d13b51dd81f6/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1705,6 +1941,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/c971d48b-31cb-4d21-9cff-e4823fdd87cb/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1747,6 +1989,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/c99a4d40-9e5b-4729-be1d-e17af2a8a2fb/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
@@ -1789,6 +2037,12 @@
    "available": "12/1/26",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/831e0429-332d-44b6-843c-4f44aa15f7a2/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -1837,6 +2091,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/4a05b394-fa93-44c9-a735-84ba9e6cb352/medium.jpeg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1883,6 +2143,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/40171191-bf73-49ff-9ae0-0a5d6d2f72d8/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
@@ -1932,6 +2198,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/916a0d50-8dd5-4c5e-92d7-0562c5e75fc5/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -1981,6 +2253,12 @@
     "dogs": true,
     "large_dogs": true
    },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/fb7d6fb9-ed32-4f46-bec8-0b8fd9d70aba/medium.jpeg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -2029,6 +2307,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/e33a2235-ed0f-4354-9284-922a9590d891/medium.png",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
@@ -2077,6 +2361,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/df28235b-e732-413a-9560-9cf7f4578b01/medium.jpeg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "4BR+",
@@ -2126,6 +2416,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d65ce562-92e2-47fb-841f-96dfadc85ad1/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2172,6 +2468,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/19e7b681-35d1-4f5b-954e-4a47e402c659/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2218,6 +2520,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d036e021-1fb6-40f9-89f9-1bab19f2e8c0/medium.png",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
@@ -2267,6 +2575,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/8d0611d6-f6ab-4d8a-8362-c49b04e0a75b/medium.png",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
@@ -2315,6 +2629,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/cc42553f-12b0-496d-aa6c-9a663b975df7/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
@@ -2363,6 +2683,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/ggproperties/images/18360764-7a15-40b0-a0ab-06b8031aad53/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2409,6 +2735,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": true,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/ggproperties/images/92b8dbb4-66a6-46cb-b940-84935bdef3da/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2457,6 +2789,12 @@
     "dogs": null,
     "large_dogs": null
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/97a08f34-02cc-41bf-838e-cbfd21c6413c/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -2499,6 +2837,12 @@
    "available": null,
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/3c9d6d16-3bfc-4f14-935a-db0bd5a4beb1/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2541,6 +2885,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/dda8f996-4086-4ca6-9b7c-78f4e6e5214f/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
@@ -2589,6 +2939,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/1d2fcd74-62f4-45b0-8f5c-8ee3387acd17/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2637,6 +2993,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/luminor/images/f4067aff-8ec3-45af-b45a-9d0c0477e373/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2683,6 +3045,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/luminor/images/1abc06ce-5582-4f98-8342-30d9f393e96f/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2729,6 +3097,12 @@
     "dogs": false,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/luminor/images/42dca3eb-30a3-4c19-9fa9-acc8feea333f/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2771,6 +3145,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/80f886d5-4a3e-45d3-b270-047d14a28c74/medium.png",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
@@ -2815,6 +3195,12 @@
    "available": "NOW",
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/2620a159-7154-450e-ab75-017e86af8b37/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
@@ -2863,6 +3249,12 @@
     "dogs": true,
     "large_dogs": false
    },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/136ef464-bf5e-4ee7-92c3-ad4e418a8086/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
@@ -2905,6 +3297,12 @@
    "available": null,
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/96ae5e87-e741-49ff-9525-ad6925ae2de4/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2950,6 +3348,12 @@
    "available": null,
    "pets": null,
    "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/80656bc1-724a-49b8-b381-7d818f53b517/medium.jpg",
    "affordable": false,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
@@ -2978,6 +3382,360 @@
     "bart": "Powell St",
     "bartMin": 41,
     "muniStops": 23,
+    "flood": "X"
+   }
+  },
+  {
+   "id": "appfolio:thehousingguild:f2f2fe56-8872-4366-ba71-3e8a7966a9d3",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/f2f2fe56-8872-4366-ba71-3e8a7966a9d3",
+   "title": "One-of-a-Kind Full-Floor Victorian Flat in the Heart of the Castro!!!",
+   "address_full": "4116 17th Street, San Francisco, CA 94114",
+   "rent": 7495,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/cf6f1b03-dbe6-4995-9f1e-6fb8929e85c8/medium.jpeg",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "beds_label": "2BR",
+   "days_listed": 1,
+   "price_drop": 0,
+   "market_median": 4376,
+   "vs_market": 71,
+   "building": {
+    "graded": "2026-11-30",
+    "parcel": "2623026A",
+    "address": "4116 17TH ST",
+    "nhood": "Castro/Upper Market",
+    "lat": 37.76255292157788,
+    "lon": -122.43775567191085,
+    "grade": "A",
+    "score": 100,
+    "reasons": [],
+    "units": 2,
+    "built": 1900,
+    "rentControlLikely": true,
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "16th St Mission",
+    "bartMin": 26,
+    "muniStops": 27,
+    "flood": "X"
+   }
+  },
+  {
+   "id": "appfolio:thehousingguild:f2a926a6-63d6-47fb-8a91-332b2a25a750",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/f2a926a6-63d6-47fb-8a91-332b2a25a750",
+   "title": "Classic Mission District 2BR/1BA with Updated Eat-In Kitchen — 215 Guerrero Street!",
+   "address_full": "215 Guerrero St - 5, San Francisco, CA 94103",
+   "rent": 5250,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 900,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/e09253b9-aef7-457a-9a84-b2ad059acd17/medium.jpg",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "beds_label": "2BR",
+   "days_listed": 1,
+   "price_drop": 0,
+   "market_median": 3876,
+   "vs_market": 35,
+   "building": {
+    "graded": "2026-11-30",
+    "parcel": "3546017",
+    "address": "215 GUERRERO ST",
+    "nhood": "Mission",
+    "lat": 37.767737485552736,
+    "lon": -122.42406910695496,
+    "grade": "A",
+    "score": 100,
+    "reasons": [],
+    "units": 6,
+    "built": 1907,
+    "rentControlLikely": true,
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "16th St Mission",
+    "bartMin": 8,
+    "muniStops": 8,
+    "flood": "X"
+   }
+  },
+  {
+   "id": "appfolio:thehousingguild:79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b",
+   "title": "Beautiful Mission District 1-Bedroom with In-Unit Laundry & Updated Kitchen!!!",
+   "address_full": "3280 Mission St. - 4, San Francisco, CA 94110",
+   "rent": 4650,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/c9639714-38eb-4fcc-b28a-388b3f947a19/medium.jpg",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "beds_label": "1BR",
+   "days_listed": 1,
+   "price_drop": 0,
+   "market_median": 2876,
+   "vs_market": 62,
+   "building": {
+    "graded": "2026-11-30",
+    "parcel": "6596010",
+    "address": "3280 MISSION ST",
+    "nhood": "Bernal Heights",
+    "lat": 37.74446192929905,
+    "lon": -122.42079081434717,
+    "grade": "A",
+    "score": 100,
+    "reasons": [],
+    "units": 12,
+    "built": 1986,
+    "rentControlLikely": false,
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "24th St Mission",
+    "bartMin": 15,
+    "muniStops": 9,
+    "flood": "X"
+   }
+  },
+  {
+   "id": "appfolio:thehousingguild:009cbcc3-01a5-4da0-9ce9-64debf659a0a",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/009cbcc3-01a5-4da0-9ce9-64debf659a0a",
+   "title": "Bright Top-Floor 1BR in Central Richmond – Steps to Geary & Clement St. Shops!!!",
+   "address_full": "5035 Geary Blvd., San Francisco, CA 94118",
+   "rent": 2795,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/5131c03e-fead-4b64-abb3-d684560ff0e1/medium.jpeg",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "beds_label": "1BR",
+   "days_listed": 1,
+   "price_drop": 0,
+   "market_median": 2876,
+   "vs_market": -3,
+   "building": null
+  },
+  {
+   "id": "appfolio:thehousingguild:1894be15-4c8c-40d0-99fe-1a1044b6ae9c",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/1894be15-4c8c-40d0-99fe-1a1044b6ae9c",
+   "title": "Charming and Beautiful furnished studio in the Lower Haight!!!",
+   "address_full": "735 Waller St., San Francisco, CA 94117",
+   "rent": 3195,
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/08efb54f-df3f-45f6-b4e5-bf4c6fe4e04c/medium.jpeg",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "beds_label": "Studio",
+   "days_listed": 1,
+   "price_drop": 0,
+   "market_median": 2376,
+   "vs_market": 34,
+   "building": {
+    "graded": "2026-11-30",
+    "parcel": "1260038A",
+    "address": "735 WALLER ST",
+    "nhood": "Haight Ashbury",
+    "lat": 37.7702228863763,
+    "lon": -122.43580706069073,
+    "grade": "C",
+    "score": 78,
+    "reasons": [
+     "3 building complaints in 3 years (5.0 per 10 units)",
+     "1 notice(s) of violation issued in 3 years"
+    ],
+    "units": 6,
+    "built": 1908,
+    "rentControlLikely": true,
+    "complaints3": 3,
+    "openNovs": 0,
+    "bart": "16th St Mission",
+    "bartMin": 25,
+    "muniStops": 23,
+    "flood": "X"
+   }
+  },
+  {
+   "id": "appfolio:thehousingguild:b9f1a85f-f46d-431f-8a6b-dcd32599b98d",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/b9f1a85f-f46d-431f-8a6b-dcd32599b98d",
+   "title": "ADORABLE, TOP FLOOR NOB HILL ONE BEDROOM!!!",
+   "address_full": "1332 California St - 10, San Francisco, CA 94109",
+   "rent": 3850,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/ed1212ee-9932-49d2-8423-6f0139d3b80e/medium.jpg",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "beds_label": "1BR",
+   "days_listed": 1,
+   "price_drop": 0,
+   "market_median": 2876,
+   "vs_market": 34,
+   "building": {
+    "graded": "2026-11-30",
+    "parcel": "0248012",
+    "address": "1332 CALIFORNIA ST",
+    "nhood": "Nob Hill",
+    "lat": 37.79141793362184,
+    "lon": -122.41646051635495,
+    "grade": "A",
+    "score": 99,
+    "reasons": [
+     "1 eviction notice(s) filed on this block in 3 years"
+    ],
+    "units": 11,
+    "built": 1909,
+    "rentControlLikely": true,
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "Powell St",
+    "bartMin": 18,
+    "muniStops": 46,
+    "flood": "X"
+   }
+  },
+  {
+   "id": "appfolio:thehousingguild:2d649992-3766-45c4-b54a-62b7ae1eaaff",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/2d649992-3766-45c4-b54a-62b7ae1eaaff",
+   "title": "Stunning Top-Floor Penthouse with Sweeping City Views!!!",
+   "address_full": "750 Van Ness Ave #1304 , San Francisco, CA 94102",
+   "rent": 5995,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1075,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/9e10fc5e-b17c-45fd-986d-5162079af035/medium.jpg",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "beds_label": "2BR",
+   "days_listed": 1,
+   "price_drop": 0,
+   "market_median": 3376,
+   "vs_market": 78,
+   "building": {
+    "graded": "2026-11-30",
+    "parcel": "0742084",
+    "address": "750 VAN NESS AVE #1001",
+    "nhood": "Tenderloin",
+    "lat": 37.78241909442498,
+    "lon": -122.42043148248594,
+    "grade": "B",
+    "score": 80,
+    "reasons": [
+     "5 building complaints in 3 years (0.7 per 10 units)",
+     "1 notice(s) of violation issued in 3 years",
+     "31 unresolved fire code violation(s)"
+    ],
+    "units": 75,
+    "built": 2008,
+    "rentControlLikely": false,
+    "complaints3": 5,
+    "openNovs": 0,
+    "bart": "Civic Center",
+    "bartMin": 11,
+    "muniStops": 27,
     "flood": "X"
    }
   }
