@@ -1,7 +1,14 @@
 {
  "updated": "2026-11-30",
- "probed": 351,
+ "probed": 1758,
  "appfolio": [
+  {
+   "subdomain": "adventproperties",
+   "name": "adventproperties",
+   "sf_listings_when_found": 1,
+   "listings_total": 7,
+   "last_seen_sf": "2026-11-30"
+  },
   {
    "subdomain": "amore",
    "name": "amore",
@@ -24,10 +31,38 @@
    "last_seen_sf": "2026-11-30"
   },
   {
+   "subdomain": "azaripm",
+   "name": "azaripm",
+   "sf_listings_when_found": 4,
+   "listings_total": 6,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
+   "subdomain": "baypropertygroup",
+   "name": "baypropertygroup",
+   "sf_listings_when_found": 2,
+   "listings_total": 7,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
    "subdomain": "chandlerproperties",
    "name": "chandlerproperties",
    "sf_listings_when_found": 5,
    "listings_total": 6,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
+   "subdomain": "founderhouse",
+   "name": "founderhouse",
+   "sf_listings_when_found": 9,
+   "listings_total": 11,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
+   "subdomain": "gbarproperties",
+   "name": "gbarproperties",
+   "sf_listings_when_found": 6,
+   "listings_total": 8,
    "last_seen_sf": "2026-11-30"
   },
   {
@@ -45,10 +80,38 @@
    "last_seen_sf": "2026-11-30"
   },
   {
+   "subdomain": "improperties",
+   "name": "improperties",
+   "sf_listings_when_found": 14,
+   "listings_total": 15,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
+   "subdomain": "lkjrealty",
+   "name": "lkjrealty",
+   "sf_listings_when_found": 6,
+   "listings_total": 12,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
    "subdomain": "luminor",
    "name": "luminor",
    "sf_listings_when_found": 5,
    "listings_total": 6,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
+   "subdomain": "ralstonmgmt",
+   "name": "ralstonmgmt",
+   "sf_listings_when_found": 3,
+   "listings_total": 7,
+   "last_seen_sf": "2026-11-30"
+  },
+  {
+   "subdomain": "tenantplanet",
+   "name": "tenantplanet",
+   "sf_listings_when_found": 1,
+   "listings_total": 17,
    "last_seen_sf": "2026-11-30"
   },
   {
