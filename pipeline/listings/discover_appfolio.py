@@ -131,10 +131,27 @@ def probe(sub: str) -> dict | None:
     return {"subdomain": sub, "name": name or sub, "sf_listings_when_found": sf, "listings_total": len(addrs)}
 
 
+CANDIDATES = Path(__file__).parent / "appfolio_candidates.json"
+
+
+def save(known: dict, probed: int) -> None:
+    cutoff = (dt.date.today() - dt.timedelta(days=365)).isoformat()
+    managers = sorted((m for m in known.values() if m.get("last_seen_sf", "") >= cutoff), key=lambda m: m["subdomain"])
+    OUT.write_text(json.dumps({"updated": dt.date.today().isoformat(), "probed": probed, "appfolio": managers}, indent=1))
+
+
 def main() -> int:
     prev = json.loads(OUT.read_text()) if OUT.exists() else {"appfolio": []}
     known = {m["subdomain"]: m for m in prev["appfolio"]}
-    subs = subdomains_from_common_crawl()
+    # Common Crawl is slow: reuse the candidate list for 30 days instead of re-querying every crawl.
+    cached = json.loads(CANDIDATES.read_text()) if CANDIDATES.exists() else {}
+    fresh = cached.get("date", "") >= (dt.date.today() - dt.timedelta(days=30)).isoformat()
+    if fresh:
+        subs = set(cached["subdomains"])
+        print(f"using cached candidate list ({len(subs)} subdomains from {cached['date']})", file=sys.stderr)
+    else:
+        subs = subdomains_from_common_crawl()
+        CANDIDATES.write_text(json.dumps({"date": dt.date.today().isoformat(), "subdomains": sorted(subs)}))
     seeds = json.loads((Path(__file__).parent / "sources.json").read_text())["appfolio"]
     subs |= {s["subdomain"] for s in seeds} | set(known)
     print(f"probing {len(subs)} AppFolio subdomains…", file=sys.stderr)
@@ -143,16 +160,14 @@ def main() -> int:
         for i, r in enumerate(pool.map(probe, sorted(subs)), 1):
             if r:
                 found.append(r)
+                r["last_seen_sf"] = dt.date.today().isoformat()
+                known[r["subdomain"]] = {**known.get(r["subdomain"], {}), **r}
                 print(f"  ✓ {r['subdomain']}: {r['sf_listings_when_found']} SF listings", file=sys.stderr)
             if i % 200 == 0:
-                print(f"  …{i}/{len(subs)} probed, {len(found)} with SF listings", file=sys.stderr)
-    for r in found:
-        r["last_seen_sf"] = dt.date.today().isoformat()
-        known[r["subdomain"]] = {**known.get(r["subdomain"], {}), **r}
-    # drop managers with no SF listing in a year
-    cutoff = (dt.date.today() - dt.timedelta(days=365)).isoformat()
-    managers = sorted((m for m in known.values() if m.get("last_seen_sf", "") >= cutoff), key=lambda m: m["subdomain"])
-    OUT.write_text(json.dumps({"updated": dt.date.today().isoformat(), "probed": len(subs), "appfolio": managers}, indent=1))
+                save(known, i)  # checkpoint: a timeout never loses what we found
+                print(f"  …{i}/{len(subs)} probed, {len(found)} with SF listings (saved)", file=sys.stderr)
+    save(known, len(subs))
+    managers = json.loads(OUT.read_text())["appfolio"]
     try:
         (Path(__file__).parent / "other_platforms.json").write_text(json.dumps(other_platform_hosts(), indent=1))
     except Exception as e:

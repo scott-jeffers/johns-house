@@ -14,12 +14,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python -u pipeline/listings/discover_appfolio.py
+      - run: timeout 270m python -u pipeline/listings/discover_appfolio.py || true  # stop before the job limit; checkpoints are kept
       - name: Commit if changed
         run: |
           git config user.name "johns-house-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add pipeline/listings/discovered.json pipeline/listings/other_platforms.json
+          git add pipeline/listings/discovered.json pipeline/listings/appfolio_candidates.json pipeline/listings/other_platforms.json 2>/dev/null || true
+          git add pipeline/listings/discovered.json
           git diff --cached --quiet || git commit -m "data: discovered SF property managers $(date -u +%F)"
           git pull --rebase
           git push
