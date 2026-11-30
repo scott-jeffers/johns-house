@@ -1,0 +1,24 @@
+name: Refresh data
+# Rebuilds rent benchmarks from the Rent Board inventory every night and keeps
+# a dated snapshot in data/history/, so we accumulate our own time series.
+on:
+  schedule: [{ cron: "17 11 * * *" }]   # ~3-4am Pacific
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python pipeline/build_rent_benchmarks.py
+        env: { SOCRATA_APP_TOKEN: "${{ secrets.SOCRATA_APP_TOKEN }}" }
+      - name: Commit if changed
+        run: |
+          git config user.name "johns-house-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data data/history
+          git diff --cached --quiet || git commit -m "data: refresh rent benchmarks $(date -u +%F)"
+          git push

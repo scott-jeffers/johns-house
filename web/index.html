@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>John's House — the truth about SF apartments</title>
+  <meta name="description" content="Free building report cards for San Francisco rentals, built from public city data: complaints, violations, evictions, real reported rents, transit and flood risk." />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./">John's House</a>
+      <nav>
+        <button data-tab="report" class="tab active">Building report</button>
+        <button data-tab="cost" class="tab">True cost</button>
+        <button data-tab="check" class="tab">Listing check</button>
+        <button data-tab="rents" class="tab">SF rents</button>
+        <button data-tab="shortlist" class="tab">Shortlist <span id="shortlist-count"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- REPORT -->
+    <section id="tab-report" class="panel active">
+      <div class="hero">
+        <h1>Know the building before you sign.</h1>
+        <p>Type any San Francisco address. We pull live city records on complaints, violations, evictions, the rents new tenants actually pay, transit and flood risk.</p>
+        <form id="search" class="search" autocomplete="off">
+          <input id="q" type="text" placeholder="e.g. 1440 Sacramento St" aria-label="San Francisco address" required />
+          <button type="submit">Get report</button>
+        </form>
+        <div id="candidates"></div>
+      </div>
+      <div id="report"></div>
+    </section>
+
+    <!-- COST -->
+    <section id="tab-cost" class="panel">
+      <h2>What will this place really cost per month?</h2>
+      <p class="muted">Rent is only part of it. Defaults are rough San Francisco estimates; change any number.</p>
+      <form id="cost" class="grid-form">
+        <label>Monthly rent <input name="rent" type="number" min="0" step="25" value="3000" /></label>
+        <label>Bedrooms
+          <select name="beds"><option>Studio</option><option selected>1BR</option><option>2BR</option><option>3BR</option><option>4BR+</option></select>
+        </label>
+        <label>Neighborhood <select name="hood" id="cost-hood"></select></label>
+        <label>Adults commuting by Muni <input name="riders" type="number" min="0" value="1" /></label>
+        <label>Electric + gas (PG&amp;E) <input name="energy" type="number" min="0" value="110" /></label>
+        <label>Water / trash (if not included) <input name="water" type="number" min="0" value="0" /></label>
+        <label>Internet <input name="internet" type="number" min="0" value="60" /></label>
+        <label>Parking <input name="parking" type="number" min="0" value="0" /></label>
+        <label>Renter's insurance <input name="insurance" type="number" min="0" value="15" /></label>
+        <label>Monthly fees (pet, amenity, trash, etc.) <input name="fees" type="number" min="0" value="0" /></label>
+      </form>
+      <div id="cost-out"></div>
+    </section>
+
+    <!-- LISTING CHECK -->
+    <section id="tab-check" class="panel">
+      <h2>Is this listing legit?</h2>
+      <p class="muted">Paste the basics from a Craigslist, Facebook or Zillow listing. We check them against city records and SF rental-scam patterns.</p>
+      <form id="check" class="grid-form">
+        <label class="wide">Listing address <input name="address" type="text" placeholder="123 Example St" required /></label>
+        <label>Asking rent <input name="rent" type="number" min="0" step="25" required /></label>
+        <label>Bedrooms
+          <select name="beds"><option>Studio</option><option selected>1BR</option><option>2BR</option><option>3BR</option><option>4BR+</option></select>
+        </label>
+        <fieldset class="wide">
+          <legend>Did the "landlord"…</legend>
+          <label class="cb"><input type="checkbox" name="noshow" /> say you can't see it in person (out of town, missionary, abroad)?</label>
+          <label class="cb"><input type="checkbox" name="wire" /> ask for payment by wire, Zelle, crypto, or gift cards?</label>
+          <label class="cb"><input type="checkbox" name="early" /> ask for a deposit or "hold fee" before a viewing or lease?</label>
+          <label class="cb"><input type="checkbox" name="rush" /> pressure you to decide today because "many people are interested"?</label>
+          <label class="cb"><input type="checkbox" name="offsite" /> move you off the platform to text or personal email right away?</label>
+          <label class="cb"><input type="checkbox" name="bigdeposit" /> ask for a security deposit over one month's rent?</label>
+        </fieldset>
+        <button type="submit" class="wide">Check listing</button>
+      </form>
+      <div id="check-out"></div>
+    </section>
+
+    <!-- RENTS -->
+    <section id="tab-rents" class="panel">
+      <h2>What new tenants actually pay, by neighborhood</h2>
+      <p class="muted" id="rents-method"></p>
+      <div class="filters">
+        <label>Bedrooms <select id="rents-beds"><option>Studio</option><option selected>1BR</option><option>2BR</option><option>3BR</option><option>4BR+</option></select></label>
+      </div>
+      <div id="rents-out"></div>
+    </section>
+
+    <!-- SHORTLIST -->
+    <section id="tab-shortlist" class="panel">
+      <h2>Your shortlist</h2>
+      <p class="muted">Saved on this device only.</p>
+      <div id="shortlist-out"></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Built entirely on free public data: <a href="https://datasf.org/opendata/">DataSF</a> (Dept. of Building Inspection, Rent Board, Fire Dept., Assessor, 311, SFMTA, MOHCD), <a href="https://msc.fema.gov/">FEMA flood maps</a>, HUD Fair Market Rents. Records can be incomplete or lag; verify anything important with the city. Not legal advice.</p>
+    <p>We deliberately don't show crime or demographic data, to stay clear of steering under fair housing law.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
