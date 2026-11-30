@@ -1,5 +1,6 @@
 import { findAddress, DATASETS } from "./datasf.js";
 import { buildReport, walkMinutes } from "./report.js";
+import { initListings, handleAddRoute, renderListings } from "./listings.js";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -30,6 +31,7 @@ document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () 
   showTab(t.dataset.tab);
   if (t.dataset.tab === "shortlist") renderShortlist();
   if (t.dataset.tab === "rents") renderRents();
+  if (t.dataset.tab === "listings") renderListings();
 }));
 
 // ---------------- shortlist (device-local) ----------------
@@ -49,7 +51,9 @@ $("#search").addEventListener("submit", async (e) => {
 window.addEventListener("hashchange", route);
 function route() {
   const m = location.hash.match(/^#\/r\/(.+)$/);
-  if (m) { showTab("report"); const q = decodeURIComponent(m[1]); $("#q").value = q; search(q); }
+  if (m) { showTab("report"); const q = decodeURIComponent(m[1]); $("#q").value = q; search(q); return; }
+  const add = location.hash.match(/^#\/add\/(.+)$/);
+  if (add) { showTab("listings"); handleAddRoute(decodeURIComponent(add[1])); history.replaceState(null, "", location.pathname); }
 }
 
 async function search(q) {
@@ -314,4 +318,4 @@ function renderShortlist() {
 }
 
 initCost();
-route();
+bench().then((b) => initListings(b)).then(route);

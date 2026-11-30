@@ -1,0 +1,82 @@
+// Grade every listing's building with the same report-card code the website uses,
+// and compare its rent to what new tenants actually pay nearby.
+//
+// In:  data/listings_raw.json, web/data/rent_benchmarks.json
+// Out: web/data/listings.json (what the Listings tab shows)
+// Cache: data/grade_cache.json (per parcel, refreshed after 7 days)
+//
+// Run: node pipeline/listings/grade_listings.js
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { findAddress } from "../../web/js/datasf.js";
+import { buildReport } from "../../web/js/report.js";
+
+const ROOT = new URL("../../", import.meta.url).pathname;
+const raw = JSON.parse(readFileSync(ROOT + "data/listings_raw.json", "utf8"));
+const bench = JSON.parse(readFileSync(ROOT + "web/data/rent_benchmarks.json", "utf8"));
+const cachePath = ROOT + "data/grade_cache.json";
+const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
+const addrCache = {};
+const today = new Date().toISOString().slice(0, 10);
+const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
+
+const bedsKey = (b) => (b == null ? null : b === 0 ? "Studio" : b >= 4 ? "4BR+" : `${Math.round(b)}BR`);
+
+async function gradeAddress(full) {
+  const street = full.split(/,\s*San Francisco/i)[0];
+  if (addrCache[street] !== undefined) return addrCache[street];
+  let result = null;
+  try {
+    const hits = await findAddress(street);
+    const hit = hits.find((h) => !h.approx);
+    if (hit) {
+      const c = cache[hit.parcel_number];
+      if (c && daysBetween(c.graded, today) < 7) result = c;
+      else {
+        const r = await buildReport(hit);
+        const yr = parseInt(r.assessor.year_property_built, 10) || null;
+        result = {
+          graded: today, parcel: hit.parcel_number, address: hit.address, nhood: hit.nhood,
+          lat: hit.lat, lon: hit.lon, grade: r.grade, score: r.score,
+          reasons: r.reasons.slice(0, 3).map((x) => x.why),
+          units: r.units, built: yr,
+          rentControlLikely: !!(yr && yr < 1979 && r.units >= 2),
+          complaints3: r.complaints3.length, openNovs: r.openNovs,
+          bart: r.bart.name, bartMin: Math.max(1, Math.round((r.bart.m * 1.3) / 80)),
+          muniStops: r.stops.length, flood: r.flood?.zone ?? null,
+        };
+        cache[hit.parcel_number] = result;
+      }
+    }
+  } catch (e) {
+    console.error(`  ! ${street}: ${e.message}`);
+  }
+  addrCache[street] = result;
+  return result;
+}
+
+const out = [];
+let i = 0;
+for (const l of raw.listings) {
+  i++;
+  const g = await gradeAddress(l.address_full);
+  const key = bedsKey(l.beds);
+  const hood = g?.nhood;
+  const b = (hood && bench.neighborhoods[hood]?.[key]) || bench.neighborhoods["All San Francisco"]?.[key];
+  const prices = l.price_history || [];
+  out.push({
+    ...l,
+    price_history: undefined,
+    beds_label: key,
+    days_listed: l.first_seen ? daysBetween(l.first_seen, today) : 0,
+    price_drop: prices.length > 1 && prices.at(-1)[1] < prices[0][1] ? prices[0][1] - prices.at(-1)[1] : 0,
+    market_median: b?.median ?? null,
+    vs_market: b && l.rent ? Math.round(((l.rent - b.median) / b.median) * 100) : null,
+    building: g,
+  });
+  if (i % 10 === 0) console.error(`  graded ${i}/${raw.listings.length}`);
+}
+
+writeFileSync(cachePath, JSON.stringify(cache));
+writeFileSync(ROOT + "web/data/listings.json", JSON.stringify({ updated: today, count: out.length, listings: out }, null, 1));
+const graded = out.filter((x) => x.building).length;
+console.error(`wrote web/data/listings.json: ${out.length} listings, ${graded} matched to a city parcel`);

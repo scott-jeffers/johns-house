@@ -117,6 +117,7 @@ export async function buildReport(addr) {
   const addressUnits = easUnits.ok ? +(easUnits.v[0]?.c || 0) : 0;
   const units = Math.max(1, assessorUnits, addressUnits);
   const isCondo = addressUnits > 1 && assessorUnits <= 1;
+  const unitsUnknown = assessorUnits === 0 && addressUnits === 0; // e.g. brand-new buildings
   const C = complaints.ok ? complaints.v : [];
   const N = novs.ok ? novs.v : [];
   const F = fire.ok ? fire.v : [];
@@ -149,7 +150,8 @@ export async function buildReport(addr) {
   let score = 100;
   const pen = (pts, why) => { if (pts > 0) { score -= pts; reasons.push({ pts, why }); } };
   const per10 = (complaints3.length / units) * 10;
-  pen(Math.min(30, Math.round(per10 * 4)), `${complaints3.length} building complaints in 3 years (${per10.toFixed(1)} per 10 units)`);
+  if (unitsUnknown) pen(Math.min(10, complaints3.length * 2), `${complaints3.length} building complaints in 3 years (unit count unknown)`);
+  else pen(Math.min(30, Math.round(per10 * 4)), `${complaints3.length} building complaints in 3 years (${per10.toFixed(1)} per 10 units)`);
   pen(Math.min(25, openNovs.size * 5), `${openNovs.size} open notice(s) of violation`);
   pen(Math.min(10, Math.max(0, novIds3.size - openNovs.size) * 2), `${novIds3.size} notice(s) of violation issued in 3 years`);
   if (unsafe) pen(15, "A violation flagged the building as unsafe");
@@ -177,7 +179,7 @@ export async function buildReport(addr) {
   const bart = BART.map(([name, la, lo]) => ({ name, m: metersBetween(here, [la, lo]) })).sort((x, y) => x.m - y.m)[0];
 
   return {
-    addr, units, isCondo, assessor: a, grade, score, reasons,
+    addr, units, isCondo, unitsUnknown, assessor: a, grade, score, reasons,
     complaints: C, complaints3, openComplaints, topics,
     novs: N, openNovs: openNovs.size, novs3: novIds3.size, unsafe,
     fire: F, openFire,

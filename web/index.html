@@ -14,7 +14,8 @@
     <div class="wrap">
       <a class="brand" href="./">John's House</a>
       <nav>
-        <button data-tab="report" class="tab active">Building report</button>
+        <button data-tab="listings" class="tab active">Listings</button>
+        <button data-tab="report" class="tab">Building report</button>
         <button data-tab="cost" class="tab">True cost</button>
         <button data-tab="check" class="tab">Listing check</button>
         <button data-tab="rents" class="tab">SF rents</button>
@@ -24,8 +25,40 @@
   </header>
 
   <main class="wrap">
+    <!-- LISTINGS -->
+    <section id="tab-listings" class="panel active">
+      <div class="hero">
+        <h1>SF rentals, graded.</h1>
+        <p>Every listing comes with its building's record from city data: complaints, violations, evictions, likely rent control, and how its rent compares to what new tenants actually pay nearby.</p>
+      </div>
+      <form id="listings-filters" class="filters-row" onsubmit="return false">
+        <select name="beds" aria-label="Bedrooms"><option value="">Any size</option><option>Studio</option><option>1BR</option><option>2BR</option><option>3BR</option><option>4BR+</option></select>
+        <input name="max" type="number" step="100" min="0" placeholder="Max rent" aria-label="Max rent" />
+        <select name="hood" id="f-hood" aria-label="Neighborhood"></select>
+        <select name="grade" aria-label="Minimum building grade"><option value="">Any grade</option><option value="A">A only</option><option value="B">B or better</option><option value="C">C or better</option></select>
+        <select name="src" aria-label="Source"><option value="all">All sources</option><option value="market">Market rate</option><option value="affordable">Affordable lotteries</option><option value="mine">Added by me</option></select>
+        <select name="sort" aria-label="Sort"><option value="value">Best value vs market</option><option value="grade">Best building</option><option value="cheapest">Cheapest</option><option value="newest">Newest</option></select>
+        <label class="cb"><input type="checkbox" name="rc" /> Likely rent-controlled</label>
+        <label class="cb"><input type="checkbox" name="saved" /> ★ Saved</label>
+      </form>
+      <div class="row-between"><span id="listings-count" class="muted"></span><button id="toggle-map" class="btn small ghost" type="button">Map</button></div>
+      <div id="listings-map" hidden></div>
+      <details id="add-panel" class="card add-panel">
+        <summary><b>+ Add a listing from Craigslist, Facebook or anywhere</b></summary>
+        <p class="muted">Paste the listing text (or its link plus address, price and bedrooms). We'll grade the building and check it for scam signs. Your added listings stay on this device.</p>
+        <form id="add-form">
+          <textarea id="add-text" rows="4" placeholder="$2,850 / 1br - 650ft2 - Sunny 1BR near Clement (inner richmond)&#10;Address: 412 6th Ave&#10;https://sfbay.craigslist.org/sfc/apa/d/..."></textarea>
+          <button type="submit">Grade &amp; add</button>
+        </form>
+        <div id="add-out"></div>
+        <p class="muted small">On a computer? Drag <a id="bookmarklet" class="btn small">+ John's House</a> to your bookmarks bar. Then on any Craigslist apartment posting, click it to import that listing.</p>
+      </details>
+      <div id="listings-out" class="listings-grid"></div>
+      <p class="muted small">Sources: <a href="https://housing.sfgov.org/">DAHLIA</a> (the city's affordable housing portal) and the public listing pages of SF property managers, refreshed nightly. We link to the original listing and don't copy photos or descriptions.</p>
+    </section>
+
     <!-- REPORT -->
-    <section id="tab-report" class="panel active">
+    <section id="tab-report" class="panel">
       <div class="hero">
         <h1>Know the building before you sign.</h1>
         <p>Type any San Francisco address. We pull live city records on complaints, violations, evictions, the rents new tenants actually pay, transit and flood risk.</p>

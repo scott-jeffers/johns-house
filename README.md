@@ -8,6 +8,8 @@ Listing sites show you photos and an asking price. John's House shows what they 
 
 | Feature | What you get | Why it's different |
 |---|---|---|
+| **Graded listings** | Current SF rentals, each tagged with its building's grade, % above/below what new tenants actually pay nearby, likely rent control, days listed, and price cuts. Filter by size, budget, neighborhood, grade; map view | No listing site shows the building's enforcement record or real market rents |
+| **Craigslist & any-site import** | Paste a listing, or use the bookmarklet on a Craigslist posting. It's graded, checked for scam signs, and added to your list | Grades the listings you're already looking at, wherever they are |
 | **Building report card** (A–F) | Building-inspection complaints, sorted into heat / pests / leaks / fire safety and more; open violations; unsafe flags; fire-code violations; seismic retrofit status; evictions on the block; permits | Big listing apps don't show city enforcement records |
 | **Rent-control check** | Flags likely rent-controlled units (multi-unit, built before 1979) | Huge for long-term cost, rarely shown |
 | **What new tenants actually pay** | Median *reported* rent for tenancies that started in the last 2 years, within 500 m and by neighborhood | Uses landlord filings with the Rent Board, not asking prices |
@@ -18,6 +20,16 @@ Listing sites show you photos and an asking price. John's House shows what they 
 | **Shortlist & share links** | Save buildings on your device, and share a report as a link | |
 
 We deliberately **don't** show crime or demographic data, to avoid steering under fair housing law.
+
+## Where listings come from
+
+| Source | How | Notes |
+|---|---|---|
+| **DAHLIA** (housing.sfgov.org) | Official public JSON API | City's affordable-housing lotteries and waitlists |
+| **Property managers' AppFolio pages** | Public listing pages; their robots.txt explicitly allows `/listings/listings`. We re-check robots.txt every run, wait 10 s between requests, and identify ourselves | List in `pipeline/listings/sources.json`. Add a manager by adding its subdomain |
+| **Craigslist, Facebook, Zillow…** | **User-initiated only**: you paste a listing or click the bookmarklet while viewing it | We don't crawl these sites. Their terms prohibit automated collection, and Craigslist has sued scrapers |
+
+We store facts (rent, beds, baths, sq ft, address, availability, title) and link back to the original. We don't copy photos or descriptions. Listings you add stay in your browser.
 
 ## How it works
 
@@ -30,10 +42,12 @@ web/                     Static site: no backend, no API keys, free to host
   data/rent_benchmarks.json   Built nightly by the pipeline
 pipeline/
   build_rent_benchmarks.py    Rent Board inventory → neighborhood × bedroom rents
+  listings/fetch_listings.py  DAHLIA + property-manager listings, price history
+  listings/grade_listings.js  Grades every listing with the same code as the site
 data/history/            Daily snapshots: our own rent time series grows every day
 .github/workflows/
   pages.yml              Deploys web/ to GitHub Pages
-  data.yml               Nightly data refresh + snapshot commit
+  data.yml               Nightly: rents, listings, grading; commits snapshots
 tests/smoke.test.js      Live end-to-end test against real addresses
 ```
 
@@ -95,7 +109,7 @@ Optional: add a free [Socrata app token](https://data.sf.gov/profile/edit/develo
 ## Roadmap
 
 1. **Landlord portfolios**: link buildings by owner (recorder documents or Secretary of State LLC filings) so you can see a landlord's record across every building they own.
-2. **Listing ingestion**: politely crawl public property-manager sites (AppFolio, RentCafe, Buildium) and the city's DAHLIA listings, then grade every listing automatically.
+2. **More listing sources**: discover more SF property managers (AppFolio, Buildium, RentCafe pages that allow crawling) and get listing feeds through partnerships.
 3. **Asking vs. actual**: compare snapshot asking rents to the Rent Board's reported rents to spot overpriced units.
 4. **Real commute times**: run OpenTripPlanner on the Muni/BART schedule feeds for door-to-door times.
 5. **Alerts**: notify you when a shortlisted building gets a new complaint or violation.

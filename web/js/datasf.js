@@ -59,9 +59,12 @@ const ORDINAL = {
 };
 
 export function normalizeAddress(input) {
-  let s = input.toUpperCase();
+  let s = input.toUpperCase().trim();
   s = s.replace(/,?\s*(SAN FRANCISCO|SF)\b.*$/, ""); // drop city/state/zip
-  s = s.replace(/\s*(#|APT\.?|UNIT|STE\.?|SUITE)\s*\S+$/, ""); // drop unit
+  s = s.replace(/,?\s*(#|APT\.?|UNIT|STE\.?|SUITE)\s*\S+$/, ""); // drop unit
+  s = s.replace(/\s+-\s*\w+$/, ""); // "901 TENNESSEE STREET - 402"
+  s = s.replace(/^(\d+)\s*-\s*\d+\b/, "$1"); // "3235-3237 16TH ST"
+  s = s.replace(/^(\d+)[A-Z]\b/, "$1"); // "1940A JEFFERSON"
   s = s.replace(/[.,]/g, " ").replace(/\s+/g, " ").trim();
   const parts = s.split(" ").map((w) => SUFFIX[w] || ORDINAL[w] || w);
   // EAS pads numbered streets: 3RD -> 03RD (for 1-9 only)

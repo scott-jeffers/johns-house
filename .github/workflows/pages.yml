@@ -1,8 +1,7 @@
 name: Deploy site
+# Only needed if Pages "Source" is set to "GitHub Actions". The live site currently
+# deploys from the main branch (root index.html redirects to web/), so this is manual-only.
 on:
-  push:
-    branches: [main]
-    paths: ["web/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read

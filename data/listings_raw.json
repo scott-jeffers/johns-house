@@ -1,0 +1,1434 @@
+{
+ "fetched": "2026-11-29",
+ "listings": [
+  {
+   "id": "dahlia:a0W7y00000L5DdFEAV:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L5DdFEAV",
+   "title": "Cielo: 1 BR \u00b7 Standard Lottery",
+   "address_full": "101 Santos St, San Francisco, CA 94134",
+   "rent": 1764,
+   "rent_max": 1764,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 503,
+   "available": "Apply by 2026-12-09",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 70.0,
+   "units_available": 4.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1764
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000L5DdFEAV:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L5DdFEAV",
+   "title": "Cielo: 2 BR \u00b7 Standard Lottery",
+   "address_full": "101 Santos St, San Francisco, CA 94134",
+   "rent": 2123,
+   "rent_max": 2123,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 769,
+   "available": "Apply by 2026-12-09",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 70.0,
+   "units_available": 11.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2123
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000L5DdFEAV:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L5DdFEAV",
+   "title": "Cielo: 3 BR \u00b7 Standard Lottery",
+   "address_full": "101 Santos St, San Francisco, CA 94134",
+   "rent": 2453,
+   "rent_max": 2453,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1022,
+   "available": "Apply by 2026-12-09",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 70.0,
+   "units_available": 6.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2453
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JaZE1EAN:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JaZE1EAN",
+   "title": "Normandy Apartments: Studio \u00b7 Waitlist Listing",
+   "address_full": "1155 Ellis St, San Francisco, CA 94109",
+   "rent": 2102,
+   "rent_max": 2669,
+   "rent_note": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": 450,
+   "available": "Apply by 2026-12-04",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 120.0,
+   "units_available": 34.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2102
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JaZE1EAN:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JaZE1EAN",
+   "title": "Normandy Apartments: 1 BR \u00b7 Waitlist Listing",
+   "address_full": "1155 Ellis St, San Francisco, CA 94109",
+   "rent": 2392,
+   "rent_max": 3041,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 610,
+   "available": "Apply by 2026-12-04",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 120.0,
+   "units_available": 3.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2392
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000IbxrZEAR:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000IbxrZEAR",
+   "title": "1101 Connecticut Waitlist: Studio \u00b7 Waitlist Listing",
+   "address_full": "1101 Connecticut St, San Francisco, CA 94107",
+   "rent": 1264,
+   "rent_max": 1546,
+   "rent_note": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": 646,
+   "available": "Apply by 2026-12-02",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 60.0,
+   "units_available": 0.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1264
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000IbxrZEAR:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000IbxrZEAR",
+   "title": "1101 Connecticut Waitlist: 1 BR \u00b7 Waitlist Listing",
+   "address_full": "1101 Connecticut St, San Francisco, CA 94107",
+   "rent": 1431,
+   "rent_max": 1755,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 695,
+   "available": "Apply by 2026-12-02",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 60.0,
+   "units_available": 1.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1431
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000IbxrZEAR:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000IbxrZEAR",
+   "title": "1101 Connecticut Waitlist: 2 BR \u00b7 Waitlist Listing",
+   "address_full": "1101 Connecticut St, San Francisco, CA 94107",
+   "rent": 1603,
+   "rent_max": 1968,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 893,
+   "available": "Apply by 2026-12-02",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 60.0,
+   "units_available": 1.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1603
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000IbxrZEAR:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000IbxrZEAR",
+   "title": "1101 Connecticut Waitlist: 3 BR \u00b7 Waitlist Listing",
+   "address_full": "1101 Connecticut St, San Francisco, CA 94107",
+   "rent": 2174,
+   "rent_max": 2174,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1204,
+   "available": "Apply by 2026-12-02",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 60.0,
+   "units_available": 0.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2174
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000L0PAPEA3:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
+   "title": "160 Freelon: Studio \u00b7 Standard Lottery",
+   "address_full": "160 Freelon Street, San Francisco, CA 94107",
+   "rent": 528,
+   "rent_max": 1657,
+   "rent_note": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": 405,
+   "available": "Apply by 2026-11-20",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 64.0,
+   "units_available": 15.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     528
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000L0PAPEA3:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
+   "title": "160 Freelon: 1 BR \u00b7 Standard Lottery",
+   "address_full": "160 Freelon Street, San Francisco, CA 94107",
+   "rent": 1355,
+   "rent_max": 1749,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 545,
+   "available": "Apply by 2026-11-20",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 64.0,
+   "units_available": 10.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1355
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000L0PAPEA3:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
+   "title": "160 Freelon: 2 BR \u00b7 Standard Lottery",
+   "address_full": "160 Freelon Street, San Francisco, CA 94107",
+   "rent": 651,
+   "rent_max": 2574,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 738,
+   "available": "Apply by 2026-11-20",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 77.0,
+   "units_available": 14.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     651
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000L0PAPEA3:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
+   "title": "160 Freelon: 3 BR \u00b7 Standard Lottery",
+   "address_full": "160 Freelon Street, San Francisco, CA 94107",
+   "rent": 709,
+   "rent_max": 2938,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1048,
+   "available": "Apply by 2026-11-20",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 80.0,
+   "units_available": 18.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     709
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JXbPFEA1:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
+   "title": "1830 Alemany Unit 201 316 406 620: Studio \u00b7 Standard Lottery",
+   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
+   "rent": 1560,
+   "rent_max": 2836,
+   "rent_note": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": 365,
+   "available": "Apply by 2026-11-14",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 130.0,
+   "units_available": 1.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1560
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JXbPFEA1:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
+   "title": "1830 Alemany Unit 201 316 406 620: 1 BR \u00b7 Standard Lottery",
+   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
+   "rent": 1784,
+   "rent_max": 3243,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 450,
+   "available": "Apply by 2026-11-14",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 130.0,
+   "units_available": 0.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1784
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JXbPFEA1:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
+   "title": "1830 Alemany Unit 201 316 406 620: 2 BR \u00b7 Standard Lottery",
+   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
+   "rent": 2006,
+   "rent_max": 3648,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 700,
+   "available": "Apply by 2026-11-14",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 130.0,
+   "units_available": 2.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2006
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JXbPFEA1:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
+   "title": "1830 Alemany Unit 201 316 406 620: 3 BR \u00b7 Standard Lottery",
+   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
+   "rent": 2229,
+   "rent_max": 4053,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 900,
+   "available": "Apply by 2026-11-14",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 130.0,
+   "units_available": 1.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2229
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000KAajREAT:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000KAajREAT",
+   "title": "Luca: 1 BR \u00b7 Standard Lottery",
+   "address_full": "1652 Sunnydale Ave, San Francisco, CA 94134",
+   "rent": 1749,
+   "rent_max": 1749,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 516,
+   "available": "Apply by 2026-10-23",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 60.0,
+   "units_available": 6.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1749
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000KAajREAT:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000KAajREAT",
+   "title": "Luca: 2 BR \u00b7 Standard Lottery",
+   "address_full": "1652 Sunnydale Ave, San Francisco, CA 94134",
+   "rent": 2101,
+   "rent_max": 2101,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 740,
+   "available": "Apply by 2026-10-23",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 60.0,
+   "units_available": 15.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2101
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000KAajREAT:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000KAajREAT",
+   "title": "Luca: 3 BR \u00b7 Standard Lottery",
+   "address_full": "1652 Sunnydale Ave, San Francisco, CA 94134",
+   "rent": 2426,
+   "rent_max": 2426,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1002,
+   "available": "Apply by 2026-10-23",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 60.0,
+   "units_available": 2.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2426
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JBEBBEA5:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JBEBBEA5",
+   "title": "3235-3237 16th Street: 1 BR \u00b7 Waitlist Listing",
+   "address_full": "3235-3237 16th Street, San Francisco, CA 94103",
+   "rent": 2441,
+   "rent_max": 2441,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 450,
+   "available": "Apply by 2026-09-19",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 80.0,
+   "units_available": 0.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2441
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JBEBBEA5:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JBEBBEA5",
+   "title": "3235-3237 16th Street: 2 BR \u00b7 Waitlist Listing",
+   "address_full": "3235-3237 16th Street, San Francisco, CA 94103",
+   "rent": 3464,
+   "rent_max": 3464,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 722,
+   "available": "Apply by 2026-09-19",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 100.0,
+   "units_available": 0.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3464
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000JBEBBEA5:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000JBEBBEA5",
+   "title": "3235-3237 16th Street: 3 BR \u00b7 Waitlist Listing",
+   "address_full": "3235-3237 16th Street, San Francisco, CA 94103",
+   "rent": 3833,
+   "rent_max": 3833,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1227,
+   "available": "Apply by 2026-09-19",
+   "pets": null,
+   "affordable": true,
+   "ami_max": 100.0,
+   "units_available": 0.0,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3833
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:bf99dab8-515f-4ea5-8340-41de18d89fe3",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/bf99dab8-515f-4ea5-8340-41de18d89fe3",
+   "title": "2br 2ba Inner Sunset",
+   "address_full": "1377 9th Ave, San Francisco, CA 94122",
+   "rent": 5500,
+   "beds": 3.0,
+   "baths": 3.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:4dbb385e-27cf-4a6b-9ea5-253589034832",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/4dbb385e-27cf-4a6b-9ea5-253589034832",
+   "title": "*** 1 bed + Den. Fully Furnished! Financial District. Great Price***",
+   "address_full": "74 New Montgomery Street #512, San Francisco, CA 94105",
+   "rent": 4200,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 832,
+   "available": "12/4/26",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     4200
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:2a2515e1-3812-4999-a5ce-2b9b9ffcf1e1",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/2a2515e1-3812-4999-a5ce-2b9b9ffcf1e1",
+   "title": "Furnished or Unfurnished Light filled, Spacious Condo, Easy 280, 101 and Silicon Valley access - Gustavo Lopez, AMSI",
+   "address_full": "5800 3rd Street #1418, San Francisco, CA 94124",
+   "rent": 5250,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1500,
+   "available": "12/1/26",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5250
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:0c4dbc9e-6adb-4990-af04-0b91f46a6299",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/0c4dbc9e-6adb-4990-af04-0b91f46a6299",
+   "title": "Beautifully Updated 2-Bedroom, 1-Bathroom Condo",
+   "address_full": "838 Potrero Ave, Unit A, San Francisco, CA 94110",
+   "rent": 5750,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5750
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:123bd5d1-e51c-4b15-b079-b3f28fdb4898",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/123bd5d1-e51c-4b15-b079-b3f28fdb4898",
+   "title": "Panoramic views of San Francisco Bay and GG Bridge. Remodeled Gourmet Kitchen w/updated baths, jacuzzi tub and parking!",
+   "address_full": "47 Grenard Terrace, San Francisco, CA 94109",
+   "rent": 9499,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1250,
+   "available": "12/1/26",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     9499
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:c1229cec-297a-4bef-9d8a-73b6b962397a",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/c1229cec-297a-4bef-9d8a-73b6b962397a",
+   "title": "3 Bedroom + Bonus room/3.5 Bathroom Townhome | AMSI | Alexandr Metlinski",
+   "address_full": "15 Kirkwood Ave, San Francisco, CA 94124",
+   "rent": 6900,
+   "beds": 3.0,
+   "baths": 3.5,
+   "sqft": 2050,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     6900
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:79278939-36fc-49f2-b514-37be53de905f",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/79278939-36fc-49f2-b514-37be53de905f",
+   "title": "SF South Beach: Spacious 2BR/2BA with Views, Balcony, Parking & Storage",
+   "address_full": "403 Main St #601N, San Francisco, CA 94105",
+   "rent": 6800,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1088,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     6800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:13317fe9-9dc3-41a4-b136-79aef9d661e2",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/13317fe9-9dc3-41a4-b136-79aef9d661e2",
+   "title": "Rare opportunity to rent in a new building, beautiful top of the line condo w/elevator and roof deck!",
+   "address_full": "225 Shipley #6, San Francisco, CA 94107",
+   "rent": 3500,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 580,
+   "available": "1/12/27",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:232d9b48-461a-4e2f-b55e-8d40ce7e10e5",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/232d9b48-461a-4e2f-b55e-8d40ce7e10e5",
+   "title": "Mid-Term Occupancy, Telegraph Hill Furnished Condo- 1 Car Parking- 24 Hour Doorman - Fitness Center",
+   "address_full": "240 Lombard Street #832, San Francisco, CA 94111",
+   "rent": 5950,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 597,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5950
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:a210c125-4d91-4c27-b3ad-e053b3b47a61",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/a210c125-4d91-4c27-b3ad-e053b3b47a61",
+   "title": "Big flat w/high ceilings, hardwood floors, washer/dryer in unit, 1 car garage included!",
+   "address_full": "1946 Buchanan, San Francisco, CA 94115",
+   "rent": 7999,
+   "beds": 3.0,
+   "baths": 1.0,
+   "sqft": 1250,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     7999
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:66eca741-6851-4ca8-88cc-016fb3ef078c",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/66eca741-6851-4ca8-88cc-016fb3ef078c",
+   "title": "1 Bedroom House-Cottage 2 Blocks From From Alamo Square",
+   "address_full": "860 Fell Street #C, San Francisco, CA 94117",
+   "rent": 5000,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 750,
+   "available": "12/5/26",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:ec2184fc-2fe3-479d-9494-9e115a862202",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/ec2184fc-2fe3-479d-9494-9e115a862202",
+   "title": "AVAILABLE NOW! 4 Bedroom/3 Bath Single Family Home in Bernal Heights - AMSI/Mo Couture",
+   "address_full": "44 Bradford Street, San Francisco, CA 94110",
+   "rent": 15000,
+   "beds": 4.0,
+   "baths": 3.0,
+   "sqft": 2226,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     15000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:b8bc2d3a-a2e2-4c90-aec0-42842c57826d",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/b8bc2d3a-a2e2-4c90-aec0-42842c57826d",
+   "title": "Beautiful 3 Bedroom 2 Bath Potrero Hill Home with Private Backyard & 2-Car Garage",
+   "address_full": "507 Potrero Ave, San Francisco, CA 94110",
+   "rent": 14000,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1694,
+   "available": "12/1/26",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     14000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:579020cd-0426-4648-a036-c8a804312b5e",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/579020cd-0426-4648-a036-c8a804312b5e",
+   "title": "Rare Golden Gate Heights home with stunning views, 3 decks, big yard and hot tub!",
+   "address_full": "862 Pacheco, San Francisco, CA 94116",
+   "rent": 11999,
+   "beds": 3.0,
+   "baths": 3.0,
+   "sqft": 2000,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     11999
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:d4e034aa-5ad3-4f47-9fbd-b0d74c893dc8",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/d4e034aa-5ad3-4f47-9fbd-b0d74c893dc8",
+   "title": "Ground-Level Retail Opportunity | High Foot Traffic | Flexible Lease Terms | SoMa",
+   "address_full": "23 Boardman Place #C - LTBP23C, San Francisco, CA 94103",
+   "rent": 1250,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 400,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     1250
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:2716cedb-5d2f-4a80-8b1a-5f8b5ebfc21b",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/2716cedb-5d2f-4a80-8b1a-5f8b5ebfc21b",
+   "title": "Newly remodeled kitchen, spacious SF apartment w/valet parking and doorman building",
+   "address_full": "1000 Green Street #802, San Francisco, CA 94133",
+   "rent": 8500,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": null,
+   "available": "12/1/26",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     8500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:dfe1dd02-4265-40a3-b51a-f7aad710bb9a",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/dfe1dd02-4265-40a3-b51a-f7aad710bb9a",
+   "title": "Newly Renovated 3 Bedroom 2 Bath in the Bayview",
+   "address_full": "1784 McKinnon Ave, Unit C, San Francisco, CA 94124",
+   "rent": 4495,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1000,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     4495
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:dbd605c1-c4a9-42a5-9f02-211a05599102",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/dbd605c1-c4a9-42a5-9f02-211a05599102",
+   "title": "Newer Apartments With Dynamic Roof Deck!",
+   "address_full": "363 6th St, Unit 710, San Francisco, CA 94103",
+   "rent": 2830,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 390,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2830
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:2c4622c3-2619-48a7-bc65-0ba912b15056",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/2c4622c3-2619-48a7-bc65-0ba912b15056",
+   "title": "Newer Apartments With Dynamic Roof Deck!",
+   "address_full": "363 6th St, Unit 313, San Francisco, CA 94103",
+   "rent": 5500,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 965,
+   "available": "12/1/26",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:11f8d3d8-e503-4133-aca7-020bf53f8646",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/11f8d3d8-e503-4133-aca7-020bf53f8646",
+   "title": "Newer Apartments in the Excelsior with Dynamic Roof Deck!",
+   "address_full": "1830 Alemany Blvd. - 1830 Alemany Blvd., Unit 201, San Francisco, CA 94112",
+   "rent": 3330,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 950,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3330
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:26c82913-9d18-40a5-b759-f223fb2b7608",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/26c82913-9d18-40a5-b759-f223fb2b7608",
+   "title": "New Apartments in the Excelsior with Dynamic Roof Deck!",
+   "address_full": "4742 Mission Street - 4742 Mission Street, Unit 804, San Francisco, CA 94112",
+   "rent": 0,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 390,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": []
+  },
+  {
+   "id": "appfolio:apg:df123dcd-550b-4a8e-91f0-103cf454bdc4",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/df123dcd-550b-4a8e-91f0-103cf454bdc4",
+   "title": "Sunny 4 Bedroom 2 Bath with DEN! W/D and Private Deck in the Mission!",
+   "address_full": "1196 Treat Ave, San Francisco, CA 94110",
+   "rent": 8950,
+   "beds": 4.0,
+   "baths": 2.0,
+   "sqft": 1450,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     8950
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/6cf5af90-22c6-492b-b476-f97a35ae9a76",
+   "title": "Spacious 1,800 SQFT Potrero Hill Loft | 2-Bedroom | Private Garage & In-Unit Laundry!",
+   "address_full": "2111 26th Street #101, San Francisco, CA 94107",
+   "rent": 5395,
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": 1800,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5395
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:2c55671a-59a4-45e8-a039-2ed2b854c6c4",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/2c55671a-59a4-45e8-a039-2ed2b854c6c4",
+   "title": "Top Floor 2-Bedroom w/ Parking Included! Close to Ocean Beach!",
+   "address_full": "3131 Vicente St. #303, San Francisco, CA 94116",
+   "rent": 4195,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1366,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     4195
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:67fa7336-89e0-405b-a781-b39c0cf5c1e7",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/67fa7336-89e0-405b-a781-b39c0cf5c1e7",
+   "title": "Unique Studio, Ground Floor, Great Location (Pac Heights)",
+   "address_full": "2299 Pacific Avenue #11, San Francisco, CA 94115-1427",
+   "rent": 3095,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3095
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:c59e6349-504f-4036-8e16-0b4b74f128f5",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/c59e6349-504f-4036-8e16-0b4b74f128f5",
+   "title": "Charming Studio in Cow Hollow",
+   "address_full": "1911 Greenwich St. Apt 7, San Francisco, CA 94123",
+   "rent": 3095,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3095
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:41014e30-c3c9-4370-b8e9-b0696344e4a2",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/41014e30-c3c9-4370-b8e9-b0696344e4a2",
+   "title": "Top Floor | One Bedroom Apartment in Cow Hollow",
+   "address_full": "1911 Greenwich St. Apt 6, San Francisco, CA 94123",
+   "rent": 4295,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     4295
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:ggproperties:ff3c57de-0ac5-4d42-a31a-10df34ff5f21",
+   "source": "appfolio",
+   "source_name": "GG Properties",
+   "url": "https://ggproperties.appfolio.com/listings/detail/ff3c57de-0ac5-4d42-a31a-10df34ff5f21",
+   "title": "Dolores Heights - 2 BR, 1 BA Apartment 927 Sq. Ft. - 3D Virtual Tour, Top Unit Flat, Washer & Dryer",
+   "address_full": "120 San Jose Avenue, Unit 1/2, San Francisco, CA 94110",
+   "rent": 5250,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 927,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5250
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:ggproperties:27c6b367-6f5c-4d60-8f4d-dcca375c6597",
+   "source": "appfolio",
+   "source_name": "GG Properties",
+   "url": "https://ggproperties.appfolio.com/listings/detail/27c6b367-6f5c-4d60-8f4d-dcca375c6597",
+   "title": "Potrero Hill - 2 BR, 1 BA Apartment 850 Sq. Ft. - 3D Virtual Tour, 1-Car Garage/Backyard",
+   "address_full": "1145 Rhode Island Street, San Francisco, CA 94107",
+   "rent": 5500,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 850,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gordon:852db9fa-581b-400e-823b-e2cc9f8e632e",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/852db9fa-581b-400e-823b-e2cc9f8e632e",
+   "title": "Prime Location Three Bedroom Unit in Alamo Square - Contact for Showing Schedule!",
+   "address_full": "930 Hayes Street - 04, San Francisco, CA 94117",
+   "rent": 6200,
+   "beds": 3.0,
+   "baths": 1.0,
+   "sqft": 931,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     6200
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gordon:ed6530e6-82c6-4698-a5fc-25b84a302a5e",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/ed6530e6-82c6-4698-a5fc-25b84a302a5e",
+   "title": "Prime Location Top Floor Two Bedroom Unit in Charming Victorian - Please Contact for Showing Availability!",
+   "address_full": "2277 Washington Street - #7, San Francisco, CA 94115",
+   "rent": 5500,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 832,
+   "available": null,
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gordon:e6d25b2c-ba08-4a8e-af7b-c6da9ad45617",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/e6d25b2c-ba08-4a8e-af7b-c6da9ad45617",
+   "title": "Elegant Flat in Inner Mission - Please Contact for Showing Availability!",
+   "address_full": "417 Capp Street, San Francisco, CA 94110",
+   "rent": 10000,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 2000,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     10000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gordon:0786a37f-62c8-4a9a-96be-b6600b3c3bca",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/0786a37f-62c8-4a9a-96be-b6600b3c3bca",
+   "title": "Completely Renovated Light Filled Unit - Please Contact for Showing Availability!",
+   "address_full": "917 Irving Street - #2, San Francisco, CA 94122",
+   "rent": 4600,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 866,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     4600
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:luminor:6f333e1d-e6cd-4711-964e-feb5e450e01d",
+   "source": "appfolio",
+   "source_name": "Luminor",
+   "url": "https://luminor.appfolio.com/listings/detail/6f333e1d-e6cd-4711-964e-feb5e450e01d",
+   "title": "Updated 2BR2BA Potrero Hill Top Floor Flat with In-unit W/D!",
+   "address_full": "116 Texas Street, San Francisco, CA 94107",
+   "rent": 5500,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:luminor:5260755f-b2a5-4299-bba2-3a80ed5a0e84",
+   "source": "appfolio",
+   "source_name": "Luminor",
+   "url": "https://luminor.appfolio.com/listings/detail/5260755f-b2a5-4299-bba2-3a80ed5a0e84",
+   "title": "Mid Floor, Sun-Drenched Updated 2-Bedroom Unit on Bustling Taraval Street",
+   "address_full": "1429 Taraval St, San Francisco, CA 94116",
+   "rent": 5800,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 1461,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:luminor:cc5b7bc5-c583-42a6-98a6-fb9c198dcfb7",
+   "source": "appfolio",
+   "source_name": "Luminor",
+   "url": "https://luminor.appfolio.com/listings/detail/cc5b7bc5-c583-42a6-98a6-fb9c198dcfb7",
+   "title": "Crocker Amazon \u2022 Ground-Floor 2 Bedroom, 1 Bath",
+   "address_full": "130 S Hill Blvd - Lower Level, San Francisco, CA 94112",
+   "rent": 2700,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 844,
+   "available": "NOW",
+   "pets": "",
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     2700
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:1ec2d1a7-f4ca-495f-8030-c27bd28c6125",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/1ec2d1a7-f4ca-495f-8030-c27bd28c6125",
+   "title": "Sun-Kissed Serenity in Diamond Heights \u2013 Resort-Style Living Above the City",
+   "address_full": "95 Red Rock Way, #M207, San Francisco, CA 94131",
+   "rent": 3350,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 592,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3350
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:b6880d94-1abf-4d4f-889e-89b89b6587d2",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/b6880d94-1abf-4d4f-889e-89b89b6587d2",
+   "title": "A Hidden Gem in San Francisco's Charming Dogpatch",
+   "address_full": "901 Tennessee Street - 402, San Francisco, CA 94107",
+   "rent": 3500,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 396,
+   "available": "NOW",
+   "pets": null,
+   "affordable": false,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     3500
+    ]
+   ]
+  }
+ ]
+}

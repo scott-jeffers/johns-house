@@ -3,6 +3,13 @@
 import { findAddress, normalizeAddress } from "../web/js/datasf.js";
 import { buildReport } from "../web/js/report.js";
 import assert from "node:assert/strict";
+import { parseListingText } from "../web/js/listings.js";
+
+const pl = parseListingText("$3,100 / 2br - 900ft2 - Bright flat\nAddress: 1340 9th Ave\nhttps://sfbay.craigslist.org/sfc/apa/d/x/1.html");
+assert.deepEqual([pl.rent, pl.beds, pl.sqft, pl.address, pl.url], [3100, 2, 900, "1340 9th Ave", "https://sfbay.craigslist.org/sfc/apa/d/x/1.html"]);
+assert.equal(parseListingText("Charming studio, $2,195/mo at 345 6th St").beds, 0);
+assert.equal(normalizeAddress("901 Tennessee Street - 402, San Francisco, CA 94107"), "901 TENNESSEE ST");
+assert.equal(normalizeAddress("3235-3237 16th Street"), "3235 16TH ST");
 
 assert.equal(normalizeAddress("1440 Sacramento Street, San Francisco, CA 94109"), "1440 SACRAMENTO ST");
 assert.equal(normalizeAddress("500 3rd St Apt 4"), "500 03RD ST");

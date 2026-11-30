@@ -1,0 +1,13 @@
+{
+  "_comment": "Public listing pages of San Francisco property managers hosted on AppFolio. Each site's robots.txt explicitly allows /listings/listings (Crawl-delay: 10); the fetcher re-checks robots.txt every run. Add a manager by adding its subdomain. discover_appfolio.py can suggest more.",
+  "appfolio": [
+    { "subdomain": "amsires", "name": "AMSI" },
+    { "subdomain": "apg", "name": "Apartment Group (APG)" },
+    { "subdomain": "chandlerproperties", "name": "Chandler Properties" },
+    { "subdomain": "ggproperties", "name": "GG Properties" },
+    { "subdomain": "gordon", "name": "Gordon Property Management" },
+    { "subdomain": "luminor", "name": "Luminor" },
+    { "subdomain": "vestaassetmgmt", "name": "Vesta Asset Management" },
+    { "subdomain": "fadcal", "name": "FADCAL" }
+  ]
+}
