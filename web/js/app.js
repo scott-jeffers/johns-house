@@ -1,6 +1,7 @@
 import { findAddress, DATASETS } from "./datasf.js";
 import { buildReport, walkMinutes } from "./report.js";
-import { initListings, handleAddRoute, renderListings } from "./listings.js";
+import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js";
+import { initMap, showMap } from "./map.js";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -32,6 +33,7 @@ document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () 
   if (t.dataset.tab === "shortlist") renderShortlist();
   if (t.dataset.tab === "rents") renderRents();
   if (t.dataset.tab === "listings") renderListings();
+  if (t.dataset.tab === "map") showMap();
 }));
 
 // ---------------- shortlist (device-local) ----------------
@@ -318,4 +320,5 @@ function renderShortlist() {
 }
 
 initCost();
-bench().then((b) => initListings(b)).then(route);
+bench().then(async (b) => { await initListings(b); initMap(b, allListings); }).then(route);
+if (window.innerWidth < 560) { const box = document.getElementById("map-layers-box"); if (box) box.open = false; }

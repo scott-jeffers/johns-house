@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="t d">
+  <title id="t">John's House</title>
+  <desc id="d">A friendly man waving in front of a San Francisco Victorian house, with a slim pitbull with pointy ears and a fluffy malamute beside him.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde7c8"/><stop offset="1" stop-color="#f7f5f0"/></linearGradient>
+  </defs>
+
+  <!-- sky, sun, fog, hills -->
+  <rect width="420" height="300" fill="url(#sky)"/>
+  <circle cx="355" cy="58" r="26" fill="#f6c453"/>
+  <path d="M20 70 q20-14 40 0 q18-10 34 2 q-10 10-74 -2z" fill="#fff" opacity=".85"/>
+  <path d="M250 40 q16-10 32 0 q14-8 26 2 q-8 8-58 -2z" fill="#fff" opacity=".8"/>
+  <path d="M0 200 Q90 150 190 188 T420 175 V300 H0z" fill="#cfe0c3"/>
+
+  <!-- the house: SF Victorian -->
+  <g>
+    <rect x="70" y="105" width="150" height="140" fill="#e9a3a0"/>
+    <path d="M62 108 L145 50 L228 108z" fill="#b5462b"/>
+    <path d="M78 105 L145 60 L212 105z" fill="#f3c6b8"/>
+    <circle cx="145" cy="88" r="9" fill="#fff8ee" stroke="#b5462b" stroke-width="3"/>
+    <!-- trim -->
+    <rect x="66" y="104" width="158" height="7" fill="#fff8ee"/>
+    <rect x="66" y="171" width="158" height="6" fill="#fff8ee"/>
+    <!-- bay windows -->
+    <g fill="#fff8ee"><rect x="84" y="118" width="38" height="44" rx="3"/><rect x="168" y="118" width="38" height="44" rx="3"/></g>
+    <g fill="#9cc7d9"><rect x="89" y="123" width="12" height="34"/><rect x="105" y="123" width="12" height="34"/><rect x="173" y="123" width="12" height="34"/><rect x="189" y="123" width="12" height="34"/></g>
+    <rect x="130" y="120" width="30" height="40" rx="15" fill="#9cc7d9" stroke="#fff8ee" stroke-width="4"/>
+    <!-- door + stairs -->
+    <rect x="128" y="186" width="34" height="52" rx="3" fill="#2f5d62"/>
+    <circle cx="155" cy="213" r="2.5" fill="#f6c453"/>
+    <path d="M128 186 a17 17 0 0 1 34 0" fill="#fff8ee"/>
+    <rect x="86" y="188" width="30" height="34" rx="2" fill="#9cc7d9" stroke="#fff8ee" stroke-width="4"/>
+    <rect x="174" y="188" width="30" height="34" rx="2" fill="#9cc7d9" stroke="#fff8ee" stroke-width="4"/>
+    <g fill="#d9cfc0"><rect x="122" y="238" width="46" height="6"/><rect x="117" y="244" width="56" height="6"/><rect x="112" y="250" width="66" height="6"/></g>
+    <!-- flower box -->
+    <rect x="84" y="162" width="38" height="6" fill="#7a4b2a"/>
+    <g fill="#e65c4f"><circle cx="90" cy="160" r="3"/><circle cx="100" cy="159" r="3"/><circle cx="110" cy="160" r="3"/></g>
+  </g>
+
+  <!-- ground -->
+  <path d="M0 255 H420 V300 H0z" fill="#b9d3a6"/>
+  <path d="M0 255 H420" stroke="#9fbf8a" stroke-width="3"/>
+
+  <!-- MALAMUTE (big, fluffy, grey and white, curled tail) -->
+  <g transform="translate(232 196)">
+    <path d="M66 22 q34 -18 30 -46 q-2 -14 -12 -10 q8 12 -4 26 q-10 12 -22 16z" fill="#6f7782"/>
+    <path d="M78 -4 q10 4 4 16 q-4 8 -14 12" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="44" cy="36" rx="40" ry="24" fill="#6f7782"/>
+    <ellipse cx="38" cy="44" rx="26" ry="14" fill="#f4f1ec"/>
+    <g fill="#6f7782"><rect x="12" y="48" width="12" height="22" rx="6"/><rect x="62" y="48" width="12" height="22" rx="6"/></g>
+    <g fill="#f4f1ec"><rect x="26" y="50" width="12" height="20" rx="6"/><rect x="48" y="50" width="12" height="20" rx="6"/></g>
+    <!-- head -->
+    <path d="M-6 6 L-2 -22 L12 -6z" fill="#6f7782"/>
+    <path d="M30 6 L28 -22 L14 -6z" fill="#6f7782"/>
+    <path d="M-2 2 L0 -14 L9 -5z" fill="#d9b9ad"/>
+    <path d="M26 2 L26 -14 L17 -5z" fill="#d9b9ad"/>
+    <ellipse cx="12" cy="12" rx="22" ry="19" fill="#6f7782"/>
+    <path d="M12 -4 q-9 6 -12 20 q12 14 24 0 q-3 -14 -12 -20z" fill="#f4f1ec"/>
+    <ellipse cx="12" cy="24" rx="12" ry="9" fill="#f4f1ec"/>
+    <circle cx="4" cy="11" r="2.6" fill="#2b2622"/><circle cx="20" cy="11" r="2.6" fill="#2b2622"/>
+    <circle cx="4.8" cy="10.2" r=".9" fill="#fff"/><circle cx="20.8" cy="10.2" r=".9" fill="#fff"/>
+    <ellipse cx="12" cy="20" rx="4" ry="3" fill="#2b2622"/>
+    <path d="M7 26 q5 5 10 0" stroke="#2b2622" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M10 28 q2 7 5 0z" fill="#e8807a"/>
+  </g>
+
+  <!-- JOHN (friendly, waving, flannel) -->
+  <g transform="translate(176 140)">
+    <!-- legs + shoes -->
+    <rect x="12" y="78" width="12" height="40" rx="5" fill="#3a5a8c"/>
+    <rect x="28" y="78" width="12" height="40" rx="5" fill="#3a5a8c"/>
+    <ellipse cx="16" cy="119" rx="10" ry="5" fill="#2b2622"/>
+    <ellipse cx="36" cy="119" rx="10" ry="5" fill="#2b2622"/>
+    <!-- torso: flannel -->
+    <path d="M4 40 q0 -14 22 -14 q22 0 22 14 v42 h-44z" fill="#c0392b"/>
+    <g stroke="#8e2a20" stroke-width="2.5" opacity=".7"><path d="M14 28 v54"/><path d="M38 28 v54"/><path d="M4 50 h44"/><path d="M4 66 h44"/></g>
+    <path d="M20 27 l6 10 l6 -10" fill="#f4e4d0"/>
+    <!-- arm holding leash -->
+    <path d="M6 42 q-10 18 -6 34" stroke="#c0392b" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="0" cy="77" r="5" fill="#e0ac84"/>
+    <!-- waving arm -->
+    <path d="M46 42 q16 -6 20 -30" stroke="#c0392b" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="67" cy="8" r="6.5" fill="#e0ac84"/>
+    <g stroke="#b5462b" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M76 0 l6 -4"/><path d="M78 9 l7 0"/><path d="M75 -8 l4 -6"/></g>
+    <!-- head -->
+    <rect x="21" y="16" width="10" height="10" fill="#e0ac84"/>
+    <circle cx="26" cy="4" r="16" fill="#e0ac84"/>
+    <path d="M10 2 q0 -20 16 -19 q16 -1 16 19 q-4 -9 -16 -10 q-12 1 -16 10z" fill="#5a3b26"/>
+    <path d="M12 8 q2 18 14 18 q12 0 14 -18 q-3 8 -14 9 q-11 -1 -14 -9z" fill="#5a3b26"/>
+    <circle cx="20" cy="3" r="1.9" fill="#2b2622"/><circle cx="32" cy="3" r="1.9" fill="#2b2622"/>
+    <path d="M17 -2 q3 -2 6 0 M29 -2 q3 -2 6 0" stroke="#5a3b26" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M19 11 q7 7 14 0" stroke="#fff" stroke-width="2.6" fill="#7a2e22" stroke-linejoin="round"/>
+    <circle cx="15" cy="8" r="2.6" fill="#e88f7a" opacity=".55"/><circle cx="37" cy="8" r="2.6" fill="#e88f7a" opacity=".55"/>
+    <circle cx="10" cy="5" r="3" fill="#e0ac84"/><circle cx="42" cy="5" r="3" fill="#e0ac84"/>
+  </g>
+
+  <!-- leash to pitbull -->
+  <path d="M176 217 Q150 236 113 224" stroke="#b5462b" stroke-width="2" fill="none"/>
+
+  <!-- PITBULL (slim, pointy upright ears, short brindle-grey coat) -->
+  <g transform="translate(96 214)">
+    <path d="M67 20 q9 0 12 -9" stroke="#8a8f99" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M20 16 q22 -10 48 -2 q6 6 0 16 q-24 6 -48 0z" fill="#8a8f99"/>
+    <path d="M26 26 q16 4 30 0 l-2 6 q-14 3 -26 0z" fill="#e9e4dc"/>
+    <g fill="#8a8f99"><rect x="24" y="26" width="7" height="22" rx="3.5"/><rect x="58" y="26" width="7" height="22" rx="3.5"/><rect x="34" y="28" width="7" height="20" rx="3.5"/><rect x="50" y="28" width="7" height="20" rx="3.5"/></g>
+    <g fill="#e9e4dc"><ellipse cx="27.5" cy="48" rx="4.5" ry="2.5"/><ellipse cx="37.5" cy="48" rx="4.5" ry="2.5"/></g>
+    <!-- neck + head -->
+    <path d="M18 18 q2 -12 8 -14 l4 14z" fill="#8a8f99"/>
+    <path d="M6 -16 L4 -34 L15 -20z" fill="#8a8f99"/>
+    <path d="M24 -16 L28 -34 L17 -20z" fill="#8a8f99"/>
+    <path d="M7 -18 L6 -28 L12 -21z" fill="#d9b9ad"/>
+    <path d="M23 -18 L26 -28 L20 -21z" fill="#d9b9ad"/>
+    <path d="M2 -10 q0 -14 14 -14 q14 0 14 14 q0 10 -6 14 h-16 q-6 -4 -6 -14z" fill="#8a8f99"/>
+    <path d="M14 -24 q-2 10 -4 26 h12 q-2 -16 -4 -26z" fill="#e9e4dc"/>
+    <ellipse cx="16" cy="2" rx="9" ry="6" fill="#9da2ab"/>
+    <circle cx="10" cy="-10" r="2.1" fill="#2b2622"/><circle cx="22" cy="-10" r="2.1" fill="#2b2622"/>
+    <circle cx="10.6" cy="-10.6" r=".7" fill="#fff"/><circle cx="22.6" cy="-10.6" r=".7" fill="#fff"/>
+    <ellipse cx="16" cy="-1" rx="3.5" ry="2.5" fill="#2b2622"/>
+    <path d="M11 4 q5 4 10 0" stroke="#2b2622" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M14 5 q2 6 4 0z" fill="#e8807a"/>
+    <rect x="9" y="7" width="15" height="4" rx="2" fill="#b5462b"/>
+    <circle cx="16" cy="12" r="2" fill="#f6c453"/>
+  </g>
+</svg>

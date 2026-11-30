@@ -1,5 +1,7 @@
 # John's House
 
+<img src="web/img/johns-house.svg" alt="John with his pitbull and malamute in front of his San Francisco Victorian" width="420" />
+
 **Know the building before you sign.** Free report cards for San Francisco rentals, built entirely from public data.
 
 Listing sites show you photos and an asking price. John's House shows what they leave out: how the building has been maintained, how the landlord treats tenants, what new tenants *actually* pay nearby, and what the place really costs each month.
@@ -9,6 +11,7 @@ Listing sites show you photos and an asking price. John's House shows what they 
 | Feature | What you get | Why it's different |
 |---|---|---|
 | **Graded listings** | Current SF rentals, each tagged with its building's grade, % above/below what new tenants actually pay nearby, likely rent control, days listed, and price cuts. Filter by size, budget, neighborhood, grade; map view | No listing site shows the building's enforcement record or real market rents |
+| **City map** | One map with toggleable layers: graded listings, new-tenant rents by neighborhood, BART/Muni, affordable buildings, past-year evictions, building complaints, FEMA flood zones. Tap any building to grade it | Puts every public dataset in one place |
 | **Craigslist & any-site import** | Paste a listing, or use the bookmarklet on a Craigslist posting. It's graded, checked for scam signs, and added to your list | Grades the listings you're already looking at, wherever they are |
 | **Building report card** (A–F) | Building-inspection complaints, sorted into heat / pests / leaks / fire safety and more; open violations; unsafe flags; fire-code violations; seismic retrofit status; evictions on the block; permits | Big listing apps don't show city enforcement records |
 | **Rent-control check** | Flags likely rent-controlled units (multi-unit, built before 1979) | Huge for long-term cost, rarely shown |
@@ -86,6 +89,7 @@ A ≥ 90, B ≥ 80, C ≥ 70, D ≥ 60, otherwise F.
 | Affordable housing portfolio | [`pyxv-n29e`](https://data.sf.gov/d/pyxv-n29e) |
 | FEMA National Flood Hazard Layer | hazards.fema.gov ArcGIS REST |
 | HUD FY2026 Fair Market Rents (SF HMFA) | Hard-coded in the pipeline |
+| Neighborhood boundaries | [`j2bu-swwd`](https://data.sf.gov/d/j2bu-swwd) (simplified into `web/data/neighborhoods.geojson`) |
 | Map tiles | OpenStreetMap |
 
 ## Run it

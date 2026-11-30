@@ -33,7 +33,7 @@ export async function initListings(bench) {
   renderListings();
 }
 
-function allListings() {
+export function allListings() {
   return [...mine.get(), ...DATA.listings];
 }
 

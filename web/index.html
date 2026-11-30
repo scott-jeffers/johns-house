@@ -7,14 +7,15 @@
   <meta name="description" content="Free building report cards for San Francisco rentals, built from public city data: complaints, violations, evictions, real reported rents, transit and flood risk." />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
 </head>
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="./">John's House</a>
+      <a class="brand" href="./"><img src="img/logo.svg" alt="" width="28" height="28" /> John's House</a>
       <nav>
         <button data-tab="listings" class="tab active">Listings</button>
+        <button data-tab="map" class="tab">Map</button>
         <button data-tab="report" class="tab">Building report</button>
         <button data-tab="cost" class="tab">True cost</button>
         <button data-tab="check" class="tab">Listing check</button>
@@ -27,9 +28,13 @@
   <main class="wrap">
     <!-- LISTINGS -->
     <section id="tab-listings" class="panel active">
-      <div class="hero">
-        <h1>SF rentals, graded.</h1>
-        <p>Every listing comes with its building's record from city data: complaints, violations, evictions, likely rent control, and how its rent compares to what new tenants actually pay nearby.</p>
+      <div class="hero hero-art">
+        <div>
+          <h1>SF rentals, graded.</h1>
+          <p>Every listing comes with its building's record from city data: complaints, violations, evictions, likely rent control, and how its rent compares to what new tenants actually pay nearby.</p>
+          <p class="muted small">John, his pitbull and his malamute say: check the building before you sign.</p>
+        </div>
+        <img src="img/johns-house.svg" alt="John waving in front of his San Francisco Victorian with his slim pitbull and fluffy malamute" />
       </div>
       <form id="listings-filters" class="filters-row" onsubmit="return false">
         <select name="beds" aria-label="Bedrooms"><option value="">Any size</option><option>Studio</option><option>1BR</option><option>2BR</option><option>3BR</option><option>4BR+</option></select>
@@ -55,6 +60,17 @@
       </details>
       <div id="listings-out" class="listings-grid"></div>
       <p class="muted small">Sources: <a href="https://housing.sfgov.org/">DAHLIA</a> (the city's affordable housing portal) and the public listing pages of SF property managers, refreshed nightly. We link to the original listing and don't copy photos or descriptions.</p>
+    </section>
+
+    <!-- MAP -->
+    <section id="tab-map" class="panel">
+      <div class="map-wrap">
+        <div id="city-map"></div>
+        <details id="map-layers-box" class="map-layers" open>
+          <summary><b>Layers</b></summary>
+          <div id="map-layers"></div>
+        </details>
+      </div>
     </section>
 
     <!-- REPORT -->
