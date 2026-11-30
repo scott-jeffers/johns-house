@@ -23,6 +23,9 @@ jobs:
         run: python pipeline/listings/fetch_listings.py
       - name: Grade listings against city records
         run: node pipeline/listings/grade_listings.js
+      - name: JHX ticker (John's House Index)
+        run: python pipeline/build_ticker.py
+        env: { SOCRATA_APP_TOKEN: "${{ secrets.SOCRATA_APP_TOKEN }}" }
       - name: Commit if changed
         run: |
           git config user.name "johns-house-bot"

@@ -1,7 +1,7 @@
 // "Who has the better deal?" Compare your place and your friends' places
 // (no listing needed: neighborhood + bedrooms + baths + rent) against John's
 // House and against what new tenants actually pay in each neighborhood.
-import { JOHN, compare, pctLabel, scoreColor, loadParks } from "./johns.js?v=baa626e7";
+import { JOHN, compare, pctLabel, scoreColor, loadParks } from "./johns.js?v=78765833";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

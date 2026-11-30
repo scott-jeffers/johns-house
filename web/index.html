@@ -6,7 +6,7 @@
   <title>John's House — the truth about SF apartments</title>
   <meta name="description" content="Free building report cards for San Francisco rentals, built from public city data: complaints, violations, evictions, real reported rents, transit and flood risk." />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=baa626e7" />
+  <link rel="stylesheet" href="styles.css?v=78765833" />
   <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -15,6 +15,7 @@
       <a class="brand" href="./"><img src="img/logo.svg" alt="" width="28" height="28" /> John's House</a>
       <nav>
         <button data-tab="listings" class="tab active">Listings</button>
+        <button data-tab="jhx" class="tab">JHX 📈</button>
         <button data-tab="compare" class="tab">Compare deals</button>
         <button data-tab="map" class="tab">Map</button>
         <button data-tab="report" class="tab">Building report</button>
@@ -24,6 +25,7 @@
         <button data-tab="shortlist" class="tab">Shortlist <span id="shortlist-count"></span></button>
       </nav>
     </div>
+    <div id="tape" class="tape"></div>
   </header>
 
   <main class="wrap">
@@ -67,6 +69,20 @@
       </details>
       <div id="listings-out" class="listings-grid"></div>
       <p class="muted small">Sources: <a href="https://housing.sfgov.org/">DAHLIA</a> (the city's affordable housing portal) and the public listing pages of SF property managers, refreshed nightly. We link to the original listing and don't copy photos or descriptions.</p>
+    </section>
+
+    <!-- JHX -->
+    <section id="tab-jhx" class="panel">
+      <h2>JHX: the John's House Index</h2>
+      <p class="muted">Tracks what the San Francisco market would charge a new tenant for a home like John's (a Dogpatch-area 3BR) against the $4,500 he pays. Above 100, John's deal beats the market. Below 100, the market is catching up and moving gets tempting.</p>
+      <div id="jhx-hero" class="card jhx-hero"></div>
+      <div class="row-between" style="margin-top:14px"><b>JHX over time</b><span class="seg"><button data-range="1y" class="btn small ghost">1Y</button><button data-range="3y" class="btn small ghost">3Y</button><button data-range="all" class="btn small ghost on">All</button></span></div>
+      <div class="card"><div id="jhx-chart" class="jhx-chart"></div><p class="muted small">Dashed = months with few filings (the latest months are preliminary and fill in as landlords file). Hover or drag for values.</p>
+        <details><summary>Show as a table</summary><div id="jhx-table"></div></details></div>
+      <h3>Companion tickers</h3>
+      <div id="jhx-tiles" class="tiles"></div>
+      <div id="jhx-daily" class="card" style="margin-top:14px"></div>
+      <p class="muted small" id="jhx-method"></p>
     </section>
 
     <!-- COMPARE -->
@@ -178,6 +194,6 @@
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script type="module" src="js/app.js?v=baa626e7"></script>
+  <script type="module" src="js/app.js?v=78765833"></script>
 </body>
 </html>

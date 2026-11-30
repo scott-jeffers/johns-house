@@ -187,3 +187,36 @@ td.pos { color: #1f6b3d; } td.neg { color: var(--F); }
 .vs-badge.sm { font-size: .85rem; padding: 3px 8px; color: #fff; border-radius: 8px; display: inline-block; }
 span.pos { color: #1f6b3d; font-weight: 600; } span.neg { color: var(--F); font-weight: 600; }
 @media (max-width: 900px) { .cmp-row { grid-template-columns: repeat(2, 1fr); } .cmp-name { grid-column: 1 / -1; } }
+
+/* JHX ticker */
+.tape { background: #12110f; border-top: 1px solid #2c2925; overflow: hidden; white-space: nowrap; font: 600 .8rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.tape-inner { display: inline-block; padding: 7px 0; color: #e8e3d9; text-decoration: none; animation: tape 45s linear infinite; }
+.tape:hover .tape-inner { animation-play-state: paused; }
+.tk { margin: 0 22px; }
+.tk b { color: #f6c453; font-weight: 700; margin-right: 4px; }
+.up { color: #3fbf6f; } .down { color: #ff6b5e; } .flat { color: #aaa; }
+.jhx-hero .up { color: #1f8a4c; } .jhx-hero .down, .tile .down { color: #b3261e; } .tile .up { color: #1f8a4c; }
+@keyframes tape { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tape-inner { animation: none; } .tape { overflow-x: auto; } }
+.jhx-hero { display: block; }
+.jhx-num { font-size: 3.4rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.prelim-star { font-size: 1.6rem; color: var(--muted); vertical-align: super; }
+.jhx-sub { color: var(--muted); margin: 6px 0 10px; }
+.jhx-read { font-size: 1.05rem; margin: 0; }
+.seg { display: inline-flex; gap: 4px; } .seg .on { background: var(--accent); color: #fff; }
+.jhx-chart { position: relative; }
+.jhx-chart .grid { stroke: var(--line); stroke-width: 1; }
+.jhx-chart .ref { stroke: #888; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.jhx-chart .reflab { fill: var(--muted); font-size: 11px; text-anchor: end; }
+.jhx-chart .ylab { fill: var(--muted); font-size: 11px; text-anchor: end; }
+.jhx-chart .xlab { fill: var(--muted); font-size: 11px; text-anchor: middle; }
+.jhx-chart .line { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.jhx-chart .line.prelim { stroke-dasharray: 5 5; opacity: .8; }
+.jhx-chart .dot { fill: var(--accent); stroke: #fff; stroke-width: 2; }
+.jhx-chart .endlab { fill: var(--ink); font-size: 12px; font-weight: 700; text-anchor: end; }
+.jhx-chart .xhair { stroke: var(--muted); stroke-width: 1; }
+.jhx-tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; font-size: .8rem; box-shadow: 0 4px 14px rgba(0,0,0,.12); width: 160px; }
+.tiles { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.tile-num { font-size: 1.5rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.spark { fill: none; stroke: var(--accent); stroke-width: 2; }
+#jhx-daily table, #jhx-table table { font-size: .85rem; }

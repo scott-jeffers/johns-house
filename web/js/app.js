@@ -1,9 +1,10 @@
-import { findAddress, DATASETS } from "./datasf.js?v=baa626e7";
-import { buildReport, walkMinutes } from "./report.js?v=baa626e7";
-import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js?v=baa626e7";
-import { initCompare, importShared, setupCompareButtons, refreshCompare } from "./compare.js?v=baa626e7";
-import { SETTINGS, onTunerChange } from "./listings.js?v=baa626e7";
-import { initMap, showMap } from "./map.js?v=baa626e7";
+import { findAddress, DATASETS } from "./datasf.js?v=78765833";
+import { buildReport, walkMinutes } from "./report.js?v=78765833";
+import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js?v=78765833";
+import { initCompare, importShared, setupCompareButtons, refreshCompare } from "./compare.js?v=78765833";
+import { SETTINGS, onTunerChange } from "./listings.js?v=78765833";
+import { initTicker, showJHX } from "./ticker.js?v=78765833";
+import { initMap, showMap } from "./map.js?v=78765833";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -36,6 +37,7 @@ document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () 
   if (t.dataset.tab === "rents") renderRents();
   if (t.dataset.tab === "listings") renderListings();
   if (t.dataset.tab === "map") showMap();
+  if (t.dataset.tab === "jhx") showJHX();
 }));
 
 // ---------------- shortlist (device-local) ----------------
@@ -59,6 +61,7 @@ function route() {
   const cmp = location.hash.match(/^#\/compare\/(.+)$/);
   if (cmp) { showTab("compare"); importShared(cmp[1]); history.replaceState(null, "", location.pathname); return; }
   if (location.hash === "#/compare") { showTab("compare"); return; }
+  if (location.hash === "#/jhx") { showTab("jhx"); showJHX(); return; }
   const add = location.hash.match(/^#\/add\/(.+)$/);
   if (add) { showTab("listings"); handleAddRoute(decodeURIComponent(add[1])); history.replaceState(null, "", location.pathname); }
 }
@@ -326,5 +329,6 @@ function renderShortlist() {
 
 initCost();
 setupCompareButtons();
-bench().then(async (b) => { await initListings(b); initMap(b, allListings); await initCompare(b, SETTINGS); onTunerChange(refreshCompare); }).then(route);
+const tickerReady = initTicker();
+bench().then(async (b) => { await initListings(b); initMap(b, allListings); await initCompare(b, SETTINGS); onTunerChange(refreshCompare); await tickerReady; }).then(route);
 if (window.innerWidth < 560) { const box = document.getElementById("map-layers-box"); if (box) box.open = false; }

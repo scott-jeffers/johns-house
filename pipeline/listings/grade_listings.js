@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { findAddress, soql } from "../../web/js/datasf.js";
 import { buildReport } from "../../web/js/report.js";
+import { compare, DEFAULTS, setParks } from "../../web/js/johns.js";
 
 const ROOT = new URL("../../", import.meta.url).pathname;
 const raw = JSON.parse(readFileSync(ROOT + "data/listings_raw.json", "utf8"));
@@ -92,5 +93,28 @@ const john = await gradeAddress("932 Minnesota St, San Francisco, CA") // stand-
 
 writeFileSync(cachePath, JSON.stringify(cache));
 writeFileSync(ROOT + "web/data/listings.json", JSON.stringify({ updated: today, count: out.length, john_building: john, listings: out }, null, 1));
+// ---- live daily ticker readings (default Fine-tuner settings, market-rate homes only) ----
+setParks(JSON.parse(readFileSync(ROOT + "web/data/parks.json", "utf8")));
+const market = out.filter((l) => !l.affordable && l.building && l.rent);
+const scored = market.map((l) => ({ l, c: compare(l, DEFAULTS) })).filter((x) => x.c);
+const ok = scored.filter((x) => !x.c.dealbreaker);
+const med = (a) => { const s = [...a].sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : null; };
+const best = ok.sort((a, b) => b.c.pct - a.c.pct)[0];
+const reading = {
+  date: today,
+  listings: market.length,
+  beating: ok.filter((x) => x.c.pct > 0).length,
+  best_pct: best ? best.c.pct : null,
+  best_title: best ? `${best.l.beds_label} · ${best.l.building.nhood} · $${best.l.rent}` : null,
+  median_pct: med(ok.map((x) => x.c.pct)),
+  dogs_ok_share: market.length ? Math.round((100 * market.filter((l) => l.pet_flags?.dogs).length) / market.length) : null,
+  median_3br_asking: med(market.filter((l) => l.beds === 3).map((l) => l.rent)),
+};
+const dailyPath = ROOT + "data/ticker_daily.json";
+const daily = (existsSync(dailyPath) ? JSON.parse(readFileSync(dailyPath, "utf8")) : []).filter((d) => d.date !== today);
+daily.push(reading);
+writeFileSync(dailyPath, JSON.stringify(daily, null, 0));
+console.error("ticker reading:", JSON.stringify(reading));
+
 const graded = out.filter((x) => x.building).length;
 console.error(`wrote web/data/listings.json: ${out.length} listings, ${graded} matched to a city parcel`);

@@ -41,6 +41,7 @@ export function loadSettings() {
 export function saveSettings(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} }
 
 let PARKS = [];
+export function setParks(p) { PARKS = p; } // for Node (pipeline)
 export async function loadParks() {
   if (!PARKS.length) try { PARKS = await (await fetch("data/parks.json")).json(); } catch {}
   return PARKS;
