@@ -7,7 +7,7 @@
 //
 // Run: node pipeline/listings/grade_listings.js
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
-import { findAddress } from "../../web/js/datasf.js";
+import { findAddress, soql } from "../../web/js/datasf.js";
 import { buildReport } from "../../web/js/report.js";
 
 const ROOT = new URL("../../", import.meta.url).pathname;
@@ -54,6 +54,15 @@ async function gradeAddress(full) {
   return result;
 }
 
+// Buildings with income-restricted units (MOHCD portfolio + current DAHLIA lotteries), to flag
+// market-looking listings that may actually be BMR units.
+const affordableSites = [];
+try {
+  const rows = await soql("affordable", "SELECT development_name, latitude, longitude WHERE tenure != 'Ownership' AND latitude IS NOT NULL LIMIT 3000");
+  for (const r of rows) affordableSites.push({ name: r.development_name, lat: +r.latitude, lon: +r.longitude });
+} catch (e) { console.error("  ! affordable portfolio:", e.message); }
+const near = (a, b) => Math.abs(a.lat - b.lat) < 0.00025 && Math.abs(a.lon - b.lon) < 0.0003; // ~25 m
+
 const out = [];
 let i = 0;
 for (const l of raw.listings) {
@@ -63,6 +72,8 @@ for (const l of raw.listings) {
   const hood = g?.nhood;
   const b = (hood && bench.neighborhoods[hood]?.[key]) || bench.neighborhoods["All San Francisco"]?.[key];
   const prices = l.price_history || [];
+  if (g) for (const x of raw.listings) if (x.affordable && x.source === "dahlia" && x.address_full.split(",")[0].toUpperCase().replace(/\.$/, "").startsWith(g.address.split(" ").slice(0, 2).join(" "))) { g.affordableSite = g.affordableSite || "City affordable-housing lottery building"; }
+  if (g && !g.affordableSite) { const site = affordableSites.find((s) => near(s, g)); if (site) g.affordableSite = site.name; }
   out.push({
     ...l,
     price_history: undefined,

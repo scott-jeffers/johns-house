@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-30",
- "count": 71,
+ "count": 70,
  "john_building": {
   "graded": "2026-11-30",
   "parcel": "4106006",
@@ -71,7 +71,8 @@
     "bart": "Balboa Park",
     "bartMin": 46,
     "muniStops": 11,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -123,7 +124,8 @@
     "bart": "Balboa Park",
     "bartMin": 46,
     "muniStops": 11,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -175,7 +177,8 @@
     "bart": "Balboa Park",
     "bartMin": 46,
     "muniStops": 11,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -231,7 +234,8 @@
     "bart": "Civic Center",
     "bartMin": 17,
     "muniStops": 18,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -287,7 +291,8 @@
     "bart": "Civic Center",
     "bartMin": 17,
     "muniStops": 18,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -341,7 +346,8 @@
     "bart": "24th St Mission",
     "bartMin": 32,
     "muniStops": 19,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -395,7 +401,8 @@
     "bart": "24th St Mission",
     "bartMin": 32,
     "muniStops": 19,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -449,7 +456,8 @@
     "bart": "24th St Mission",
     "bartMin": 32,
     "muniStops": 19,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -503,7 +511,8 @@
     "bart": "24th St Mission",
     "bartMin": 32,
     "muniStops": 19,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -557,7 +566,8 @@
     "bart": "Powell St",
     "bartMin": 18,
     "muniStops": 15,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -611,7 +621,8 @@
     "bart": "Powell St",
     "bartMin": 18,
     "muniStops": 15,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -665,7 +676,8 @@
     "bart": "Powell St",
     "bartMin": 18,
     "muniStops": 15,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -719,7 +731,8 @@
     "bart": "Powell St",
     "bartMin": 18,
     "muniStops": 15,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -773,7 +786,8 @@
     "bart": "Balboa Park",
     "bartMin": 13,
     "muniStops": 17,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -827,7 +841,8 @@
     "bart": "Balboa Park",
     "bartMin": 13,
     "muniStops": 17,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -881,7 +896,8 @@
     "bart": "Balboa Park",
     "bartMin": 13,
     "muniStops": 17,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -935,7 +951,8 @@
     "bart": "Balboa Park",
     "bartMin": 13,
     "muniStops": 17,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -989,7 +1006,8 @@
     "bart": "Glen Park",
     "bartMin": 43,
     "muniStops": 10,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -1043,7 +1061,8 @@
     "bart": "Glen Park",
     "bartMin": 43,
     "muniStops": 10,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -1097,7 +1116,8 @@
     "bart": "Glen Park",
     "bartMin": 43,
     "muniStops": 10,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -1281,6 +1301,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/b436a4a6-3a7e-4a32-b83a-4e410e9c9791/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -1336,6 +1357,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/f9fc9081-48ac-4fd7-8ef0-60d15cbfa54b/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -1387,6 +1409,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/f07f119a-889e-4556-aa48-cffaab0260c5/medium.png",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -1411,7 +1434,8 @@
     "bart": "Glen Park",
     "bartMin": 58,
     "muniStops": 14,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "Waterbend"
    }
   },
   {
@@ -1439,6 +1463,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/82a221db-05f4-47f6-bfb1-fdddb3374e88/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -1491,6 +1516,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/302c1b4f-fd6b-4668-a84b-cb6eae26140c/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -1543,6 +1569,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/ec4af550-62dc-4e4f-94a2-d2bb5d978a0e/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -1593,6 +1620,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/2c7a37b8-c0d8-42f8-ab1b-0b01376a6ffc/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -1643,6 +1671,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/da522e0e-2e49-450d-8fbe-d74c06a0ed97/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -1651,18 +1680,18 @@
    "vs_market": 33,
    "building": {
     "graded": "2026-11-30",
-    "parcel": "3753099",
+    "parcel": "3753492",
     "address": "225 SHIPLEY ST",
     "nhood": "South of Market",
     "lat": 37.779324381532454,
     "lon": -122.40333617912688,
     "grade": "A",
-    "score": 98,
+    "score": 96,
     "reasons": [
-     "1 building complaints in 3 years (unit count unknown)"
+     "1 building complaints in 3 years (1.1 per 10 units)"
     ],
-    "units": 1,
-    "built": 1900,
+    "units": 9,
+    "built": 2021,
     "rentControlLikely": false,
     "complaints3": 1,
     "openNovs": 0,
@@ -1697,6 +1726,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/ef1a3c56-119a-4f0a-b585-191f5c6a0eae/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -1748,6 +1778,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/47863970-4b91-4966-85c1-50205c8d7cf2/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -1800,6 +1831,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/59ee2531-4415-4d9e-a254-4093349ce368/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -1850,6 +1882,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/58e3c429-2646-4879-9cbf-44375215cb1a/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "4BR+",
    "days_listed": 1,
@@ -1898,6 +1931,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/0ee203c0-3281-41ed-ae0b-d13b51dd81f6/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -1948,6 +1982,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/c971d48b-31cb-4d21-9cff-e4823fdd87cb/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -1976,54 +2011,6 @@
    }
   },
   {
-   "id": "appfolio:amsires:d4e034aa-5ad3-4f47-9fbd-b0d74c893dc8",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/d4e034aa-5ad3-4f47-9fbd-b0d74c893dc8",
-   "title": "Ground-Level Retail Opportunity | High Foot Traffic | Flexible Lease Terms | SoMa",
-   "address_full": "23 Boardman Place #C - LTBP23C, San Francisco, CA 94103",
-   "rent": 1250,
-   "beds": 0,
-   "baths": 1,
-   "sqft": 400,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/c99a4d40-9e5b-4729-be1d-e17af2a8a2fb/medium.jpg",
-   "affordable": false,
-   "first_seen": "2026-11-29",
-   "beds_label": "Studio",
-   "days_listed": 1,
-   "price_drop": 0,
-   "market_median": 1876,
-   "vs_market": -33,
-   "building": {
-    "graded": "2026-11-30",
-    "parcel": "3779094",
-    "address": "23 BOARDMAN PL",
-    "nhood": "South of Market",
-    "lat": 37.774963538642176,
-    "lon": -122.40301202792531,
-    "grade": "A",
-    "score": 100,
-    "reasons": [],
-    "units": 7,
-    "built": 1907,
-    "rentControlLikely": true,
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Civic Center",
-    "bartMin": 18,
-    "muniStops": 6,
-    "flood": "X"
-   }
-  },
-  {
    "id": "appfolio:amsires:2716cedb-5d2f-4a80-8b1a-5f8b5ebfc21b",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -2044,6 +2031,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amsires/images/831e0429-332d-44b6-843c-4f44aa15f7a2/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -2098,6 +2086,7 @@
    },
    "image": "https://images.cdn.appfolio.com/apg/images/4a05b394-fa93-44c9-a735-84ba9e6cb352/medium.jpeg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -2150,6 +2139,7 @@
    },
    "image": "https://images.cdn.appfolio.com/apg/images/40171191-bf73-49ff-9ae0-0a5d6d2f72d8/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
    "days_listed": 1,
@@ -2177,7 +2167,8 @@
     "bart": "Powell St",
     "bartMin": 13,
     "muniStops": 11,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "345 6th"
    }
   },
   {
@@ -2205,6 +2196,7 @@
    },
    "image": "https://images.cdn.appfolio.com/apg/images/916a0d50-8dd5-4c5e-92d7-0562c5e75fc5/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -2232,7 +2224,8 @@
     "bart": "Powell St",
     "bartMin": 13,
     "muniStops": 11,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "345 6th"
    }
   },
   {
@@ -2259,7 +2252,8 @@
     "laundry": null
    },
    "image": "https://images.cdn.appfolio.com/apg/images/fb7d6fb9-ed32-4f46-bec8-0b8fd9d70aba/medium.jpeg",
-   "affordable": false,
+   "affordable": true,
+   "income_note": "Below Market Rate",
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -2286,7 +2280,8 @@
     "bart": "Balboa Park",
     "bartMin": 13,
     "muniStops": 17,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
    }
   },
   {
@@ -2313,7 +2308,8 @@
     "laundry": null
    },
    "image": "https://images.cdn.appfolio.com/apg/images/e33a2235-ed0f-4354-9284-922a9590d891/medium.png",
-   "affordable": false,
+   "affordable": true,
+   "income_note": "Below Market Rate",
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
    "days_listed": 1,
@@ -2340,7 +2336,8 @@
     "bart": "Balboa Park",
     "bartMin": 15,
     "muniStops": 21,
-    "flood": "X"
+    "flood": "X",
+    "affordableSite": "4742 Mission"
    }
   },
   {
@@ -2368,6 +2365,7 @@
    },
    "image": "https://images.cdn.appfolio.com/apg/images/df28235b-e732-413a-9560-9cf7f4578b01/medium.jpeg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "4BR+",
    "days_listed": 1,
@@ -2423,6 +2421,7 @@
    },
    "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d65ce562-92e2-47fb-841f-96dfadc85ad1/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -2475,6 +2474,7 @@
    },
    "image": "https://images.cdn.appfolio.com/chandlerproperties/images/19e7b681-35d1-4f5b-954e-4a47e402c659/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -2527,6 +2527,7 @@
    },
    "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d036e021-1fb6-40f9-89f9-1bab19f2e8c0/medium.png",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
    "days_listed": 1,
@@ -2582,6 +2583,7 @@
    },
    "image": "https://images.cdn.appfolio.com/chandlerproperties/images/8d0611d6-f6ab-4d8a-8362-c49b04e0a75b/medium.png",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
    "days_listed": 1,
@@ -2636,6 +2638,7 @@
    },
    "image": "https://images.cdn.appfolio.com/chandlerproperties/images/cc42553f-12b0-496d-aa6c-9a663b975df7/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -2690,6 +2693,7 @@
    },
    "image": "https://images.cdn.appfolio.com/ggproperties/images/18360764-7a15-40b0-a0ab-06b8031aad53/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -2742,6 +2746,7 @@
    },
    "image": "https://images.cdn.appfolio.com/ggproperties/images/92b8dbb4-66a6-46cb-b940-84935bdef3da/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -2796,6 +2801,7 @@
    },
    "image": "https://images.cdn.appfolio.com/gordon/images/97a08f34-02cc-41bf-838e-cbfd21c6413c/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -2844,6 +2850,7 @@
    },
    "image": "https://images.cdn.appfolio.com/gordon/images/3c9d6d16-3bfc-4f14-935a-db0bd5a4beb1/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -2892,6 +2899,7 @@
    },
    "image": "https://images.cdn.appfolio.com/gordon/images/dda8f996-4086-4ca6-9b7c-78f4e6e5214f/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "3BR",
    "days_listed": 1,
@@ -2946,6 +2954,7 @@
    },
    "image": "https://images.cdn.appfolio.com/gordon/images/1d2fcd74-62f4-45b0-8f5c-8ee3387acd17/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3000,6 +3009,7 @@
    },
    "image": "https://images.cdn.appfolio.com/luminor/images/f4067aff-8ec3-45af-b45a-9d0c0477e373/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3052,6 +3062,7 @@
    },
    "image": "https://images.cdn.appfolio.com/luminor/images/1abc06ce-5582-4f98-8342-30d9f393e96f/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3104,6 +3115,7 @@
    },
    "image": "https://images.cdn.appfolio.com/luminor/images/42dca3eb-30a3-4c19-9fa9-acc8feea333f/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3152,6 +3164,7 @@
    },
    "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/80f886d5-4a3e-45d3-b270-047d14a28c74/medium.png",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
    "days_listed": 1,
@@ -3202,6 +3215,7 @@
    },
    "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/2620a159-7154-450e-ab75-017e86af8b37/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
    "days_listed": 1,
@@ -3256,6 +3270,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amore/images/136ef464-bf5e-4ee7-92c3-ad4e418a8086/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -3304,6 +3319,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amore/images/96ae5e87-e741-49ff-9525-ad6925ae2de4/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3355,6 +3371,7 @@
    },
    "image": "https://images.cdn.appfolio.com/amore/images/80656bc1-724a-49b8-b381-7d818f53b517/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3410,6 +3427,7 @@
    },
    "image": "https://images.cdn.appfolio.com/thehousingguild/images/cf6f1b03-dbe6-4995-9f1e-6fb8929e85c8/medium.jpeg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3462,6 +3480,7 @@
    },
    "image": "https://images.cdn.appfolio.com/thehousingguild/images/e09253b9-aef7-457a-9a84-b2ad059acd17/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,
@@ -3514,6 +3533,7 @@
    },
    "image": "https://images.cdn.appfolio.com/thehousingguild/images/c9639714-38eb-4fcc-b28a-388b3f947a19/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -3566,6 +3586,7 @@
    },
    "image": "https://images.cdn.appfolio.com/thehousingguild/images/5131c03e-fead-4b64-abb3-d684560ff0e1/medium.jpeg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -3599,6 +3620,7 @@
    },
    "image": "https://images.cdn.appfolio.com/thehousingguild/images/08efb54f-df3f-45f6-b4e5-bf4c6fe4e04c/medium.jpeg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "Studio",
    "days_listed": 1,
@@ -3654,6 +3676,7 @@
    },
    "image": "https://images.cdn.appfolio.com/thehousingguild/images/ed1212ee-9932-49d2-8423-6f0139d3b80e/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "1BR",
    "days_listed": 1,
@@ -3708,6 +3731,7 @@
    },
    "image": "https://images.cdn.appfolio.com/thehousingguild/images/9e10fc5e-b17c-45fd-986d-5162079af035/medium.jpg",
    "affordable": false,
+   "income_note": null,
    "first_seen": "2026-11-29",
    "beds_label": "2BR",
    "days_listed": 1,

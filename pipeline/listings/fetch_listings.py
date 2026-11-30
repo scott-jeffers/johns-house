@@ -118,6 +118,15 @@ def parse_features(text: str) -> dict:
     return {"parking": parking, "outdoor": outdoor, "laundry": laundry}
 
 
+INCOME_RX = re.compile(r"\bAMI\b|area median income|below[- ]market[- ]rate|\bBMR\b|income[- ](restricted|limits?|qualif)|maximum income|must earn no more|affordable housing (program|lottery)|housing lottery|\bDAHLIA\b|section 8 only|tax credit", re.I)
+
+
+def income_restricted(text: str) -> str | None:
+    """Return the phrase that shows a listing has income limits (BMR / AMI / lottery), else None."""
+    m = INCOME_RX.search(text or "")
+    return m.group(0) if m else None
+
+
 # ---------------- AppFolio ----------------
 def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
     out = []
@@ -143,6 +152,9 @@ def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
         # City of SF only (941xx zip), residential only (has a bed/bath line)
         if not SF_ZIP.search(full_addr) or beds is None:
             continue
+        ttl = text(title.group(1)) if title else ""
+        if re.search(r"\b(retail|office (space|suite)|commercial|storefront|warehouse|industrial|parking space|storage unit|restaurant space)\b", ttl, re.I):
+            continue  # not a home
         out.append({
             "id": f"appfolio:{sub}:{href.group(2)}",
             "source": "appfolio",
@@ -160,7 +172,9 @@ def parse_appfolio(page: str, sub: str, name: str) -> list[dict]:
             "pet_flags": parse_pets(pet_text) or parse_pets(blob),
             "features": parse_features(blob),
             "image": img.group(1) if img else None,
-            "affordable": False,
+            # BMR / AMI wording means income limits even though it's on a regular manager's page
+            "affordable": bool(income_restricted(blob)),
+            "income_note": income_restricted(blob),
         })
     return out
 

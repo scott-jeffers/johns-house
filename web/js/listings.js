@@ -1,8 +1,8 @@
 // Listings tab: graded listings from the nightly pipeline + listings the user
 // adds themselves (Craigslist bookmarklet or paste-any-listing).
-import { findAddress, soql, lit } from "./datasf.js?v=f922d171";
-import { buildReport } from "./report.js?v=f922d171";
-import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=f922d171";
+import { findAddress, soql, lit } from "./datasf.js?v=45ce95b6";
+import { buildReport } from "./report.js?v=45ce95b6";
+import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=45ce95b6";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -107,7 +107,8 @@ function card(l, savedSet) {
   const g = l.building;
   const chips = [];
   if (l.mine) chips.push(chip("", l.source_name || "Added by you"));
-  if (l.affordable) chips.push(chip("good", `Affordable lottery · income limits${l.ami_max ? ` (up to ${l.ami_max}% AMI)` : ""}`));
+  if (l.affordable) chips.push(chip("warn", l.source === "dahlia" ? `Affordable lottery · income limits${l.ami_max ? ` (up to ${l.ami_max}% AMI)` : ""}` : `Income-restricted (listing says "${l.income_note}")`));
+  else if (g?.affordableSite) chips.push(chip("warn", "⚠ Building has income-restricted units: ask"));
   if (l.vs_market != null && !l.affordable) chips.push(l.vs_market <= -10 ? chip("good", `${-l.vs_market}% below market`) : l.vs_market >= 15 ? chip("warn", `${l.vs_market}% above market`) : chip("", "Market rate"));
   chips.push(...petChips(l.pet_flags));
   if (g?.rentControlLikely) chips.push(chip("good", "Likely rent-controlled"));
@@ -197,7 +198,7 @@ function petChips(p) {
   const c = [];
   if (p.cats) c.push(chip("good", "🐈 Cats OK"));
   if (p.large_dogs) c.push(chip("good", "🐕 Large dogs OK"));
-  else if (p.dogs && p.large_dogs === false) c.push(chip("warn", "🐕 Small dogs only"));
+  else if (p.dogs && p.large_dogs === false) c.push(chip("warn", "🐕 Small dogs only (negotiable?)"));
   else if (p.dogs) c.push(chip("good", "🐕 Dogs OK"));
   else if (p.dogs === false) c.push(chip("bad", "No dogs"));
   return c;
@@ -247,9 +248,10 @@ export async function addListing(input) {
   if (!hit) scamFlags.push("Address not found in the city registry");
   if (b && rent && rent < b.p25 * 0.7) scamFlags.push("Rent far below what new tenants pay nearby");
   const src = input.src === "craigslist" || /craigslist\.org/.test(input.url || p.url || "") ? "Craigslist" : "Added by you";
+  const incomeM = /\bAMI\b|area median income|below[- ]market[- ]rate|\bBMR\b|income[- ](restricted|limits?)|must earn no more/i.exec([input.title, input.text].filter(Boolean).join(" "));
   const pet_flags = parsePets([input.attrs, input.title, input.housing, input.text].filter(Boolean).join(" \n "));
   const item = {
-    id: "mine:" + (input.url || p.url || address) , mine: true, pet_flags, source: "mine", source_name: src,
+    id: "mine:" + (input.url || p.url || address) , mine: true, pet_flags, affordable: !!incomeM, income_note: incomeM?.[0] || null, source: "mine", source_name: src,
     url: input.url || p.url, title: input.title || "", image: input.image || null,
     features: { parking: /garage|parking (included|space)|off-street parking/i.test(input.attrs || input.text || "") ? true : null, outdoor: /yard|garden|patio|deck|balcony/i.test(input.text || "") ? true : null }, address_full: approx ? `Near ${title(address)} (approx.)` : title(address),
     rent, beds, beds_label: key, baths: p.baths, sqft: p.sqft,

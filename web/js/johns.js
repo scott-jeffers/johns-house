@@ -84,7 +84,7 @@ export function compare(l, s) {
   let dealbreaker = null;
   if (s.haveDogs) {
     if (pf?.dogs === false) dealbreaker = "No dogs allowed";
-    else if (s.needLargeDogs && pf?.large_dogs === false) dealbreaker = "Small dogs only";
+    else if (s.needLargeDogs && pf?.large_dogs === false) add("Small dogs only: negotiate for the malamute", -350);
     else if (!pf || pf.dogs == null) add("Dog policy unknown (ask first)", -250);
     else if (pf.large_dogs) add("Large dogs OK", 0);
   }
@@ -134,7 +134,7 @@ export function compare(l, s) {
 
 export function pctLabel(c) {
   if (!c) return "—";
-  if (c.dealbreaker) return c.dealbreaker === "Small dogs only" ? "✕ Small dogs only" : "✕ No dogs";
+  if (c.dealbreaker) return "✕ No dogs";
   const p = Math.max(-99, c.pct);
   return p > 0 ? `+${p}%` : `${p}%`;
 }
