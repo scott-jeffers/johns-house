@@ -1,5 +1,5 @@
 // Builds a building report card from live DataSF data.
-import { soql, lit, yearsAgo } from "./datasf.js?v=45ce95b6";
+import { soql, lit, yearsAgo } from "./datasf.js?v=ed939bb8";
 
 // BART stations in / next to SF (lat, lon). Static: stations don't move.
 export const BART = [

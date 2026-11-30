@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="t d">
   <title id="t">John's House</title>
-  <desc id="d">A friendly mustached man waving in front of a San Francisco Victorian house, with a slim white-and-brindle pitbull with pointy ears and a fluffy malamute beside him.</desc>
+  <desc id="d">A friendly mustached man and his fiancée waving in front of a San Francisco Victorian house, with a slim white-and-brindle pitbull with pointy ears and a fluffy malamute beside him.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde7c8"/><stop offset="1" stop-color="#f7f5f0"/></linearGradient>
     <pattern id="brindle" patternUnits="userSpaceOnUse" width="7" height="11" patternTransform="rotate(12)">
@@ -47,7 +47,7 @@
   <path d="M0 255 H420" stroke="#9fbf8a" stroke-width="3"/>
 
   <!-- MALAMUTE (big, fluffy, grey and white, curled tail) -->
-  <g transform="translate(232 196)">
+  <g transform="translate(312 196) scale(.92)">
     <path d="M66 22 q34 -18 30 -46 q-2 -14 -12 -10 q8 12 -4 26 q-10 12 -22 16z" fill="#6f7782"/>
     <path d="M78 -4 q10 4 4 16 q-4 8 -14 12" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
     <ellipse cx="44" cy="36" rx="40" ry="24" fill="#6f7782"/>
@@ -69,6 +69,38 @@
     <path d="M10 28 q2 7 5 0z" fill="#e8807a"/>
   </g>
 
+
+  <!-- JOHN'S FIANCÉE (friendly, waving with ring sparkle) -->
+  <g transform="translate(256 146)">
+    <!-- hair (back) -->
+    <path d="M6 4 q-2 -22 18 -22 q20 0 18 22 q2 22 -4 30 h-28 q-6 -8 -4 -30z" fill="#3b2418"/>
+    <!-- legs + shoes -->
+    <rect x="13" y="78" width="9" height="36" rx="4" fill="#2f3e5c"/>
+    <rect x="26" y="78" width="9" height="36" rx="4" fill="#2f3e5c"/>
+    <ellipse cx="16" cy="115" rx="8" ry="4.5" fill="#7a2e22"/>
+    <ellipse cx="32" cy="115" rx="8" ry="4.5" fill="#7a2e22"/>
+    <!-- sweater -->
+    <path d="M6 40 q0 -13 18 -13 q18 0 18 13 v40 h-36z" fill="#2f8f83"/>
+    <path d="M18 28 q6 6 12 0" stroke="#256f66" stroke-width="2" fill="none"/>
+    <!-- arm toward John -->
+    <path d="M8 42 q-8 14 -10 26" stroke="#2f8f83" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="-2" cy="70" r="4.5" fill="#c98e67"/>
+    <!-- other arm raised, hand with ring -->
+    <path d="M40 42 q10 -4 12 -22" stroke="#2f8f83" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="52" cy="17" r="5" fill="#c98e67"/>
+    <circle cx="49.5" cy="20.5" r="1.6" fill="#f6c453" stroke="#fff" stroke-width=".6"/>
+    <g stroke="#f6c453" stroke-width="1.4" stroke-linecap="round"><path d="M45 23 l-4 3"/><path d="M47 26 l-1 4"/><path d="M44 19 l-4 0"/></g>
+    <!-- head -->
+    <rect x="19.5" y="16" width="9" height="11" fill="#c98e67"/>
+    <circle cx="24" cy="4" r="14" fill="#c98e67"/>
+    <path d="M10 2 q2 -16 15 -15 q13 1 13 15 q-6 -9 -15 -9 q-8 1 -13 9z" fill="#3b2418"/>
+    <circle cx="19" cy="4" r="1.8" fill="#2b2622"/><circle cx="29" cy="4" r="1.8" fill="#2b2622"/>
+    <path d="M16.5 0.5 q2.5 -1.6 5 0 M26.5 0.5 q2.5 -1.6 5 0" stroke="#3b2418" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <path d="M19 9.5 q5 5 10 0" stroke="#fff" stroke-width="1.8" fill="#9a3a2e" stroke-linejoin="round"/>
+    <circle cx="15" cy="8" r="2.4" fill="#e8806f" opacity=".5"/><circle cx="33" cy="8" r="2.4" fill="#e8806f" opacity=".5"/>
+    <circle cx="10.5" cy="7" r="1.6" fill="#f6c453"/><circle cx="37.5" cy="7" r="1.6" fill="#f6c453"/>
+  </g>
+
   <!-- JOHN (friendly, waving, flannel) -->
   <g transform="translate(176 140)">
     <!-- legs + shoes -->
@@ -86,7 +118,6 @@
     <!-- waving arm -->
     <path d="M46 42 q16 -6 20 -30" stroke="#c0392b" stroke-width="10" fill="none" stroke-linecap="round"/>
     <circle cx="67" cy="8" r="6.5" fill="#e0ac84"/>
-    <g stroke="#b5462b" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M76 0 l6 -4"/><path d="M78 9 l7 0"/><path d="M75 -8 l4 -6"/></g>
     <!-- head -->
     <rect x="21" y="16" width="10" height="10" fill="#e0ac84"/>
     <circle cx="26" cy="4" r="16" fill="#e0ac84"/>

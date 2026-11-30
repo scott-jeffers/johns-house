@@ -1,8 +1,8 @@
 // Full-city map: every data source as a toggleable layer.
-import { soql } from "./datasf.js?v=45ce95b6";
-import { BART, buildReport } from "./report.js?v=45ce95b6";
-import { JOHN, pctLabel, scoreColor } from "./johns.js?v=45ce95b6";
-import { compareTo, onTunerChange, johnBuilding } from "./listings.js?v=45ce95b6";
+import { soql } from "./datasf.js?v=ed939bb8";
+import { BART, buildReport } from "./report.js?v=ed939bb8";
+import { JOHN, pctLabel, scoreColor } from "./johns.js?v=ed939bb8";
+import { compareTo, onTunerChange, johnBuilding } from "./listings.js?v=ed939bb8";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const money = (n) => (n == null || isNaN(n) ? "—" : "$" + Math.round(n).toLocaleString());
@@ -87,7 +87,7 @@ const BUILDERS = {
     const jIcon = Lf.icon({ iconUrl: "img/logo.svg", iconSize: [38, 38], iconAnchor: [19, 19], className: "john-marker" });
     Lf.marker([JOHN.lat, JOHN.lon], { icon: jIcon, zIndexOffset: 1000 })
       .bindTooltip("John's House (baseline)", { direction: "top", permanent: false })
-      .bindPopup(`<div class="pop"><img class="pop-img" src="img/johns-house.svg?v=2" alt=""/><b>John's House</b>: the baseline<br>$4,500 · 3BR/1BA · 1,400 sq ft<br>Parking included · dogs OK<br><span class="muted">${esc(JOHN.where)}${johnBuilding() ? ` · building ${johnBuilding().grade}` : ""}</span></div>`)
+      .bindPopup(`<div class="pop"><img class="pop-img" src="img/johns-house.svg?v=3" alt=""/><b>John's House</b>: the baseline<br>$4,500 · 3BR/1BA · 1,400 sq ft<br>Parking included · dogs OK<br><span class="muted">${esc(JOHN.where)}${johnBuilding() ? ` · building ${johnBuilding().grade}` : ""}</span></div>`)
       .addTo(g);
     for (const l of getListings()) {
       const b = l.building; if (!b?.lat) continue;
