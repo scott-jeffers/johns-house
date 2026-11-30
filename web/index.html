@@ -6,7 +6,7 @@
   <title>John's House — the truth about SF apartments</title>
   <meta name="description" content="Free building report cards for San Francisco rentals, built from public city data: complaints, violations, evictions, real reported rents, transit and flood risk." />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=839b0f85" />
+  <link rel="stylesheet" href="styles.css?v=b108a17b" />
   <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -65,7 +65,10 @@
           <button type="submit">Grade &amp; add</button>
         </form>
         <div id="add-out"></div>
-        <p class="muted small">On a computer? Drag <a id="bookmarklet" class="btn small">+ John's House</a> to your bookmarks bar. Then on any Craigslist apartment posting, click it to import that listing.</p>
+        <p class="muted small"><b>Paste a whole Craigslist search page:</b> on your phone, open a Craigslist apartments search, Select All → Copy, and paste it here. Every listing gets scored at once.</p>
+        <p class="muted small"><b>On a computer,</b> drag these to your bookmarks bar:<br>
+          <a id="scan-bookmarklet" class="btn small">⚡ Scan this Craigslist page</a> on a search results page imports every listing on it (scored by neighborhood).<br>
+          <a id="bookmarklet" class="btn small">+ John's House</a> on a single posting imports it with the full building grade.</p>
       </details>
       <div id="listings-out" class="listings-grid"></div>
       <div id="listings-more" style="text-align:center;margin:8px 0 16px"></div>
@@ -195,6 +198,6 @@
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script type="module" src="js/app.js?v=839b0f85"></script>
+  <script type="module" src="js/app.js?v=b108a17b"></script>
 </body>
 </html>

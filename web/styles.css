@@ -220,3 +220,4 @@ span.pos { color: #1f6b3d; font-weight: 600; } span.neg { color: var(--F); font-
 .tile-num { font-size: 1.5rem; font-weight: 800; font-variant-numeric: tabular-nums; }
 .spark { fill: none; stroke: var(--accent); stroke-width: 2; }
 #jhx-daily table, #jhx-table table { font-size: .85rem; }
+.limg.noimg { aspect-ratio: auto; height: 48px; background: none; }

@@ -1,8 +1,9 @@
 // Listings tab: graded listings from the nightly pipeline + listings the user
 // adds themselves (Craigslist bookmarklet or paste-any-listing).
-import { findAddress, soql, lit } from "./datasf.js?v=839b0f85";
-import { buildReport } from "./report.js?v=839b0f85";
-import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=839b0f85";
+import { findAddress, soql, lit } from "./datasf.js?v=b108a17b";
+import { buildReport } from "./report.js?v=b108a17b";
+import { hoodFrom, scanBookmarklet, splitPasted } from "./clscan.js?v=b108a17b";
+import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=b108a17b";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -110,11 +111,14 @@ function card(l, savedSet) {
   const g = l.building;
   const chips = [];
   if (l.mine) chips.push(chip("", l.source_name || "Added by you"));
+  if (g?.approx) chips.push(chip("warn", "📍 Location approx. (neighborhood)"));
+  if (l.scanFlags?.length) chips.push(chip("bad", "⚠ Too cheap? Check for a scam"));
   if (l.affordable) chips.push(chip("warn", l.source === "dahlia" ? `Affordable lottery · income limits${l.ami_max ? ` (up to ${l.ami_max}% AMI)` : ""}` : `Income-restricted (listing says "${l.income_note}")`));
   else if (g?.affordableSite) chips.push(chip("warn", "⚠ Building has income-restricted units: ask"));
   if (l.vs_market != null && !l.affordable) chips.push(l.vs_market <= -10 ? chip("good", `${-l.vs_market}% below market`) : l.vs_market >= 15 ? chip("warn", `${l.vs_market}% above market`) : chip("", "Market rate"));
   chips.push(...petChips(l.pet_flags));
-  if (g?.rentControlLikely) chips.push(chip("good", "Likely rent-controlled"));
+  if (g?.rentControl) chips.push(chip(g.rentControlLikely ? "good" : g.rentControl === "unknown" ? "" : "warn", g.rentControlLabel));
+  else if (g?.rentControlLikely) chips.push(chip("good", "Likely rent-controlled"));
   if (l.price_drop) chips.push(chip("good", `Price cut ${money(l.price_drop)}`));
   if (l.source === "rentcast" && l.last_verified) chips.push(chip("", `Verified ${l.last_verified}`));
   if (l.days_listed != null && !l.mine) chips.push(chip("", l.days_listed <= 1 ? "New today" : `Listed ${l.days_listed} days`));
@@ -126,10 +130,10 @@ function card(l, savedSet) {
   const c = l._c;
   const why = c ? `<details class="why"><summary>Why ${pctLabel(c)}?</summary><table>${c.parts.map((p) => `<tr><td>${esc(p.label)}</td><td class="num ${p.d > 0 ? "pos" : p.d < 0 ? "neg" : ""}">${p.d > 0 ? "+" : p.d < 0 ? "−" : ""}$${Math.abs(p.d).toLocaleString()}</td></tr>`).join("")}</table><p class="muted small">Dollar values per month, relative to John's House. Adjust them in the Fine-tuner.</p></details>` : "";
   return `<div class="card listing">
-    ${l.image ? `<a class="limg" href="${esc(l.url || "#")}" target="_blank" rel="noopener nofollow"><img src="${esc(l.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"/>${c ? `<span class="vs-badge" style="background:${scoreColor(c)}">${pctLabel(c)} ${c.dealbreaker ? "" : "<small>vs John's</small>"}</span>` : ""}</a>` : c ? `<span class="vs-badge inline" style="background:${scoreColor(c)}">${pctLabel(c)} ${c.dealbreaker ? "" : "<small>vs John's</small>"}</span>` : ""}
+    ${l.image ? `<a class="limg" href="${esc(l.url || "#")}" target="_blank" rel="noopener nofollow"><img src="${esc(l.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"/>${c ? `<span class="vs-badge" style="background:${scoreColor(c)}">${pctLabel(c)} ${c.dealbreaker ? "" : "<small>vs John's</small>"}</span>` : ""}</a>` : c ? `<span class="vs-badge inline" style="background:${scoreColor(c)}">${pctLabel(c)} ${c.dealbreaker ? "" : "<small>vs John's</small>"}</span>` : ""}
     ${c ? `<div class="verdict-line ${c.cls}">${esc(c.verdict)}</div>` : ""}
     <div class="lhead">
-      ${g ? `<a class="grade ${g.grade} sm" href="#/r/${encodeURIComponent(title(g.address))}" title="Building grade ${g.score}/100">${g.grade}</a>` : `<span class="grade sm none" title="Couldn't match to a city parcel">?</span>`}
+      ${g && !g.approx ? `<a class="grade ${g.grade} sm" href="#/r/${encodeURIComponent(title(g.address))}" title="Building grade ${g.score}/100">${g.grade}</a>` : `<span class="grade sm none" title="${g?.approx ? "Exact address unknown: open the posting and use the single-listing bookmarklet for a building grade" : "Couldn't match to a city parcel"}">?</span>`}
       <div class="lmain">
         <div class="lrent">${money(l.rent)}${l.rent_max && l.rent_max !== l.rent ? `–${money(l.rent_max)}` : ""}<span class="muted">/mo</span> ${l.rent_note ? `<span class="muted" style="font-size:.8rem">or ${esc(l.rent_note)}</span>` : ""}</div>
         <div class="muted">${esc(facts)}</div>
@@ -142,7 +146,7 @@ function card(l, savedSet) {
     ${g?.reasons?.length && g.grade !== "A" ? `<div class="muted small">Building: ${esc(g.reasons.join("; "))}</div>` : ""}
     ${why}
     <div class="lactions">
-      ${g ? `<a class="btn small ghost" href="#/r/${encodeURIComponent(title(g.address))}">Building report</a>` : ""}
+      ${g && !g.approx ? `<a class="btn small ghost" href="#/r/${encodeURIComponent(title(g.address))}">Building report</a>` : ""}
       ${l.url ? `<a class="btn small" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${l.source === "rentcast" ? "Find listing ↗" : "View listing ↗"}</a>` : ""}
       ${l.mine ? `<button class="btn small ghost" data-rm="${esc(l.id)}">Remove</button>` : ""}
       <span class="muted small src">${esc(l.mine ? "" : l.source_name)}</span>
@@ -248,7 +252,7 @@ export async function addListing(input) {
   if (hit) {
     const r = await buildReport(hit);
     const yr = parseInt(r.assessor.year_property_built, 10) || null;
-    building = { parcel: hit.parcel_number, address: hit.address, nhood: hit.nhood, lat: hit.lat, lon: hit.lon, grade: r.grade, score: r.score, reasons: r.reasons.slice(0, 3).map((x) => x.why), units: r.units, built: yr, rentControlLikely: !!(yr && yr < 1979 && r.units >= 2), bart: r.bart.name, bartMin: Math.max(1, Math.round((r.bart.m * 1.3) / 80)), flood: r.flood?.zone ?? null };
+    building = { parcel: hit.parcel_number, address: hit.address, nhood: hit.nhood, lat: hit.lat, lon: hit.lon, grade: r.grade, score: r.score, reasons: r.reasons.slice(0, 3).map((x) => x.why), units: r.units, built: yr, rentControlLikely: r.rentControl.likely, rentControl: r.rentControl.status, rentControlLabel: r.rentControl.label, bart: r.bart.name, bartMin: Math.max(1, Math.round((r.bart.m * 1.3) / 80)), flood: r.flood?.zone ?? null };
   }
   const rent = input.rent ?? p.rent, beds = input.beds ?? p.beds, key = bedsKey(beds);
   const b = (building && BENCH?.neighborhoods?.[building.nhood]?.[key]) || BENCH?.neighborhoods?.["All San Francisco"]?.[key];
@@ -276,14 +280,66 @@ function bookmarkletCode() {
   return "javascript:" + encodeURIComponent(js);
 }
 
+/** Import many listings at once (Craigslist results page or pasted text), placed at neighborhood centers. */
+let CENTERS = null;
+async function centers() {
+  if (!CENTERS) {
+    CENTERS = {};
+    try {
+      const geo = await (await fetch("data/neighborhoods.geojson")).json();
+      for (const f of geo.features) { let sx = 0, sy = 0, n = 0; const w = (c) => (typeof c[0] === "number" ? (sx += c[0], sy += c[1], n++) : c.forEach(w)); w(f.geometry.coordinates); CENTERS[f.properties.name] = { lat: sy / n, lon: sx / n }; }
+    } catch {}
+  }
+  return CENTERS;
+}
+export async function importMany(items, sourceName = "Craigslist") {
+  const C = await centers();
+  let added = 0, skipped = 0, beating = 0;
+  const mineNow = mine.get();
+  for (const it of items) {
+    const text = `${it.t || ""} ${it.x || ""}`;
+    const p = parseListingText(text);
+    const hood = hoodFrom(text);
+    if (!p.rent || !hood || !C[hood]) { skipped++; continue; }
+    const beds = p.beds ?? 1, key = bedsKey(beds);
+    const b = BENCH?.neighborhoods?.[hood]?.[key] || BENCH?.neighborhoods?.["All San Francisco"]?.[key];
+    const incomeM = /\bAMI\b|below[- ]market[- ]rate|\bBMR\b|income[- ](restricted|limits?)/i.exec(text);
+    const item = {
+      id: "mine:" + (it.u || `${hood}-${p.rent}-${(it.t || "").slice(0, 30)}`), mine: true, source: "mine", source_name: sourceName,
+      url: it.u, title: (it.t || "").replace(/\$[\d,]+/, "").trim() || `${key} in ${hood}`, image: it.i, address_full: `${hood} (exact address not shown)`,
+      rent: p.rent, beds, beds_label: key, baths: p.baths, sqft: p.sqft, approx: true,
+      pet_flags: parsePets(text), features: { parking: /garage|parking/i.test(text) ? true : null, outdoor: /yard|deck|patio|balcony|garden/i.test(text) ? true : null },
+      affordable: !!incomeM, income_note: incomeM?.[0] || null,
+      market_median: b?.median ?? null, vs_market: b ? Math.round(((p.rent - b.median) / b.median) * 100) : null,
+      building: { lat: C[hood].lat, lon: C[hood].lon, nhood: hood, approx: true, address: `${hood} (approx.)`, grade: "?" },
+      added: new Date().toISOString().slice(0, 10), scanFlags: b && p.rent < b.p25 * 0.7 ? ["Rent far below what new tenants pay nearby"] : [],
+    };
+    const c = compareTo(item); if (c && !c.dealbreaker && c.pct > 0) beating++;
+    const i = mineNow.findIndex((x) => x.id === item.id);
+    if (i >= 0) { if (!mineNow[i].building?.approx) continue; mineNow[i] = item; } else mineNow.unshift(item); // never overwrite a fully graded one
+    added++;
+  }
+  mine.set(mineNow.slice(0, 600));
+  return { added, skipped, beating };
+}
+
 function setupAdd() {
   $("#bookmarklet").setAttribute("href", bookmarkletCode());
+  $("#scan-bookmarklet").setAttribute("href", scanBookmarklet(location.href.split("#")[0]));
+  $("#scan-bookmarklet").addEventListener("click", (e) => { e.preventDefault(); alert("Drag this button to your bookmarks bar, then click it on a Craigslist apartments search results page to import every listing on the page."); });
   $("#bookmarklet").addEventListener("click", (e) => { e.preventDefault(); alert("Drag this button to your bookmarks bar, then click it while viewing a Craigslist listing."); });
   $("#add-form").addEventListener("submit", async (e) => {
     e.preventDefault();
     const text = $("#add-text").value.trim(), out = $("#add-out");
     if (!text) return;
     out.innerHTML = `<span class="muted">Checking that listing against city records…</span>`;
+    const many = splitPasted(text);
+    if (many.length >= 3) {
+      const r = await importMany(many, "Pasted listing");
+      out.innerHTML = `<span class="pill good">Imported ${r.added} listings</span> ${r.beating} beat John's House. ${r.skipped ? `${r.skipped} skipped (no price or neighborhood found).` : ""} Locations are approximate (neighborhood).`;
+      $("#add-text").value = ""; $("#listings-filters").src.value = "mine"; renderListings();
+      return;
+    }
     try {
       const item = await addListing({ text, title: text.split("\n")[0].slice(0, 120) });
       out.innerHTML = `<span class="pill good">Added</span> ${esc(item.address_full)}${item.building ? ` · building grade ${item.building.grade}` : ""}`;
@@ -292,6 +348,19 @@ function setupAdd() {
       renderListings();
     } catch (err) { out.innerHTML = `<span class="error">${esc(err.message)}</span>`; }
   });
+}
+
+/** Handle #/scan/<json> from the Craigslist results-page bookmarklet. */
+export async function handleScanRoute(json) {
+  const out = $("#add-out");
+  $("#add-panel").open = true;
+  out.innerHTML = `<span class="muted">Scoring every listing on that page against John's House…</span>`;
+  try {
+    const r = await importMany(JSON.parse(json), "Craigslist");
+    out.innerHTML = `<span class="pill good">Imported ${r.added} Craigslist listings</span> ${r.beating} beat John's House. ${r.skipped ? `${r.skipped} skipped (no price or SF neighborhood).` : ""} Open any posting and use the single-listing bookmarklet for a full building grade.`;
+    $("#listings-filters").src.value = "mine";
+  } catch (err) { out.innerHTML = `<span class="error">${esc(err.message)}</span>`; }
+  renderListings();
 }
 
 /** Handle #/add/<json> from the bookmarklet. */

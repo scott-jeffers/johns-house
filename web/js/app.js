@@ -1,10 +1,10 @@
-import { findAddress, DATASETS } from "./datasf.js?v=839b0f85";
-import { buildReport, walkMinutes } from "./report.js?v=839b0f85";
-import { initListings, handleAddRoute, renderListings, allListings } from "./listings.js?v=839b0f85";
-import { initCompare, importShared, setupCompareButtons, refreshCompare } from "./compare.js?v=839b0f85";
-import { SETTINGS, onTunerChange } from "./listings.js?v=839b0f85";
-import { initTicker, showJHX } from "./ticker.js?v=839b0f85";
-import { initMap, showMap } from "./map.js?v=839b0f85";
+import { findAddress, DATASETS } from "./datasf.js?v=b108a17b";
+import { buildReport, walkMinutes } from "./report.js?v=b108a17b";
+import { initListings, handleAddRoute, handleScanRoute, renderListings, allListings } from "./listings.js?v=b108a17b";
+import { initCompare, importShared, setupCompareButtons, refreshCompare } from "./compare.js?v=b108a17b";
+import { SETTINGS, onTunerChange } from "./listings.js?v=b108a17b";
+import { initTicker, showJHX } from "./ticker.js?v=b108a17b";
+import { initMap, showMap } from "./map.js?v=b108a17b";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -62,6 +62,8 @@ function route() {
   if (cmp) { showTab("compare"); importShared(cmp[1]); history.replaceState(null, "", location.pathname); return; }
   if (location.hash === "#/compare") { showTab("compare"); return; }
   if (location.hash === "#/jhx") { showTab("jhx"); showJHX(); return; }
+  const scan = location.hash.match(/^#\/scan\/(.+)$/);
+  if (scan) { showTab("listings"); handleScanRoute(decodeURIComponent(scan[1])); history.replaceState(null, "", location.pathname); return; }
   const add = location.hash.match(/^#\/add\/(.+)$/);
   if (add) { showTab("listings"); handleAddRoute(decodeURIComponent(add[1])); history.replaceState(null, "", location.pathname); }
 }
@@ -93,12 +95,11 @@ async function loadReport(addr) {
 }
 
 function rentControlNote(r) {
-  const yr = parseInt(r.assessor.year_property_built, 10);
-  if (!yr) return "";
-  if (yr < 1979 && r.units >= 2)
-    return `<p><span class="pill good">Likely rent-controlled</span> Built ${yr} with ${r.units} units. Most SF apartments in buildings first occupied before June 13, 1979 have capped annual rent increases. Confirm with the <a href="https://www.sf.gov/departments/rent-board">Rent Board</a>.</p>`;
-  if (yr >= 1979) return `<p><span class="pill warn">Probably not rent-controlled</span> Built ${yr}. Newer buildings usually aren't covered by SF rent control, though state law (AB 1482) may still limit increases and require just cause for eviction.</p>`;
-  return `<p><span class="pill warn">Check rent control</span> Built ${yr}. Single-family homes and condos are often exempt.</p>`;
+  const rc = r.rentControl;
+  if (!rc) return "";
+  const cls = rc.likely ? "good" : rc.status === "unknown" ? "" : "warn";
+  const extra = rc.status === "exempt-new" ? " State law (AB 1482) may still cap increases on buildings over 15 years old." : "";
+  return `<p><span class="pill ${cls}">${rc.label}</span> ${rc.why}${extra} Confirm with the <a href="https://www.sf.gov/departments/rent-board">Rent Board</a>.</p>`;
 }
 
 function renderReport(r) {

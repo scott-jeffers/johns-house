@@ -1,5 +1,5 @@
 // Builds a building report card from live DataSF data.
-import { soql, lit, yearsAgo } from "./datasf.js?v=839b0f85";
+import { soql, lit, yearsAgo } from "./datasf.js?v=b108a17b";
 
 // BART stations in / next to SF (lat, lon). Static: stations don't move.
 export const BART = [
@@ -83,6 +83,22 @@ function evictionBlock(addr) {
   return `${blockNum} BLOCK OF ${street}`;
 }
 
+/**
+ * SF rent control (limits on yearly increases) generally covers rental units in buildings first
+ * occupied before June 13, 1979. Costa-Hawkins (state law) exempts condos and single-family homes,
+ * and newer buildings are exempt. Eviction protections can still apply; the Rent Board decides.
+ */
+export function rentControlStatus(a, parcelUnits, isCondo) {
+  const yr = parseInt(a.year_property_built, 10) || null;
+  const use = (a.use_definition || "").toLowerCase();
+  const approx = yr === 1900; // the assessor often records 1900 when the real year is unknown
+  if (!yr) return { status: "unknown", likely: false, label: "Rent control unknown", why: "No construction year on record." };
+  if (yr >= 1979) return { status: "exempt-new", likely: false, label: "Not rent-controlled (newer building)", why: `Built ${yr}, after SF rent control's 1979 cutoff.` };
+  if (isCondo || /condo/.test(use)) return { status: "exempt-condo", likely: false, label: "Condo: rent increases not capped", why: "Condos are exempt from SF rent increase limits under state law (Costa-Hawkins), though eviction protections may still apply." };
+  if (parcelUnits <= 1 || /single family/.test(use)) return { status: "exempt-sfh", likely: false, label: "Single-family: rent increases not capped", why: "Single-family homes are exempt from SF rent increase limits under state law (Costa-Hawkins), though eviction protections may still apply." };
+  return { status: "likely", likely: true, approx, label: approx ? "Likely rent-controlled (year approx.)" : "Likely rent-controlled", why: `${approx ? "Old building (exact year unknown)" : `Built ${yr}`}, ${parcelUnits} units, not a condo. SF rent control caps yearly increases (usually 1-3%).` };
+}
+
 export async function buildReport(addr) {
   const { block, lot, lat, lon } = addr;
   const where = `block = ${lit(block)} AND lot = ${lit(lot)}`;
@@ -118,6 +134,7 @@ export async function buildReport(addr) {
   const units = Math.max(1, assessorUnits, addressUnits);
   const isCondo = addressUnits > 1 && assessorUnits <= 1;
   const unitsUnknown = assessorUnits === 0 && addressUnits === 0; // e.g. brand-new buildings
+  const rentControl = rentControlStatus(a, assessorUnits, isCondo);
   const C = complaints.ok ? complaints.v : [];
   const N = novs.ok ? novs.v : [];
   const F = fire.ok ? fire.v : [];
@@ -179,7 +196,7 @@ export async function buildReport(addr) {
   const bart = BART.map(([name, la, lo]) => ({ name, m: metersBetween(here, [la, lo]) })).sort((x, y) => x.m - y.m)[0];
 
   return {
-    addr, units, isCondo, unitsUnknown, assessor: a, grade, score, reasons,
+    addr, units, isCondo, unitsUnknown, rentControl, assessor: a, grade, score, reasons,
     complaints: C, complaints3, openComplaints, topics,
     novs: N, openNovs: openNovs.size, novs3: novIds3.size, unsafe,
     fire: F, openFire,

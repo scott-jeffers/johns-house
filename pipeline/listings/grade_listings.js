@@ -18,6 +18,7 @@ const cachePath = ROOT + "data/grade_cache.json";
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
 const addrCache = {};
 const today = new Date().toISOString().slice(0, 10);
+const CACHE_V = 2; // bump when the graded fields change
 const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
 
 const bedsKey = (b) => (b == null ? null : b === 0 ? "Studio" : b >= 4 ? "4BR+" : `${Math.round(b)}BR`);
@@ -35,16 +36,16 @@ async function gradeAddressInner(street) {
     const hit = hits.find((h) => !h.approx);
     if (hit) {
       const c = cache[hit.parcel_number];
-      if (c && daysBetween(c.graded, today) < 14) result = c;
+      if (c && c.v === CACHE_V && daysBetween(c.graded, today) < 14) result = c;
       else {
         const r = await buildReport(hit);
         const yr = parseInt(r.assessor.year_property_built, 10) || null;
         result = {
-          graded: today, parcel: hit.parcel_number, address: hit.address, nhood: hit.nhood,
+          v: CACHE_V, graded: today, parcel: hit.parcel_number, address: hit.address, nhood: hit.nhood,
           lat: hit.lat, lon: hit.lon, grade: r.grade, score: r.score,
           reasons: r.reasons.slice(0, 3).map((x) => x.why),
           units: r.units, built: yr,
-          rentControlLikely: !!(yr && yr < 1979 && r.units >= 2),
+          rentControlLikely: r.rentControl.likely, rentControl: r.rentControl.status, rentControlLabel: r.rentControl.label,
           complaints3: r.complaints3.length, openNovs: r.openNovs,
           bart: r.bart.name, bartMin: Math.max(1, Math.round((r.bart.m * 1.3) / 80)),
           muniStops: r.stops.length, flood: r.flood?.zone ?? null,
