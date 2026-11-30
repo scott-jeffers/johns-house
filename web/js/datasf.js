@@ -26,7 +26,10 @@ export async function soql(datasetKey, query) {
   let res;
   // Unauthenticated Socrata requests get throttled under bursts (425/429/503): back off and retry.
   for (let attempt = 0; attempt < 5; attempt++) {
-    res = await fetch(url, { headers: { Accept: "application/json" } });
+    const headers = { Accept: "application/json" };
+    const tok = typeof process !== "undefined" && process.env?.SOCRATA_APP_TOKEN; // pipeline only
+    if (tok) headers["X-App-Token"] = tok;
+    res = await fetch(url, { headers });
     if (![425, 429, 500, 502, 503, 504].includes(res.status)) break;
     await new Promise((r) => setTimeout(r, 600 * 2 ** attempt + Math.random() * 400));
   }

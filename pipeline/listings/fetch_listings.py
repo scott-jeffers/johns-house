@@ -285,11 +285,20 @@ def main() -> int:
         print(f"  dahlia failed: {e}", file=sys.stderr)
     print(f"AppFolio property managers ({len(sources)})…", file=sys.stderr)
     listings += fetch_appfolio(sources)
+    print("RentCast (licensed citywide listings)…", file=sys.stderr)
+    from rentcast import fetch_rentcast
+    rc = fetch_rentcast()
+    # de-duplicate: prefer the manager's own listing (it has photos, pet policy and a real link)
+    def key(l):
+        a = re.sub(r"[^a-z0-9]", "", (l.get("address_full") or "").lower().split("san francisco")[0])
+        return (a, l.get("beds"), round((l.get("rent") or 0) / 50))
+    have = {key(l) for l in listings}
+    listings += [l for l in rc if l.get("rent") and l.get("beds") is not None and key(l) not in have]
     update_state(listings)
     out = ROOT / "data" / "listings_raw.json"
     out.write_text(json.dumps({"fetched": TODAY, "listings": listings}, indent=1))
     print(f"wrote {out} ({len(listings)} listings)", file=sys.stderr)
-    return 0 if listings else 1
+    return 0 if listings else 1  # noqa
 
 
 if __name__ == "__main__":

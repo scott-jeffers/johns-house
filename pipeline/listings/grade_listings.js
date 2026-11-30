@@ -25,13 +25,17 @@ const bedsKey = (b) => (b == null ? null : b === 0 ? "Studio" : b >= 4 ? "4BR+" 
 async function gradeAddress(full) {
   const street = full.split(/,\s*San Francisco/i)[0];
   if (addrCache[street] !== undefined) return addrCache[street];
+  return (addrCache[street] = gradeAddressInner(street));
+}
+
+async function gradeAddressInner(street) {
   let result = null;
   try {
     const hits = await findAddress(street);
     const hit = hits.find((h) => !h.approx);
     if (hit) {
       const c = cache[hit.parcel_number];
-      if (c && daysBetween(c.graded, today) < 7) result = c;
+      if (c && daysBetween(c.graded, today) < 14) result = c;
       else {
         const r = await buildReport(hit);
         const yr = parseInt(r.assessor.year_property_built, 10) || null;
@@ -51,7 +55,6 @@ async function gradeAddress(full) {
   } catch (e) {
     console.error(`  ! ${street}: ${e.message}`);
   }
-  addrCache[street] = result;
   return result;
 }
 
@@ -63,6 +66,12 @@ try {
   for (const r of rows) affordableSites.push({ name: r.development_name, lat: +r.latitude, lon: +r.longitude });
 } catch (e) { console.error("  ! affordable portfolio:", e.message); }
 const near = (a, b) => Math.abs(a.lat - b.lat) < 0.00025 && Math.abs(a.lon - b.lon) < 0.0003; // ~25 m
+
+// grade unique addresses 4 at a time (Socrata throttles bursts; datasf.js retries)
+const uniq = [...new Set(raw.listings.map((l) => l.address_full))];
+let done = 0;
+async function worker() { while (uniq.length) { const a = uniq.shift(); await gradeAddress(a); if (++done % 50 === 0) console.error(`  graded ${done} addresses`); } }
+await Promise.all([worker(), worker(), worker(), worker()]);
 
 const out = [];
 let i = 0;
@@ -85,7 +94,6 @@ for (const l of raw.listings) {
     vs_market: b && l.rent ? Math.round(((l.rent - b.median) / b.median) * 100) : null,
     building: g,
   });
-  if (i % 10 === 0) console.error(`  graded ${i}/${raw.listings.length}`);
 }
 
 // John's House: the baseline everything is compared against (900 block of Minnesota St, Dogpatch).

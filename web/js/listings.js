@@ -1,8 +1,8 @@
 // Listings tab: graded listings from the nightly pipeline + listings the user
 // adds themselves (Craigslist bookmarklet or paste-any-listing).
-import { findAddress, soql, lit } from "./datasf.js?v=78765833";
-import { buildReport } from "./report.js?v=78765833";
-import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=78765833";
+import { findAddress, soql, lit } from "./datasf.js?v=839b0f85";
+import { buildReport } from "./report.js?v=839b0f85";
+import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=839b0f85";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -20,7 +20,7 @@ const saved = {
   toggle(id) { const s = this.get(); s.has(id) ? s.delete(id) : s.add(id); try { localStorage.setItem("jh-saved-listings", JSON.stringify([...s])); } catch {} return s.has(id); },
 };
 
-let DATA = null, BENCH = null, map = null, layer = null;
+let DATA = null, BENCH = null, map = null, layer = null, shown = 60;
 export const SETTINGS = loadSettings();
 export const compareTo = (l) => compare(l, SETTINGS);
 const tunerListeners = [];
@@ -43,8 +43,8 @@ export async function initListings(bench) {
   ha.checked = SETTINGS.hideAffordable;
   ha.addEventListener("change", () => { SETTINGS.hideAffordable = ha.checked; saveSettings(SETTINGS); if (ha.checked && $("#listings-filters").src.value === "affordable") $("#listings-filters").src.value = "all"; onSettingsChange(); });
   $("#listings-filters").src.addEventListener("change", (e) => { if (e.target.value === "affordable" && ha.checked) { ha.checked = false; SETTINGS.hideAffordable = false; saveSettings(SETTINGS); onSettingsChange(); } });
-  $("#listings-filters").addEventListener("input", renderListings);
-  $("#listings-filters").addEventListener("change", renderListings);
+  $("#listings-filters").addEventListener("input", () => { shown = 60; renderListings(); });
+  $("#listings-filters").addEventListener("change", () => { shown = 60; renderListings(); });
   $("#toggle-map").addEventListener("click", () => { $("#listings-map").hidden = !$("#listings-map").hidden; renderListings(); });
   setupAdd();
   renderListings();
@@ -70,6 +70,8 @@ function filtered() {
     if (src === "market" && (l.affordable || l.mine)) return false;
     if (src === "affordable" && !l.affordable) return false;
     if (src === "mine" && !l.mine) return false;
+    if (src === "managers" && l.source !== "appfolio") return false;
+    if (src === "rentcast" && l.source !== "rentcast") return false;
     if (rc && !l.building?.rentControlLikely) return false;
     if (onlySaved && !savedSet.has(l.id)) return false;
     const p = l.pet_flags;
@@ -114,6 +116,7 @@ function card(l, savedSet) {
   chips.push(...petChips(l.pet_flags));
   if (g?.rentControlLikely) chips.push(chip("good", "Likely rent-controlled"));
   if (l.price_drop) chips.push(chip("good", `Price cut ${money(l.price_drop)}`));
+  if (l.source === "rentcast" && l.last_verified) chips.push(chip("", `Verified ${l.last_verified}`));
   if (l.days_listed != null && !l.mine) chips.push(chip("", l.days_listed <= 1 ? "New today" : `Listed ${l.days_listed} days`));
   if (g?.bart && g.bartMin <= 20) chips.push(chip("", `${g.bartMin} min walk to BART`));
   if (g?.flood && /^[AV]/.test(g.flood)) chips.push(chip("bad", `Flood zone ${g.flood}`));
@@ -140,7 +143,7 @@ function card(l, savedSet) {
     ${why}
     <div class="lactions">
       ${g ? `<a class="btn small ghost" href="#/r/${encodeURIComponent(title(g.address))}">Building report</a>` : ""}
-      ${l.url ? `<a class="btn small" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">View listing ↗</a>` : ""}
+      ${l.url ? `<a class="btn small" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${l.source === "rentcast" ? "Find listing ↗" : "View listing ↗"}</a>` : ""}
       ${l.mine ? `<button class="btn small ghost" data-rm="${esc(l.id)}">Remove</button>` : ""}
       <span class="muted small src">${esc(l.mine ? "" : l.source_name)}</span>
     </div>
@@ -153,7 +156,9 @@ export function renderListings() {
   $("#listings-count").textContent = `${list.length} of ${allListings().length} listings · updated ${DATA.updated}`;
   const pv = $("#listings-filters").pets.value;
   $("#pets-note").hidden = !pv;
-  $("#listings-out").innerHTML = list.length ? list.map((l) => card(l, savedSet)).join("") : `<p class="muted">No listings match. Try loosening the filters.</p>`;
+  $("#listings-out").innerHTML = list.length ? list.slice(0, shown).map((l) => card(l, savedSet)).join("") : `<p class="muted">No listings match. Try loosening the filters.</p>`;
+  $("#listings-more").innerHTML = list.length > shown ? `<button type="button" class="btn ghost" id="more-btn">Show more (${(list.length - shown).toLocaleString()} left)</button>` : "";
+  $("#more-btn")?.addEventListener("click", () => { shown += 60; renderListings(); });
   $("#listings-out").querySelectorAll("[data-star]").forEach((b) => b.addEventListener("click", () => { b.textContent = saved.toggle(b.dataset.star) ? "★" : "☆"; }));
   $("#listings-out").querySelectorAll("[data-rm]").forEach((b) => b.addEventListener("click", () => { mine.set(mine.get().filter((x) => x.id !== b.dataset.rm)); renderListings(); }));
   if (!$("#listings-map").hidden) drawMap(list);
@@ -171,8 +176,10 @@ function drawMap(list) {
   for (const l of list) {
     const g = l.building; if (!g?.lat) continue;
     const c = l._c;
-    const icon = window.L.divIcon({ className: "pct-marker", html: `<span style="background:${scoreColor(c)}">${c ? pctLabel(c) : "?"}</span>`, iconSize: null });
-    window.L.marker([g.lat, g.lon], { icon }).addTo(layer)
+    const mk = list.length > 250
+      ? window.L.circleMarker([g.lat, g.lon], { radius: 6, color: "#fff", weight: 1.5, fillColor: scoreColor(c), fillOpacity: 0.95 })
+      : window.L.marker([g.lat, g.lon], { icon: window.L.divIcon({ className: "pct-marker", html: `<span style="background:${scoreColor(c)}">${c ? pctLabel(c) : "?"}</span>`, iconSize: null }) });
+    mk.addTo(layer)
       .bindPopup(`${l.image ? `<img class="pop-img" src="${esc(l.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"/>` : ""}<b>${money(l.rent)} · ${esc(l.beds_label || "")}</b>${c ? `<br><b style="color:${scoreColor(c)}">${pctLabel(c)} vs John's</b>: ${esc(c.verdict)}` : ""}<br>${esc(title(g.address))} · building ${g.grade}${l.url ? `<br><a href="${esc(l.url)}" target="_blank" rel="noopener">View listing ↗</a>` : ""}`);
   }
   setTimeout(() => map.invalidateSize(), 50);

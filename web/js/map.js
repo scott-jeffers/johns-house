@@ -1,8 +1,8 @@
 // Full-city map: every data source as a toggleable layer.
-import { soql } from "./datasf.js?v=78765833";
-import { BART, buildReport } from "./report.js?v=78765833";
-import { JOHN, pctLabel, scoreColor } from "./johns.js?v=78765833";
-import { compareTo, onTunerChange, johnBuilding } from "./listings.js?v=78765833";
+import { soql } from "./datasf.js?v=839b0f85";
+import { BART, buildReport } from "./report.js?v=839b0f85";
+import { JOHN, pctLabel, scoreColor } from "./johns.js?v=839b0f85";
+import { compareTo, onTunerChange, johnBuilding } from "./listings.js?v=839b0f85";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const money = (n) => (n == null || isNaN(n) ? "—" : "$" + Math.round(n).toLocaleString());
@@ -89,11 +89,15 @@ const BUILDERS = {
       .bindTooltip("John's House (baseline)", { direction: "top", permanent: false })
       .bindPopup(`<div class="pop"><img class="pop-img" src="img/johns-house.svg?v=3" alt=""/><b>John's House</b>: the baseline<br>$4,500 · 3BR/1BA · 1,400 sq ft<br>Parking included · dogs OK<br><span class="muted">${esc(JOHN.where)}${johnBuilding() ? ` · building ${johnBuilding().grade}` : ""}</span></div>`)
       .addTo(g);
-    for (const l of getListings()) {
+    const all = getListings(), many = all.length > 250 && map.getZoom() < 16;
+    zoomLayers.listings = all.length > 250; // switch dots <-> % labels as you zoom
+    for (const l of all) {
       const b = l.building; if (!b?.lat) continue;
       const c = compareTo(l);
-      const icon = Lf.divIcon({ className: "pct-marker", html: `<span style="background:${scoreColor(c)}">${c ? pctLabel(c) : "?"}</span>`, iconSize: null });
-      Lf.marker([b.lat, b.lon], { icon, zIndexOffset: c ? c.pct * 10 : 0 })
+      const mk = many
+        ? Lf.circleMarker([b.lat, b.lon], { radius: 6, color: "#fff", weight: 1.5, fillColor: scoreColor(c), fillOpacity: 0.95 })
+        : Lf.marker([b.lat, b.lon], { icon: Lf.divIcon({ className: "pct-marker", html: `<span style="background:${scoreColor(c)}">${c ? pctLabel(c) : "?"}</span>`, iconSize: null }), zIndexOffset: c ? c.pct * 10 : 0 });
+      mk
         .bindTooltip(`${money(l.rent)} · ${esc(l.beds_label || "")}${c ? ` · ${esc(c.verdict)}` : ""}`, { direction: "top" })
         .bindPopup(`<div class="pop">${l.image ? `<img class="pop-img" src="${esc(l.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"/>` : ""}${c ? `<div class="pop-score" style="color:${scoreColor(c)}">${c.dealbreaker ? esc(c.verdict) : `${pctLabel(c)} vs John's House: ${esc(c.verdict)}`}</div>` : ""}<span class="grade ${b.grade} xs">${b.grade}</span> <b>${money(l.rent)}</b> · ${esc(l.beds_label || "")}${l.affordable ? " · affordable lottery" : ""}${l.pet_flags?.large_dogs ? " · 🐕 large dogs OK" : l.pet_flags?.dogs ? " · 🐕 dogs OK" : l.pet_flags?.cats ? " · 🐈 cats OK" : ""}<br>${esc(l.title || "")}<br><span class="muted">${esc(title(b.address))} · ${esc(b.nhood || "")}</span>${l.vs_market != null && !l.affordable ? `<br>${l.vs_market <= 0 ? `${-l.vs_market}% below` : `${l.vs_market}% above`} what new tenants pay nearby` : ""}<br><a href="#/r/${encodeURIComponent(title(b.address))}">Building report</a>${l.url ? ` · <a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">Listing ↗</a>` : ""}</div>`)
         .addTo(g);

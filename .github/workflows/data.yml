@@ -9,7 +9,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,10 +19,13 @@ jobs:
       - name: Rent benchmarks (Rent Board)
         run: python pipeline/build_rent_benchmarks.py
         env: { SOCRATA_APP_TOKEN: "${{ secrets.SOCRATA_APP_TOKEN }}" }
-      - name: Collect listings (DAHLIA + property managers)
+      - name: Collect listings (DAHLIA + property managers + RentCast)
         run: python pipeline/listings/fetch_listings.py
+        env:
+          RENTCAST_API_KEY: "${{ secrets.RENTCAST_API_KEY }}"
       - name: Grade listings against city records
         run: node pipeline/listings/grade_listings.js
+        env: { SOCRATA_APP_TOKEN: "${{ secrets.SOCRATA_APP_TOKEN }}" }
       - name: JHX ticker (John's House Index)
         run: python pipeline/build_ticker.py
         env: { SOCRATA_APP_TOKEN: "${{ secrets.SOCRATA_APP_TOKEN }}" }
