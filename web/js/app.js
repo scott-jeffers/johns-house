@@ -1,10 +1,10 @@
-import { findAddress, DATASETS } from "./datasf.js?v=b108a17b";
-import { buildReport, walkMinutes } from "./report.js?v=b108a17b";
-import { initListings, handleAddRoute, handleScanRoute, renderListings, allListings } from "./listings.js?v=b108a17b";
-import { initCompare, importShared, setupCompareButtons, refreshCompare } from "./compare.js?v=b108a17b";
-import { SETTINGS, onTunerChange } from "./listings.js?v=b108a17b";
-import { initTicker, showJHX } from "./ticker.js?v=b108a17b";
-import { initMap, showMap } from "./map.js?v=b108a17b";
+import { findAddress, DATASETS } from "./datasf.js?v=e42bc8ea";
+import { buildReport, walkMinutes } from "./report.js?v=e42bc8ea";
+import { initListings, handleAddRoute, handleScanRoute, renderListings, allListings } from "./listings.js?v=e42bc8ea";
+import { initCompare, importShared, setupCompareButtons, refreshCompare } from "./compare.js?v=e42bc8ea";
+import { SETTINGS, onTunerChange } from "./listings.js?v=e42bc8ea";
+import { initTicker, showJHX } from "./ticker.js?v=e42bc8ea";
+import { initMap, showMap } from "./map.js?v=e42bc8ea";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -330,6 +330,15 @@ function renderShortlist() {
 
 initCost();
 setupCompareButtons();
+(async () => {
+  try {
+    const st = await (await fetch("data/status.json", { cache: "no-cache" })).json();
+    const hrs = Math.max(0, (Date.now() - new Date(st.updated_at)) / 36e5);
+    const ago = hrs < 1 ? "under an hour ago" : hrs < 48 ? `${Math.round(hrs)} hours ago` : `${Math.round(hrs / 24)} days ago`;
+    const ok = st.ok && hrs < 30;
+    document.getElementById("data-status").innerHTML = `<span class="dot ${ok ? "ok" : "bad"}"></span> Listings refreshed ${ago} · ${st.listings} listings from ${st.managers} SF property managers + city lotteries · ${ok ? "all checks passing" : "a data source is having problems; showing the last good data"}. Updated every 6 hours; a bot checks the site after each update.`;
+  } catch {}
+})();
 const tickerReady = initTicker();
 bench().then(async (b) => { await initListings(b); initMap(b, allListings); await initCompare(b, SETTINGS); onTunerChange(refreshCompare); await tickerReady; }).then(route);
 if (window.innerWidth < 560) { const box = document.getElementById("map-layers-box"); if (box) box.open = false; }

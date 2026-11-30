@@ -1,9 +1,9 @@
 // Listings tab: graded listings from the nightly pipeline + listings the user
 // adds themselves (Craigslist bookmarklet or paste-any-listing).
-import { findAddress, soql, lit } from "./datasf.js?v=b108a17b";
-import { buildReport } from "./report.js?v=b108a17b";
-import { hoodFrom, scanBookmarklet, splitPasted } from "./clscan.js?v=b108a17b";
-import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=b108a17b";
+import { findAddress, soql, lit } from "./datasf.js?v=e42bc8ea";
+import { buildReport } from "./report.js?v=e42bc8ea";
+import { hoodFrom, scanBookmarklet, splitPasted } from "./clscan.js?v=e42bc8ea";
+import { JOHN, compare, pctLabel, scoreColor, loadSettings, saveSettings, loadParks, renderTuner } from "./johns.js?v=e42bc8ea";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -112,6 +112,7 @@ function card(l, savedSet) {
   const chips = [];
   if (l.mine) chips.push(chip("", l.source_name || "Added by you"));
   if (g?.approx) chips.push(chip("warn", "📍 Location approx. (neighborhood)"));
+  if (l.mine && l.added && (Date.now() - new Date(l.added)) / 864e5 > 14) chips.push(chip("", "Added 2+ weeks ago: may be gone"));
   if (l.scanFlags?.length) chips.push(chip("bad", "⚠ Too cheap? Check for a scam"));
   if (l.affordable) chips.push(chip("warn", l.source === "dahlia" ? `Affordable lottery · income limits${l.ami_max ? ` (up to ${l.ami_max}% AMI)` : ""}` : `Income-restricted (listing says "${l.income_note}")`));
   else if (g?.affordableSite) chips.push(chip("warn", "⚠ Building has income-restricted units: ask"));

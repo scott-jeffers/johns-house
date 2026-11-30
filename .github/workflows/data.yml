@@ -1,11 +1,14 @@
 name: Refresh data
-# Nightly: rebuild rent benchmarks, collect listings, grade every listing's building.
-# Each run commits dated snapshots, so rent and listing history accumulate over time.
+# Every 6 hours: rent benchmarks, listings (DAHLIA + SF property managers), grading,
+# JHX ticker, then the data guard. Commits dated snapshots so history accumulates.
+# If anything breaks, a GitHub issue labeled "data-refresh" is opened (and closed when fixed).
 on:
-  schedule: [{ cron: "17 11 * * *" }]   # ~3-4am Pacific
+  schedule: [{ cron: "17 */6 * * *" }]
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
+concurrency: { group: data-refresh, cancel-in-progress: false }
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -19,7 +22,7 @@ jobs:
       - name: Rent benchmarks (Rent Board)
         run: python pipeline/build_rent_benchmarks.py
         env: { SOCRATA_APP_TOKEN: "${{ secrets.SOCRATA_APP_TOKEN }}" }
-      - name: Collect listings (DAHLIA + property managers + RentCast)
+      - name: Collect listings (DAHLIA + property managers)
         run: python pipeline/listings/fetch_listings.py
         env:
           RENTCAST_API_KEY: "${{ secrets.RENTCAST_API_KEY }}"
@@ -29,12 +32,36 @@ jobs:
       - name: JHX ticker (John's House Index)
         run: python pipeline/build_ticker.py
         env: { SOCRATA_APP_TOKEN: "${{ secrets.SOCRATA_APP_TOKEN }}" }
+      - name: Data guard (never publish a broken refresh)
+        id: guard
+        run: python pipeline/check_data.py || echo "failed=1" >> "$GITHUB_OUTPUT"
       - name: Commit if changed
         run: |
           git config user.name "johns-house-bot"
           git config user.email "actions@users.noreply.github.com"
           git add web/data data
-          git diff --cached --quiet || git commit -m "data: nightly refresh $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "data: refresh $(date -u +'%F %H:%M')Z"
           git stash --include-untracked || true
           git pull --rebase
           git push
+      - name: Report problems
+        if: failure() || steps.guard.outputs.failed == '1'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let body = `The data refresh had a problem: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            try { body += "\n\n```json\n" + fs.readFileSync('web/data/status.json', 'utf8') + "\n```"; } catch {}
+            const { data: open } = await github.rest.issues.listForRepo({ ...context.repo, labels: 'data-refresh', state: 'open' });
+            if (open.length) await github.rest.issues.createComment({ ...context.repo, issue_number: open[0].number, body });
+            else await github.rest.issues.create({ ...context.repo, title: 'Data refresh problem', labels: ['data-refresh'], body });
+      - name: Close resolved issues
+        if: success() && steps.guard.outputs.failed != '1'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data: open } = await github.rest.issues.listForRepo({ ...context.repo, labels: 'data-refresh', state: 'open' });
+            for (const i of open) { await github.rest.issues.createComment({ ...context.repo, issue_number: i.number, body: 'Fixed: the latest refresh succeeded.' }); await github.rest.issues.update({ ...context.repo, issue_number: i.number, state: 'closed' }); }
+      - name: Fail the run if the guard tripped
+        if: steps.guard.outputs.failed == '1'
+        run: exit 1

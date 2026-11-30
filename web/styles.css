@@ -221,3 +221,6 @@ span.pos { color: #1f6b3d; font-weight: 600; } span.neg { color: var(--F); font-
 .spark { fill: none; stroke: var(--accent); stroke-width: 2; }
 #jhx-daily table, #jhx-table table { font-size: .85rem; }
 .limg.noimg { aspect-ratio: auto; height: 48px; background: none; }
+.status-line { color: var(--ink); }
+.status-line .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: 0; }
+.status-line .dot.ok { background: #2f7d4f; } .status-line .dot.bad { background: var(--F); }

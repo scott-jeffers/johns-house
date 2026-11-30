@@ -54,7 +54,9 @@ pipeline/
 data/history/            Daily snapshots: our own rent time series grows every day
 .github/workflows/
   pages.yml              Deploys web/ to GitHub Pages
-  data.yml               Nightly: rents, listings, grading; commits snapshots
+  data.yml               Every 6 h: rents, listings, grading, JHX, data guard; opens an issue on failure
+  health.yml             Bot visitor checks the live site (desktop + phone) after every refresh; opens/closes issues
+  discover.yml           Weekly: finds new SF property managers (Common Crawl + SF business registry)
 tests/smoke.test.js      Live end-to-end test against real addresses
 ```
 
