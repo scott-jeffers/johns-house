@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T08:55+00:00",
+ "updated_at": "2026-12-01T02:34+00:00",
  "listings": 134,
  "market_rate": 109,
  "by_source": {
@@ -8,8 +8,8 @@
  },
  "managers": 28,
  "jhx": {
-  "m": "2026-10",
-  "v": 157.2
+  "m": "2026-11",
+  "v": 165.6
  },
  "ok": true,
  "problems": []

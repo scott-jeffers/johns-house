@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L5DdFEAV:1 BR",
@@ -817,7 +817,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/amsires/images/f9fc9081-48ac-4fd7-8ef0-60d15cbfa54b/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/amsires/images/3669da6a-fe4a-4fac-ada9-43ae9fb7cdcd/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-29",
@@ -839,7 +839,7 @@
    "beds": 3.0,
    "baths": 2.0,
    "sqft": 1500,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -865,7 +865,7 @@
    "url": "https://amsires.appfolio.com/listings/detail/0c4dbc9e-6adb-4990-af04-0b91f46a6299",
    "title": "Beautifully Updated 2-Bedroom, 1-Bathroom Condo",
    "address_full": "838 Potrero Ave, Unit A, San Francisco, CA 94110",
-   "rent": 5750,
+   "rent": 5250,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": null,
@@ -889,6 +889,10 @@
     [
      "2026-11-29",
      5750
+    ],
+    [
+     "2026-12-01",
+     5250
     ]
    ]
   },
@@ -903,7 +907,7 @@
    "beds": 2.0,
    "baths": 2.0,
    "sqft": 1250,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1159,7 +1163,7 @@
    "beds": 3.0,
    "baths": 2.0,
    "sqft": 1694,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -1219,7 +1223,7 @@
    "beds": 2.0,
    "baths": 2.0,
    "sqft": null,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -1317,7 +1321,7 @@
    "beds": 3.0,
    "baths": 2.0,
    "sqft": 965,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1906,6 +1910,36 @@
    ]
   },
   {
+   "id": "appfolio:vestaassetmgmt:e6d982cf-b7a6-4239-a39e-7f8d977c5e4c",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/e6d982cf-b7a6-4239-a39e-7f8d977c5e4c",
+   "title": "Contemporary Elegance in the Heart of Hayes Valley",
+   "address_full": "388 Fulton Street, #610, San Francisco, CA 94102",
+   "rent": 3200,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/c431ee69-4d7c-4301-9263-fad7bcaf2728/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-01",
+   "price_history": [
+    [
+     "2026-12-01",
+     3200
+    ]
+   ]
+  },
+  {
    "id": "appfolio:vestaassetmgmt:1ec2d1a7-f4ca-495f-8030-c27bd28c6125",
    "source": "appfolio",
    "source_name": "Vesta Asset Management",
@@ -1976,7 +2010,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 813,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -2240,7 +2274,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 550,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2270,7 +2304,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 650,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2358,6 +2392,40 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:8060f3c8-06d1-4be8-96f5-695c659426f0",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/8060f3c8-06d1-4be8-96f5-695c659426f0",
+   "title": "Gorgeous Marina Studio w/ Laundry On-Site and Walk-In-Closet! Parking Option Available!",
+   "address_full": "101 Cervantes Boulevard, 307, San Francisco, CA 94123",
+   "rent": 3495,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ea23c0fc-4946-46da-9958-4152f4a00c89/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-01",
+   "price_history": [
+    [
+     "2026-12-01",
+     3495
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:54dbddd6-9525-4c13-922d-3b1e0cca9dcb",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2432,7 +2500,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/fbc24d1b-4b24-435f-bab0-2f73c8586b66",
    "title": "Newly Renovated One-Bedroom w/ Laundry On-Site | SOMA",
    "address_full": "906 Howard, Unit #502, San Francisco, CA 94103",
-   "rent": 3795,
+   "rent": 3595,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 584,
@@ -2456,40 +2524,10 @@
     [
      "2026-11-30",
      3795
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:80004877-008f-4154-9725-7ed110f03a2c",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/80004877-008f-4154-9725-7ed110f03a2c",
-   "title": "Bright Studio with New Flooring, Separate Kitchen & Stainless Steel Appliances",
-   "address_full": "3425 19th Street, Unit #22, San Francisco, CA 94110",
-   "rent": 2595,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/daa142e8-3163-4130-af26-901d92db7f1b/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
+    ],
     [
-     "2026-11-30",
-     2595
+     "2026-12-01",
+     3595
     ]
    ]
   },
@@ -2500,7 +2538,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/f6800e4a-63b5-4ed8-af98-1a900450628e",
    "title": "Gorgeous 2BR w/ Laundry On-Site on Polk St! Russian Hill",
    "address_full": "2433 Polk St., 03, San Francisco, CA 94109",
-   "rent": 6495,
+   "rent": 6295,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": null,
@@ -2524,6 +2562,10 @@
     [
      "2026-11-30",
      6495
+    ],
+    [
+     "2026-12-01",
+     6295
     ]
    ]
   },
@@ -2558,40 +2600,6 @@
     [
      "2026-11-30",
      3495
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:2e589710-48df-4f1f-995b-8a16638e6f1c",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/2e589710-48df-4f1f-995b-8a16638e6f1c",
-   "title": "SoMa Studio with In-Unit Laundry & Shared Rooftop Deck | Optional Parking & Storage",
-   "address_full": "570 Jessie St., Unit #66 , San Francisco, CA 94103",
-   "rent": 2695,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 390,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/633ce21b-1552-4d1a-9513-9e11781a2be0/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     2695
     ]
    ]
   },
@@ -3198,7 +3206,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 800,
-   "available": "12/1/26",
+   "available": "NOW",
    "pets": "Cats allowed, Dogs not allowed",
    "pet_flags": {
     "cats": true,
@@ -3484,7 +3492,7 @@
    "url": "https://peakrealtygroup.appfolio.com/listings/detail/64df8b0e-7fcd-400f-bd58-627a0d371017",
    "title": "1900 Jefferson Street #304",
    "address_full": "1900 Jefferson Street, Unit 304, San Francisco, CA 94123",
-   "rent": 6900,
+   "rent": 6600,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 850,
@@ -3504,6 +3512,10 @@
     [
      "2026-11-30",
      6900
+    ],
+    [
+     "2026-12-01",
+     6600
     ]
    ]
   },
@@ -3518,7 +3530,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "12/1/26",
+   "available": "12/10/26",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -3552,7 +3564,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "NOW",
+   "available": "12/11/26",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -3746,10 +3758,10 @@
    "source": "appfolio",
    "source_name": "thehousingguild",
    "url": "https://thehousingguild.appfolio.com/listings/detail/79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b",
-   "title": "Beautiful Mission District 1-Bedroom with In-Unit Laundry & Updated Kitchen!!!",
+   "title": "Beautiful Mission District 2-Bedroom with In-Unit Laundry & Updated Kitchen!!!",
    "address_full": "3280 Mission St. - 4, San Francisco, CA 94110",
-   "rent": 4650,
-   "beds": 1.0,
+   "rent": 4950,
+   "beds": 2.0,
    "baths": 1.0,
    "sqft": null,
    "available": "NOW",
@@ -3772,6 +3784,10 @@
     [
      "2026-11-29",
      4650
+    ],
+    [
+     "2026-12-01",
+     4950
     ]
    ]
   },
@@ -3816,7 +3832,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/1894be15-4c8c-40d0-99fe-1a1044b6ae9c",
    "title": "Charming and Beautiful furnished studio in the Lower Haight!!!",
    "address_full": "735 Waller St., San Francisco, CA 94117",
-   "rent": 3195,
+   "rent": 3050,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": null,
@@ -3840,6 +3856,10 @@
     [
      "2026-11-29",
      3195
+    ],
+    [
+     "2026-12-01",
+     3050
     ]
    ]
   },
@@ -3850,7 +3870,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/b9f1a85f-f46d-431f-8a6b-dcd32599b98d",
    "title": "ADORABLE, TOP FLOOR NOB HILL ONE BEDROOM!!!",
    "address_full": "1332 California St - 10, San Francisco, CA 94109",
-   "rent": 3850,
+   "rent": 3650,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
@@ -3874,6 +3894,10 @@
     [
      "2026-11-29",
      3850
+    ],
+    [
+     "2026-12-01",
+     3650
     ]
    ]
   },
@@ -3884,7 +3908,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/2d649992-3766-45c4-b54a-62b7ae1eaaff",
    "title": "Stunning Top-Floor Penthouse with Sweeping City Views!!!",
    "address_full": "750 Van Ness Ave #1304 , San Francisco, CA 94102",
-   "rent": 5995,
+   "rent": 5850,
    "beds": 2.0,
    "baths": 2.0,
    "sqft": 1075,
@@ -3908,6 +3932,10 @@
     [
      "2026-11-29",
      5995
+    ],
+    [
+     "2026-12-01",
+     5850
     ]
    ]
   },
