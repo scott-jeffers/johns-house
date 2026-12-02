@@ -1,6 +1,171 @@
 {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "listings": [
+  {
+   "id": "dahlia:a0W7y00000L860vEAB:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L860vEAB",
+   "title": "Mosaica Senior Apartments: Studio \u00b7 Waitlist Listing",
+   "address_full": "655 Alabama St, San Francisco, CA 94110",
+   "rent": 1366,
+   "rent_max": 1366,
+   "rent_note": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": 446,
+   "available": "Apply by 2026-12-23",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L860vEAB-b5e78e919e121c20a5a22f07f2f33bde.jpg",
+   "affordable": true,
+   "ami_max": 35.0,
+   "units_available": 1.0,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     1366
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000LWcPREA1:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LWcPREA1",
+   "title": "1515 South Van Ness - Casa Adelante: Studio \u00b7 Standard Lottery",
+   "address_full": "1515 South Van Ness Ave, San Francisco, CA 94110",
+   "rent": 728,
+   "rent_max": 728,
+   "rent_note": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": 353,
+   "available": "Apply by 2026-12-23",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LWcPREA1-31038fc1dd5066d02ea9c4bad7372c1b.jpg",
+   "affordable": true,
+   "ami_max": 38.0,
+   "units_available": 13.0,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     728
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000LWcPREA1:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LWcPREA1",
+   "title": "1515 South Van Ness - Casa Adelante: 1 BR \u00b7 Standard Lottery",
+   "address_full": "1515 South Van Ness Ave, San Francisco, CA 94110",
+   "rent": 817,
+   "rent_max": 1142,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 507,
+   "available": "Apply by 2026-12-23",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LWcPREA1-31038fc1dd5066d02ea9c4bad7372c1b.jpg",
+   "affordable": true,
+   "ami_max": 51.0,
+   "units_available": 14.0,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     817
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000LWcPREA1:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LWcPREA1",
+   "title": "1515 South Van Ness - Casa Adelante: 2 BR \u00b7 Standard Lottery",
+   "address_full": "1515 South Van Ness Ave, San Francisco, CA 94110",
+   "rent": 1638,
+   "rent_max": 2440,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 791,
+   "available": "Apply by 2026-12-23",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LWcPREA1-31038fc1dd5066d02ea9c4bad7372c1b.jpg",
+   "affordable": true,
+   "ami_max": 77.0,
+   "units_available": 63.0,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     1638
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000LWcPREA1:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LWcPREA1",
+   "title": "1515 South Van Ness - Casa Adelante: 3 BR \u00b7 Standard Lottery",
+   "address_full": "1515 South Van Ness Ave, San Francisco, CA 94110",
+   "rent": 1806,
+   "rent_max": 2698,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 977,
+   "available": "Apply by 2026-12-23",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LWcPREA1-31038fc1dd5066d02ea9c4bad7372c1b.jpg",
+   "affordable": true,
+   "ami_max": 77.0,
+   "units_available": 30.0,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     1806
+    ]
+   ]
+  },
   {
    "id": "dahlia:a0W7y00000L5DdFEAV:1 BR",
    "source": "dahlia",
@@ -761,6 +926,40 @@
    ]
   },
   {
+   "id": "appfolio:amsires:724b6539-35c9-42a4-b1de-278ff3568582",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/724b6539-35c9-42a4-b1de-278ff3568582",
+   "title": "Lovely 1 bedroom/1 bath condo in a great building in Telegraph hill with parking included.",
+   "address_full": "240 Lombard Street #431, San Francisco, CA 94111",
+   "rent": 4000,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 525,
+   "available": "12/15/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/d6bf1f22-aaf5-4038-8a73-636991ef9b91/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     4000
+    ]
+   ]
+  },
+  {
    "id": "appfolio:amsires:bf99dab8-515f-4ea5-8340-41de18d89fe3",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -971,7 +1170,7 @@
    "url": "https://amsires.appfolio.com/listings/detail/79278939-36fc-49f2-b514-37be53de905f",
    "title": "SF South Beach: Spacious 2BR/2BA with Views, Balcony, Parking & Storage",
    "address_full": "403 Main St #601N, San Francisco, CA 94105",
-   "rent": 6800,
+   "rent": 6600,
    "beds": 2.0,
    "baths": 2.0,
    "sqft": 1088,
@@ -991,6 +1190,10 @@
     [
      "2026-11-29",
      6800
+    ],
+    [
+     "2026-12-02",
+     6600
     ]
    ]
   },
@@ -1055,36 +1258,6 @@
     [
      "2026-11-29",
      5950
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amsires:a210c125-4d91-4c27-b3ad-e053b3b47a61",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/a210c125-4d91-4c27-b3ad-e053b3b47a61",
-   "title": "Big flat w/high ceilings, hardwood floors, washer/dryer in unit, 1 car garage included!",
-   "address_full": "1946 Buchanan, San Francisco, CA 94115",
-   "rent": 7999,
-   "beds": 3.0,
-   "baths": 1.0,
-   "sqft": 1250,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/47863970-4b91-4966-85c1-50205c8d7cf2/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     7999
     ]
    ]
   },
@@ -1680,6 +1853,40 @@
    ]
   },
   {
+   "id": "appfolio:gordon:1a7bac92-a3bd-48d6-9764-474ae00ccf03",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/1a7bac92-a3bd-48d6-9764-474ae00ccf03",
+   "title": "Charming Studio in NOPA - Please Contact for Showing Availability!",
+   "address_full": "1364 Grove Street - 07, San Francisco, CA 94117",
+   "rent": 2650,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 304,
+   "available": "NOW",
+   "pets": "Cats allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": null,
+    "large_dogs": null
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/483c0f5c-e29c-4c5d-be8c-81913e85f726/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     2650
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gordon:852db9fa-581b-400e-823b-e2cc9f8e632e",
    "source": "appfolio",
    "source_name": "Gordon Property Management",
@@ -1848,7 +2055,7 @@
    "url": "https://luminor.appfolio.com/listings/detail/5260755f-b2a5-4299-bba2-3a80ed5a0e84",
    "title": "Mid Floor, Sun-Drenched Updated 2-Bedroom Unit on Bustling Taraval Street",
    "address_full": "1429 Taraval St, San Francisco, CA 94116",
-   "rent": 5800,
+   "rent": 5495,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 1461,
@@ -1872,6 +2079,10 @@
     [
      "2026-11-29",
      5800
+    ],
+    [
+     "2026-12-02",
+     5495
     ]
    ]
   },
@@ -1906,6 +2117,70 @@
     [
      "2026-11-29",
      2700
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:ea8bdb4b-2d71-4eb3-b48d-3230a7535f1e",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/ea8bdb4b-2d71-4eb3-b48d-3230a7535f1e",
+   "title": "Timeless Victorian Charm in the Heart of the Mission",
+   "address_full": "3144 22nd Street, San Francisco, CA 94110",
+   "rent": 9500,
+   "beds": 3.0,
+   "baths": 1.5,
+   "sqft": 1711,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/3653ceff-74fa-43c3-b79b-036742fdadba/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     9500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:94d8dab3-5272-4f53-8a1b-8c428d2fd070",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/94d8dab3-5272-4f53-8a1b-8c428d2fd070",
+   "title": "A Charming Retreat Near the Presidio",
+   "address_full": "125 3rd Avenue - #1, San Francisco, CA 94118",
+   "rent": 3500,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 800,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/7155cb1c-3cff-4128-aec9-61538264b6ef/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     3500
     ]
    ]
   },
@@ -2128,17 +2403,17 @@
    ]
   },
   {
-   "id": "appfolio:azaripm:970c33c4-8ce6-445c-b926-d0c8181063ac",
+   "id": "appfolio:azaripm:f675b99b-21e2-4f67-8ef5-728b3371c742",
    "source": "appfolio",
    "source_name": "azaripm",
-   "url": "https://azaripm.appfolio.com/listings/detail/970c33c4-8ce6-445c-b926-d0c8181063ac",
-   "title": "Epic REA - Stunning Cow Hollow 1 BR - Golden Gate Bridge Views / Parking Available",
-   "address_full": "2415 Van Ness Ave #307, San Francisco, CA 94109",
-   "rent": 4095,
+   "url": "https://azaripm.appfolio.com/listings/detail/f675b99b-21e2-4f67-8ef5-728b3371c742",
+   "title": "Epic REA - Spacious & Open floor plan 1BR +1BA in the Rincon Hill neighborhood",
+   "address_full": "50 Lansing St.,#308, , San Francisco, CA 94105",
+   "rent": 3950,
    "beds": 1.0,
    "baths": 1.0,
-   "sqft": 617,
-   "available": "NOW",
+   "sqft": 815,
+   "available": "3/1/27",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
@@ -2150,14 +2425,14 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/azaripm/images/dae24ed8-4204-46c6-abab-18bdb2b8c5e2/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/azaripm/images/dc645ac1-70d7-48b1-beec-139dddf0cd42/medium.jpeg",
    "affordable": false,
    "income_note": null,
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-02",
    "price_history": [
     [
-     "2026-11-30",
-     4095
+     "2026-12-02",
+     3950
     ]
    ]
   },
@@ -2388,6 +2663,108 @@
     [
      "2026-11-30",
      4000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:e03b9fa9-7d72-4858-be11-ad799addf8df",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/e03b9fa9-7d72-4858-be11-ad799addf8df",
+   "title": "Bright Inner Richmond Studio with In-Building Laundry, Original Built-In Cabinetry & Functional Layout",
+   "address_full": "427 - 18th Avenue, #5, San Francisco, CA 94121",
+   "rent": 2495,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/d1b1ffc8-62c0-4f78-afd3-7ce672be5161/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     2495
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:78bf3ee1-5ae5-4b03-9b9f-770fd8e992c7",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/78bf3ee1-5ae5-4b03-9b9f-770fd8e992c7",
+   "title": "Amazing Top Floor NOPA 2BR Apartment w/ Shared Backyard and Laundry On-site!",
+   "address_full": "1985 Grove Street, #8, San Francisco, CA 94117",
+   "rent": 5495,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 734,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/885bb066-23ef-4c86-970b-f770ab05bb3d/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     5495
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:068b0aed-65bb-4328-8392-60458dae484a",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/068b0aed-65bb-4328-8392-60458dae484a",
+   "title": "Russian Hill Studio w/ Shared Laundry On-site- One block to Chestnut Street!",
+   "address_full": "1083 Lombard Street, 02, San Francisco, CA 94109",
+   "rent": 3195,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/14fb1de5-c236-48e7-97ac-b849f44ff0d3/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-02",
+   "price_history": [
+    [
+     "2026-12-02",
+     3195
     ]
    ]
   },
@@ -3486,40 +3863,6 @@
    ]
   },
   {
-   "id": "appfolio:peakrealtygroup:64df8b0e-7fcd-400f-bd58-627a0d371017",
-   "source": "appfolio",
-   "source_name": "peakrealtygroup",
-   "url": "https://peakrealtygroup.appfolio.com/listings/detail/64df8b0e-7fcd-400f-bd58-627a0d371017",
-   "title": "1900 Jefferson Street #304",
-   "address_full": "1900 Jefferson Street, Unit 304, San Francisco, CA 94123",
-   "rent": 6600,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 850,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/peakrealtygroup/images/171ef361-7591-4e46-bfa0-fb75c00b9b2a/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     6900
-    ],
-    [
-     "2026-12-01",
-     6600
-    ]
-   ]
-  },
-  {
    "id": "appfolio:ralstonmgmt:7322d561-07a6-46fe-9aeb-07902447fa0d",
    "source": "appfolio",
    "source_name": "ralstonmgmt",
@@ -3764,7 +4107,7 @@
    "beds": 2.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "NOW",
+   "available": "12/15/26",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
@@ -3776,7 +4119,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/c9639714-38eb-4fcc-b28a-388b3f947a19/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/e9588e64-899f-415b-bb60-e954691e8188/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-29",
