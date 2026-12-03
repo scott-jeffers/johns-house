@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02",
+ "fetched": "2026-12-03",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -596,138 +596,6 @@
    ]
   },
   {
-   "id": "dahlia:a0W7y00000JXbPFEA1:Studio",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
-   "title": "1830 Alemany Unit 201 316 406 620: Studio \u00b7 Standard Lottery",
-   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
-   "rent": 1560,
-   "rent_max": 2836,
-   "rent_note": null,
-   "beds": 0,
-   "baths": null,
-   "sqft": 365,
-   "available": "Apply by 2026-11-14",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
-   "affordable": true,
-   "ami_max": 130.0,
-   "units_available": 1.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     1560
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000JXbPFEA1:1 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
-   "title": "1830 Alemany Unit 201 316 406 620: 1 BR \u00b7 Standard Lottery",
-   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
-   "rent": 1784,
-   "rent_max": 3243,
-   "rent_note": null,
-   "beds": 1,
-   "baths": null,
-   "sqft": 450,
-   "available": "Apply by 2026-11-14",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
-   "affordable": true,
-   "ami_max": 130.0,
-   "units_available": 0.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     1784
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000JXbPFEA1:2 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
-   "title": "1830 Alemany Unit 201 316 406 620: 2 BR \u00b7 Standard Lottery",
-   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
-   "rent": 2006,
-   "rent_max": 3648,
-   "rent_note": null,
-   "beds": 2,
-   "baths": null,
-   "sqft": 700,
-   "available": "Apply by 2026-11-14",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
-   "affordable": true,
-   "ami_max": 130.0,
-   "units_available": 2.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     2006
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000JXbPFEA1:3 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000JXbPFEA1",
-   "title": "1830 Alemany Unit 201 316 406 620: 3 BR \u00b7 Standard Lottery",
-   "address_full": "1830 Alemany Blvd, San Francisco, CA 94112",
-   "rent": 2229,
-   "rent_max": 4053,
-   "rent_note": null,
-   "beds": 3,
-   "baths": null,
-   "sqft": 900,
-   "available": "Apply by 2026-11-14",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000JXbPFEA1-05d59bf9c88f4d7298f9d871945f3ade.jpg",
-   "affordable": true,
-   "ami_max": 130.0,
-   "units_available": 1.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     2229
-    ]
-   ]
-  },
-  {
    "id": "dahlia:a0W7y00000KAajREAT:1 BR",
    "source": "dahlia",
    "source_name": "DAHLIA (SF affordable housing lottery)",
@@ -982,7 +850,7 @@
     "outdoor": true,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/amsires/images/b436a4a6-3a7e-4a32-b83a-4e410e9c9791/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/amsires/images/b1449528-8226-426c-97e9-341a13f7d419/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-29",
@@ -1615,6 +1483,40 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:5c8951a4-eefd-43e3-8c2e-d0d5d614b91d",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/5c8951a4-eefd-43e3-8c2e-d0d5d614b91d",
+   "title": "What a Gem! Updated End Unit in Fabulous Location (Pacific Heights)",
+   "address_full": "2890 California Street, #105, San Francisco, CA 94115",
+   "rent": 4695,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/746839b8-2e98-4b7b-a1e2-1b041dcb1f60/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-03",
+   "price_history": [
+    [
+     "2026-12-03",
+     4695
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1887,40 +1789,6 @@
    ]
   },
   {
-   "id": "appfolio:gordon:852db9fa-581b-400e-823b-e2cc9f8e632e",
-   "source": "appfolio",
-   "source_name": "Gordon Property Management",
-   "url": "https://gordon.appfolio.com/listings/detail/852db9fa-581b-400e-823b-e2cc9f8e632e",
-   "title": "Prime Location Three Bedroom Unit in Alamo Square - Contact for Showing Schedule!",
-   "address_full": "930 Hayes Street - 04, San Francisco, CA 94117",
-   "rent": 6200,
-   "beds": 3.0,
-   "baths": 1.0,
-   "sqft": 931,
-   "available": "NOW",
-   "pets": "Cats allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": null,
-    "large_dogs": null
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gordon/images/97a08f34-02cc-41bf-838e-cbfd21c6413c/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     6200
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gordon:ed6530e6-82c6-4698-a5fc-25b84a302a5e",
    "source": "appfolio",
    "source_name": "Gordon Property Management",
@@ -2128,7 +1996,7 @@
    "title": "Timeless Victorian Charm in the Heart of the Mission",
    "address_full": "3144 22nd Street, San Francisco, CA 94110",
    "rent": 9500,
-   "beds": 3.0,
+   "beds": 4.0,
    "baths": 1.5,
    "sqft": 1711,
    "available": "NOW",
@@ -2221,7 +2089,7 @@
    "url": "https://vestaassetmgmt.appfolio.com/listings/detail/1ec2d1a7-f4ca-495f-8030-c27bd28c6125",
    "title": "Sun-Kissed Serenity in Diamond Heights \u2013 Resort-Style Living Above the City",
    "address_full": "95 Red Rock Way, #M207, San Francisco, CA 94131",
-   "rent": 3350,
+   "rent": 3200,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 592,
@@ -2241,6 +2109,10 @@
     [
      "2026-11-29",
      3350
+    ],
+    [
+     "2026-12-03",
+     3200
     ]
    ]
   },
@@ -2409,7 +2281,7 @@
    "url": "https://azaripm.appfolio.com/listings/detail/f675b99b-21e2-4f67-8ef5-728b3371c742",
    "title": "Epic REA - Spacious & Open floor plan 1BR +1BA in the Rincon Hill neighborhood",
    "address_full": "50 Lansing St.,#308, , San Francisco, CA 94105",
-   "rent": 3950,
+   "rent": 4350,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 815,
@@ -2433,6 +2305,10 @@
     [
      "2026-12-02",
      3950
+    ],
+    [
+     "2026-12-03",
+     4350
     ]
    ]
   },
@@ -2535,6 +2411,36 @@
     [
      "2026-11-30",
      2800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:baypropertygroup:b63bb53a-b00b-4f23-9d9b-5378d0a1c2f7",
+   "source": "appfolio",
+   "source_name": "baypropertygroup",
+   "url": "https://baypropertygroup.appfolio.com/listings/detail/b63bb53a-b00b-4f23-9d9b-5378d0a1c2f7",
+   "title": "TOTAL REMODEL Bright 1000sf 2BR/1.5BA/1GR USF Apartment AVAILABLE NOW",
+   "address_full": "3030 Turk Blvd. - 01, San Francisco, CA 94118",
+   "rent": 4795,
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": 1000,
+   "available": "12/7/26",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/baypropertygroup/images/09cbc732-1451-479d-97d0-a33af302fcea/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-03",
+   "price_history": [
+    [
+     "2026-12-03",
+     4795
     ]
    ]
   },
@@ -2663,6 +2569,40 @@
     [
      "2026-11-30",
      4000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:961c6a54-45b5-4719-9727-3a7a75dabc11",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/961c6a54-45b5-4719-9727-3a7a75dabc11",
+   "title": "SRO in the Castro Available | Great Location!",
+   "address_full": "2306 Market Street, Unit #408, San Francisco, CA 94114",
+   "rent": 1195,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/6a166bdb-94fa-4381-a562-6614f68d3ae5/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-03",
+   "price_history": [
+    [
+     "2026-12-03",
+     1195
     ]
    ]
   },
@@ -3015,40 +2955,6 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:724b857b-92b6-4bbe-83a3-4103e923fec3",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/724b857b-92b6-4bbe-83a3-4103e923fec3",
-   "title": "Exquisite 4BR/3BA in Prestigious Presidio Heights | Breathtaking Apartment & Luxury Amenities",
-   "address_full": "145 Laurel Street, Apt. #01, San Francisco, CA 94118",
-   "rent": 19000,
-   "beds": 4.0,
-   "baths": 3.0,
-   "sqft": 2269,
-   "available": "12/23/26",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/2e06e8f1-25e5-478f-bd05-cef884b10e9f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     19000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:51a5d6b6-ddce-459c-9703-c9a3edbc08ab",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -3313,40 +3219,6 @@
    ]
   },
   {
-   "id": "appfolio:georgegoodwin:84f7bc97-6716-4492-9bcd-b69fcd5b68b6",
-   "source": "appfolio",
-   "source_name": "georgegoodwin",
-   "url": "https://georgegoodwin.appfolio.com/listings/detail/84f7bc97-6716-4492-9bcd-b69fcd5b68b6",
-   "title": "Charming, Updated First-Floor Studio Across from Kezar Stadium",
-   "address_full": "810 Stanyan Street #1, San Francisco, CA 94117",
-   "rent": 2495,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 350,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/georgegoodwin/images/a4fde7eb-f5a4-4654-abd5-c738552af6d6/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     2495
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gordonclifford:2463109f-8779-4d37-9b23-5a1114be901a",
    "source": "appfolio",
    "source_name": "gordonclifford",
@@ -3403,6 +3275,36 @@
     [
      "2026-11-30",
      7450
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:improperties:ac09fc84-a320-4e4a-8de0-132b7ddd8709",
+   "source": "appfolio",
+   "source_name": "improperties",
+   "url": "https://improperties.appfolio.com/listings/detail/ac09fc84-a320-4e4a-8de0-132b7ddd8709",
+   "title": "Remodeled One Bedroom, One Bath with One Car Parking near Ocean Beach!",
+   "address_full": "1447 48th Ave - #1, San Francisco, CA 94122",
+   "rent": 3200,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 600,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/improperties/images/a485102f-d04f-436a-8652-1e765deb8601/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-03",
+   "price_history": [
+    [
+     "2026-12-03",
+     3200
     ]
    ]
   },
@@ -3869,7 +3771,7 @@
    "url": "https://ralstonmgmt.appfolio.com/listings/detail/7322d561-07a6-46fe-9aeb-07902447fa0d",
    "title": "Renovated 1BD/1BA with AMAZING City Views! Parking Available!",
    "address_full": "3649 Market Street #504, San Francisco, CA 94131",
-   "rent": 4695,
+   "rent": 4495,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
@@ -3885,7 +3787,7 @@
     "outdoor": true,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/bf13aeca-75f2-4c74-a8fb-c2314a974d99/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/33859cd6-b5c8-45bb-8fe4-836764518804/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3893,6 +3795,10 @@
     [
      "2026-11-30",
      4695
+    ],
+    [
+     "2026-12-03",
+     4495
     ]
    ]
   },
@@ -3903,7 +3809,7 @@
    "url": "https://ralstonmgmt.appfolio.com/listings/detail/016eb823-57f7-4990-a5ea-a3ecb6c0486f",
    "title": "Gorgeous Russian Hill 1-Bedroom Corner Unit - Garage Parking Available!",
    "address_full": "1304 Lombard Street, #04, San Francisco, CA 94109",
-   "rent": 5195,
+   "rent": 4995,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
@@ -3919,7 +3825,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/c57073cb-c518-49a1-bfb9-27637e9881ed/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/8cd2f0af-d637-42ef-950b-297db8607d10/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3927,6 +3833,10 @@
     [
      "2026-11-30",
      5195
+    ],
+    [
+     "2026-12-03",
+     4995
     ]
    ]
   },
@@ -3995,6 +3905,40 @@
    ]
   },
   {
+   "id": "appfolio:tenantplanet:0f2c4f1e-b164-4197-8039-8d75132e578f",
+   "source": "appfolio",
+   "source_name": "tenantplanet",
+   "url": "https://tenantplanet.appfolio.com/listings/detail/0f2c4f1e-b164-4197-8039-8d75132e578f",
+   "title": "Condo for Rent in the Mission District - $5000/mo",
+   "address_full": "555 Bartlett St Unit 310, San Francisco, CA 94110",
+   "rent": 5000,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 885,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/tenantplanet/images/48043ba4-3891-4127-a627-126c213a1135/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-03",
+   "price_history": [
+    [
+     "2026-12-03",
+     5000
+    ]
+   ]
+  },
+  {
    "id": "appfolio:tenantplanet:912e19d9-5700-41d9-b28a-a727fe09ed7e",
    "source": "appfolio",
    "source_name": "tenantplanet",
@@ -4035,7 +3979,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/f2f2fe56-8872-4366-ba71-3e8a7966a9d3",
    "title": "One-of-a-Kind Full-Floor Victorian Flat in the Heart of the Castro!!!",
    "address_full": "4116 17th Street, San Francisco, CA 94114",
-   "rent": 7495,
+   "rent": 7195,
    "beds": 2.0,
    "baths": 2.0,
    "sqft": null,
@@ -4059,6 +4003,10 @@
     [
      "2026-11-29",
      7495
+    ],
+    [
+     "2026-12-03",
+     7195
     ]
    ]
   },
