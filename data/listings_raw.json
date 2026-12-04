@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -872,7 +872,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 832,
-   "available": "12/4/26",
+   "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
@@ -1483,6 +1483,40 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:e6f4a2e0-a3fc-4f40-9c91-51002d51d88e",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/e6f4a2e0-a3fc-4f40-9c91-51002d51d88e",
+   "title": "MUST SEE! Renovated- Top Floor One Bedroom Apartment Near Golden Gate Park",
+   "address_full": "2710 Cabrillo Street - 304, San Francisco, CA 94121",
+   "rent": 3895,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/b99fa9d7-8d5d-40ad-b540-3d1903a7fb89/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     3895
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:5c8951a4-eefd-43e3-8c2e-d0d5d614b91d",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1625,7 +1659,7 @@
    "url": "https://chandlerproperties.appfolio.com/listings/detail/c59e6349-504f-4036-8e16-0b4b74f128f5",
    "title": "Charming Studio in Cow Hollow",
    "address_full": "1911 Greenwich St. Apt 7, San Francisco, CA 94123",
-   "rent": 3095,
+   "rent": 2895,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": null,
@@ -1649,6 +1683,10 @@
     [
      "2026-11-29",
      3095
+    ],
+    [
+     "2026-12-04",
+     2895
     ]
    ]
   },
@@ -1879,6 +1917,40 @@
     [
      "2026-11-29",
      4600
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:luminor:1a714eb1-98a6-4685-8bd6-989d7c45fa05",
+   "source": "appfolio",
+   "source_name": "Luminor",
+   "url": "https://luminor.appfolio.com/listings/detail/1a714eb1-98a6-4685-8bd6-989d7c45fa05",
+   "title": "Spacious Bernal Heights 2BR/2BA with Private Balcony",
+   "address_full": "222 Kingston Street, San Francisco, CA 94110",
+   "rent": 5600,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1252,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/luminor/images/5bf1316a-ff18-487a-8478-e1d36aeb2cc6/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     5600
     ]
    ]
   },
@@ -2275,6 +2347,40 @@
    ]
   },
   {
+   "id": "appfolio:azaripm:71168725-ba21-45a1-924f-3f61bafd0420",
+   "source": "appfolio",
+   "source_name": "azaripm",
+   "url": "https://azaripm.appfolio.com/listings/detail/71168725-ba21-45a1-924f-3f61bafd0420",
+   "title": "EPIC REA - Fantastic Location - Renovated and Historic Studio on Nob Hill!",
+   "address_full": "1155 Leavenworth Street , Apt #2, San Francisco, CA 94109",
+   "rent": 2995,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 315,
+   "available": "1/8/27",
+   "pets": "Cats allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/azaripm/images/79bf71be-3c90-4f98-8daf-400996580569/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     2995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:azaripm:f675b99b-21e2-4f67-8ef5-728b3371c742",
    "source": "appfolio",
    "source_name": "azaripm",
@@ -2415,6 +2521,36 @@
    ]
   },
   {
+   "id": "appfolio:baldinipm:47418642-62ec-494d-a232-2f581c08604e",
+   "source": "appfolio",
+   "source_name": "baldinipm",
+   "url": "https://baldinipm.appfolio.com/listings/detail/47418642-62ec-494d-a232-2f581c08604e",
+   "title": "Exquisite 4 Bd / 3.5 Ba Home in Highly Desirable Neighborhood (Merced Manor)",
+   "address_full": "2801 Ocean Ave, San Francisco, CA 94132",
+   "rent": 7500,
+   "beds": 4.0,
+   "baths": 3.5,
+   "sqft": 2536,
+   "available": "1/15/27",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/baldinipm/images/7a8b4f5f-b667-4c9e-8d28-cb9117d7daff/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     7500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:baypropertygroup:b63bb53a-b00b-4f23-9d9b-5378d0a1c2f7",
    "source": "appfolio",
    "source_name": "baypropertygroup",
@@ -2505,40 +2641,6 @@
    ]
   },
   {
-   "id": "appfolio:citywidepm:823adc4f-6828-4f10-b870-0ee3b507807f",
-   "source": "appfolio",
-   "source_name": "citywidepm",
-   "url": "https://citywidepm.appfolio.com/listings/detail/823adc4f-6828-4f10-b870-0ee3b507807f",
-   "title": "Modern Loft, Laundry, Garage Parking, balcony, Pet Friendly",
-   "address_full": "690 Pennsylvania Ave., #220, San Francisco, CA 94107",
-   "rent": 4000,
-   "beds": 1.0,
-   "baths": 1.5,
-   "sqft": 962,
-   "available": "12/30/26",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": true,
-    "outdoor": true,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/citywidepm/images/9329a8d8-cae1-4377-8905-0054d76fec65/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     4000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:citywidepm:0ef520d5-0601-4825-95dd-5c68ffd599e6",
    "source": "appfolio",
    "source_name": "citywidepm",
@@ -2569,6 +2671,40 @@
     [
      "2026-11-30",
      4000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:0f6975d2-f3d0-49f9-bcc2-386da93c011d",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/0f6975d2-f3d0-49f9-bcc2-386da93c011d",
+   "title": "Freshly Painted & Clean One Bedroom Near Polk Street! Laundry On-Site & Parking Included!",
+   "address_full": "1730 Sacramento Street, 07, San Francisco, CA 94109",
+   "rent": 4595,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 452,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/822c278a-aa48-4922-98b8-303c4db2b415/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     4595
     ]
    ]
   },
@@ -2629,7 +2765,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/d1b1ffc8-62c0-4f78-afd3-7ce672be5161/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/c1ebca4c-c19d-4654-b5cf-4d5b25c43b8e/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-02",
@@ -2663,7 +2799,7 @@
     "outdoor": true,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/885bb066-23ef-4c86-970b-f770ab05bb3d/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/234f0f5e-44e0-463f-99c8-e5379bc71744/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-02",
@@ -2697,7 +2833,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/14fb1de5-c236-48e7-97ac-b849f44ff0d3/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/20370195-f7c0-4849-92ee-aed93ef9c6cd/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-02",
@@ -2731,7 +2867,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ea23c0fc-4946-46da-9958-4152f4a00c89/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/6ce8e292-4d28-4a0a-949d-23c1cca8baf7/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-01",
@@ -2739,40 +2875,6 @@
     [
      "2026-12-01",
      3495
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:54dbddd6-9525-4c13-922d-3b1e0cca9dcb",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/54dbddd6-9525-4c13-922d-3b1e0cca9dcb",
-   "title": "Studio in Prime Alamo Square Location \u2013 Steps to Fillmore & Divisadero w/ Laundry On-Site",
-   "address_full": "1460 Golden Gate Avenue, Apt. #04, San Francisco, CA 94115",
-   "rent": 3595,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 450,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/14e26c45-724a-4291-b01d-de2d9e717b50/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     3595
     ]
    ]
   },
@@ -2799,7 +2901,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/a4d21acb-4f08-4c09-b172-0fa57d32f6b8/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/fcde53f3-9355-40a2-aed2-45eceaa154cb/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2833,7 +2935,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0dc1c16a-b51c-44a2-862c-edb3ed151be4/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/f65b70f4-7898-4885-8b50-e8eb8cb39303/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2871,7 +2973,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/b54abd3f-a569-4ccb-8a5b-fce9da9209de/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/d43a1c89-f85b-49d6-8458-46cfb633ce11/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2909,7 +3011,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/e06e12e3-066a-46a0-a4a0-c6cd91ac57aa/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/7d711bba-6490-41eb-93ba-c8b208b17213/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2943,7 +3045,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/daf61707-3197-438c-8131-d2a340f28b33/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ff3ae96c-f93f-4a9c-9cb8-032e697167dd/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2977,7 +3079,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/cae82974-7127-4136-ade2-ae1c68ae03c0/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/498e8f52-5629-4da2-8068-c67ec8306849/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3011,7 +3113,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/9ef09902-295f-45af-97b2-0f7f868901e2/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/14fc6e63-d637-46b6-9325-705a0359b18b/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3045,7 +3147,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/b959c63e-3c45-429d-b370-72a5b53afb31/medium.png",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/7da0c89a-015a-4e67-a9ae-6840bf695dc9/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3079,7 +3181,7 @@
     "outdoor": true,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0051bf3c-9281-4eb0-ab24-afdb0762cd58/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ebaa0547-82f8-4803-a4e5-a45e0bf45fbf/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3113,7 +3215,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/11fe9efe-5742-478a-8d92-f1628a4ce122/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/1f4bda48-14ec-4eb1-9db9-b4d77ea091e0/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3121,36 +3223,6 @@
     [
      "2026-11-30",
      6795
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gbarproperties:e97d3fcb-3fde-48d1-b54a-5c8e15c7490e",
-   "source": "appfolio",
-   "source_name": "gbarproperties",
-   "url": "https://gbarproperties.appfolio.com/listings/detail/e97d3fcb-3fde-48d1-b54a-5c8e15c7490e",
-   "title": "2 Bed / 2 Bath Corner Unit | Prime Ocean Village Plaza Location",
-   "address_full": "8200 Oceanview Ter #216 , San Francisco, CA 94132",
-   "rent": 3995,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1021,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gbarproperties/images/9d9dd660-f50f-4705-aebf-68afaa70f03b/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     3995
     ]
    ]
   },
@@ -3607,6 +3679,40 @@
    ]
   },
   {
+   "id": "appfolio:morleyfredericks:12fe0aef-dbe8-4581-90cb-7d683c11a9c6",
+   "source": "appfolio",
+   "source_name": "morleyfredericks",
+   "url": "https://morleyfredericks.appfolio.com/listings/detail/12fe0aef-dbe8-4581-90cb-7d683c11a9c6",
+   "title": "Decorator's Dream - Amazing Bernal Heights 3x3 + bonus room Single-Family Home w. 180 views",
+   "address_full": "38 Aztec Street, San Francisco, CA 94110",
+   "rent": 17500,
+   "beds": 3.0,
+   "baths": 3.0,
+   "sqft": 2330,
+   "available": "12/27/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/morleyfredericks/images/70b06b41-b502-4ce4-ae46-2c1b9ebd4e77/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     17500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:morleyfredericks:f6d4a90f-31a4-4c8d-8d9d-eb1a843f4997",
    "source": "appfolio",
    "source_name": "morleyfredericks",
@@ -3875,31 +3981,35 @@
    ]
   },
   {
-   "id": "appfolio:skylinepmg:45a95a45-872c-430c-b40a-05a9be89310f",
+   "id": "appfolio:skylinepmg:996cc6ac-2cbc-46c2-b863-2278efccbf25",
    "source": "appfolio",
    "source_name": "skylinepmg",
-   "url": "https://skylinepmg.appfolio.com/listings/detail/45a95a45-872c-430c-b40a-05a9be89310f",
-   "title": "Luxury 3 Bedroom, 2.5 Bath Pacific Heights Home with Private Rooftop Deck!",
-   "address_full": "2050 Divisadero St - #3, San Francisco, CA 94115",
+   "url": "https://skylinepmg.appfolio.com/listings/detail/996cc6ac-2cbc-46c2-b863-2278efccbf25",
+   "title": "Luxury Pacific Heights 3BD/2.5BA with Private Rooftop Deck",
+   "address_full": "2050 Divisadero St #3, San Francisco, CA 94115",
    "rent": 10000,
    "beds": 3.0,
    "baths": 2.5,
    "sqft": 1589,
    "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
    "features": {
     "parking": null,
     "outdoor": true,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/skylinepmg/images/8a762dbd-c3c8-4f4f-8fc1-e08aa7243a68/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/skylinepmg/images/7ef39f0b-121e-44c3-9e9b-f6ef7b80c138/medium.jpg",
    "affordable": false,
    "income_note": null,
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-04",
    "price_history": [
     [
-     "2026-11-30",
+     "2026-12-04",
      10000
     ]
    ]
