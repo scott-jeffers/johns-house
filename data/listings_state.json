@@ -650,6 +650,16 @@
 ]
 ]
 },
+"appfolio:gaetanirealestate:c42af15d-c470-43a1-9f99-9aff1644f911": {
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"prices": [
+[
+"2026-12-04",
+8890
+]
+]
+},
 "appfolio:gaetanirealestate:e035f04d-1cba-40e6-8f36-25ac84ab505c": {
 "first_seen": "2026-11-30",
 "last_seen": "2026-12-04",
@@ -735,6 +745,10 @@
 [
 "2026-11-30",
 6500
+],
+[
+"2026-12-04",
+5950
 ]
 ]
 },
@@ -895,6 +909,16 @@
 [
 "2026-11-30",
 5200
+]
+]
+},
+"appfolio:lkjrealty:5bfb4462-50f5-47c3-a87f-cb51dbf5c478": {
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"prices": [
+[
+"2026-12-04",
+4000
 ]
 ]
 },
@@ -1418,6 +1442,16 @@
 ]
 ]
 },
+"appfolio:vestaassetmgmt:474eb029-e05d-4314-867f-a3a6ee6891c0": {
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"prices": [
+[
+"2026-12-04",
+3500
+]
+]
+},
 "appfolio:vestaassetmgmt:94d8dab3-5272-4f53-8a1b-8c428d2fd070": {
 "first_seen": "2026-12-02",
 "last_seen": "2026-12-04",
@@ -1435,6 +1469,16 @@
 [
 "2026-11-29",
 3500
+]
+]
+},
+"appfolio:vestaassetmgmt:c32c37d8-c125-45c9-8641-19f37153442b": {
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"prices": [
+[
+"2026-12-04",
+4500
 ]
 ]
 },

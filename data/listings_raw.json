@@ -1619,40 +1619,6 @@
    ]
   },
   {
-   "id": "appfolio:chandlerproperties:67fa7336-89e0-405b-a781-b39c0cf5c1e7",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/67fa7336-89e0-405b-a781-b39c0cf5c1e7",
-   "title": "Unique Studio, Ground Floor, Great Location (Pac Heights)",
-   "address_full": "2299 Pacific Avenue #11, San Francisco, CA 94115-1427",
-   "rent": 3095,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d036e021-1fb6-40f9-89f9-1bab19f2e8c0/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     3095
-    ]
-   ]
-  },
-  {
    "id": "appfolio:chandlerproperties:c59e6349-504f-4036-8e16-0b4b74f128f5",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -2061,6 +2027,66 @@
    ]
   },
   {
+   "id": "appfolio:vestaassetmgmt:474eb029-e05d-4314-867f-a3a6ee6891c0",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/474eb029-e05d-4314-867f-a3a6ee6891c0",
+   "title": "A Hidden Gem in San Francisco's Charming Dogpatch",
+   "address_full": "901 Tennessee Street - 302, San Francisco, CA 94107",
+   "rent": 3500,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 380,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/f6750677-8194-45ce-9639-d9967bc9115c/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     3500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:c32c37d8-c125-45c9-8641-19f37153442b",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/c32c37d8-c125-45c9-8641-19f37153442b",
+   "title": "A Hidden Gem in San Francisco's Charming Dogpatch",
+   "address_full": "901 Tennessee Street - 301, San Francisco, CA 94107",
+   "rent": 4500,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 869,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/37c7264d-86e5-459a-bd20-34e681d5bbcb/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     4500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:vestaassetmgmt:ea8bdb4b-2d71-4eb3-b48d-3230a7535f1e",
    "source": "appfolio",
    "source_name": "Vesta Asset Management",
@@ -2204,7 +2230,7 @@
    "pet_flags": null,
    "features": {
     "parking": null,
-    "outdoor": true,
+    "outdoor": null,
     "laundry": null
    },
    "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/2620a159-7154-450e-ab75-017e86af8b37/medium.jpg",
@@ -2215,40 +2241,6 @@
     [
      "2026-11-29",
      3500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amore:0f9c2426-769d-459b-9205-7579abc36de5",
-   "source": "appfolio",
-   "source_name": "Amore Property Management",
-   "url": "https://amore.appfolio.com/listings/detail/0f9c2426-769d-459b-9205-7579abc36de5",
-   "title": "Spacious Pacific Heights Top Floor 1 Bedroom w/ City Views!",
-   "address_full": "3057 Sacramento Street #18, San Francisco, CA 94115",
-   "rent": 3800,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 813,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amore/images/136ef464-bf5e-4ee7-92c3-ad4e418a8086/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     3800
     ]
    ]
   },
@@ -2675,6 +2667,40 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:c42af15d-c470-43a1-9f99-9aff1644f911",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/c42af15d-c470-43a1-9f99-9aff1644f911",
+   "title": "Spacious 3-Bedroom w/ Laundry On-Site and parking included in Duboce Triangle | Nearby Parks, Shops, Dining and Transit!",
+   "address_full": "98 Castro St., San Francisco, CA 94114",
+   "rent": 8890,
+   "beds": 3.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": true,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/1b955471-1c02-4b84-b71c-5ea5dd9fcc73/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     8890
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:0f6975d2-f3d0-49f9-bcc2-386da93c011d",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2773,40 +2799,6 @@
     [
      "2026-12-02",
      2495
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:78bf3ee1-5ae5-4b03-9b9f-770fd8e992c7",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/78bf3ee1-5ae5-4b03-9b9f-770fd8e992c7",
-   "title": "Amazing Top Floor NOPA 2BR Apartment w/ Shared Backyard and Laundry On-site!",
-   "address_full": "1985 Grove Street, #8, San Francisco, CA 94117",
-   "rent": 5495,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 734,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/234f0f5e-44e0-463f-99c8-e5379bc71744/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-02",
-   "price_history": [
-    [
-     "2026-12-02",
-     5495
     ]
    ]
   },
@@ -3263,7 +3255,7 @@
    "url": "https://georgegoodwin.appfolio.com/listings/detail/2919bf6d-0c7f-4ffe-9b14-53bd19ecb648",
    "title": "TOP FLOOR MARINA APARTMENT AVAILABLE 11/9/2026!",
    "address_full": "2594 Lombard Street #B, San Francisco, CA 94123",
-   "rent": 6500,
+   "rent": 5950,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 786,
@@ -3287,6 +3279,10 @@
     [
      "2026-11-30",
      6500
+    ],
+    [
+     "2026-12-04",
+     5950
     ]
    ]
   },
@@ -3509,6 +3505,40 @@
     [
      "2026-11-30",
      1500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:lkjrealty:5bfb4462-50f5-47c3-a87f-cb51dbf5c478",
+   "source": "appfolio",
+   "source_name": "lkjrealty",
+   "url": "https://lkjrealty.appfolio.com/listings/detail/5bfb4462-50f5-47c3-a87f-cb51dbf5c478",
+   "title": "Charming 1BD with 2 Walk-in Closets",
+   "address_full": "3436 Pierce St Apt 4, San Francisco, CA 94123-2019",
+   "rent": 4000,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "1/1/27",
+   "pets": "Cats allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/lkjrealty/images/c0811760-94bb-422b-9150-f4f190785d98/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     4000
     ]
    ]
   },
