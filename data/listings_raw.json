@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -794,6 +794,40 @@
    ]
   },
   {
+   "id": "appfolio:amsires:3e14588b-8aa4-4157-bd9d-a1f3a0267393",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/3e14588b-8aa4-4157-bd9d-a1f3a0267393",
+   "title": "Charming 1-Bedroom Garden-View Retreat in Midtown Terrace! Laundry!",
+   "address_full": "109 Marview Way , A, San Francisco, CA 94131",
+   "rent": 2995,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "1/1/27",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/dc3dd07f-0bc8-4853-895a-ec947da48ae6/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "price_history": [
+    [
+     "2026-12-05",
+     2995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:amsires:724b6539-35c9-42a4-b1de-278ff3568582",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -1140,7 +1174,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 750,
-   "available": "12/5/26",
+   "available": "NOW",
    "pets": "Cats allowed",
    "pet_flags": {
     "cats": true,
@@ -1352,40 +1386,6 @@
    ]
   },
   {
-   "id": "appfolio:apg:2c4622c3-2619-48a7-bc65-0ba912b15056",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/2c4622c3-2619-48a7-bc65-0ba912b15056",
-   "title": "Newer Apartments With Dynamic Roof Deck!",
-   "address_full": "363 6th St, Unit 313, San Francisco, CA 94103",
-   "rent": 5500,
-   "beds": 3.0,
-   "baths": 2.0,
-   "sqft": 965,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/916a0d50-8dd5-4c5e-92d7-0562c5e75fc5/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     5500
-    ]
-   ]
-  },
-  {
    "id": "appfolio:apg:11f8d3d8-e503-4133-aca7-020bf53f8646",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1479,6 +1479,36 @@
     [
      "2026-11-29",
      8950
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/ec14e649-439d-40e0-bb18-9f9306998758",
+   "title": "Must see beautiful 2 bedroom unit #08",
+   "address_full": "340 Baker Street #8, San Francisco, CA 94117",
+   "rent": 6795,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/9f9ca65b-9d1f-4b39-82aa-03a17a8f76b2/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "price_history": [
+    [
+     "2026-12-05",
+     6795
     ]
    ]
   },
@@ -1823,36 +1853,6 @@
    ]
   },
   {
-   "id": "appfolio:gordon:e6d25b2c-ba08-4a8e-af7b-c6da9ad45617",
-   "source": "appfolio",
-   "source_name": "Gordon Property Management",
-   "url": "https://gordon.appfolio.com/listings/detail/e6d25b2c-ba08-4a8e-af7b-c6da9ad45617",
-   "title": "Elegant Flat in Inner Mission - Please Contact for Showing Availability!",
-   "address_full": "417 Capp Street, San Francisco, CA 94110",
-   "rent": 10000,
-   "beds": 3.0,
-   "baths": 2.0,
-   "sqft": 2000,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gordon/images/dda8f996-4086-4ca6-9b7c-78f4e6e5214f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     10000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gordon:0786a37f-62c8-4a9a-96be-b6600b3c3bca",
    "source": "appfolio",
    "source_name": "Gordon Property Management",
@@ -1917,40 +1917,6 @@
     [
      "2026-12-04",
      5600
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:luminor:6f333e1d-e6cd-4711-964e-feb5e450e01d",
-   "source": "appfolio",
-   "source_name": "Luminor",
-   "url": "https://luminor.appfolio.com/listings/detail/6f333e1d-e6cd-4711-964e-feb5e450e01d",
-   "title": "Updated 2BR2BA Potrero Hill Top Floor Flat with In-unit W/D!",
-   "address_full": "116 Texas Street, San Francisco, CA 94107",
-   "rent": 5500,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/luminor/images/f4067aff-8ec3-45af-b45a-9d0c0477e373/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     5500
     ]
    ]
   },
@@ -2549,11 +2515,11 @@
    "url": "https://baypropertygroup.appfolio.com/listings/detail/b63bb53a-b00b-4f23-9d9b-5378d0a1c2f7",
    "title": "TOTAL REMODEL Bright 1000sf 2BR/1.5BA/1GR USF Apartment AVAILABLE NOW",
    "address_full": "3030 Turk Blvd. - 01, San Francisco, CA 94118",
-   "rent": 4795,
+   "rent": 5250,
    "beds": 2.0,
    "baths": 1.5,
-   "sqft": 1000,
-   "available": "12/7/26",
+   "sqft": 1100,
+   "available": "12/10/26",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2569,6 +2535,10 @@
     [
      "2026-12-03",
      4795
+    ],
+    [
+     "2026-12-05",
+     5250
     ]
    ]
   },
@@ -2667,6 +2637,40 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:8ba21482-0b85-4e26-999a-7ae6c37ea5f4",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/8ba21482-0b85-4e26-999a-7ae6c37ea5f4",
+   "title": "Epic 1BR/1BA w/ Laundry On-Site in The Heart of Cow Hollow!",
+   "address_full": "1915 Green Street, #105, San Francisco, CA 94123",
+   "rent": 3395,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 485,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/72badc97-d93b-4d10-be56-6ac3af7d2ae1/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "price_history": [
+    [
+     "2026-12-05",
+     3395
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:c42af15d-c470-43a1-9f99-9aff1644f911",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2675,8 +2679,8 @@
    "address_full": "98 Castro St., San Francisco, CA 94114",
    "rent": 8890,
    "beds": 3.0,
-   "baths": 1.0,
-   "sqft": null,
+   "baths": 1.5,
+   "sqft": 1336,
    "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
@@ -2689,7 +2693,7 @@
     "outdoor": true,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/1b955471-1c02-4b84-b71c-5ea5dd9fcc73/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/18b005c4-a8e7-47d0-bd80-94fbfeaa7b07/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-04",
@@ -2697,6 +2701,40 @@
     [
      "2026-12-04",
      8890
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
+   "title": "Sutro Heights 2 BR w/ Laundry On-site & Parking Included- close to Ocean Beach!",
+   "address_full": "8101 Geary Boulevard #103, San Francisco, CA 94121",
+   "rent": 4895,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 726,
+   "available": "12/8/26",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0f2ab587-a484-4b14-b6d4-ddf59dd9b86b/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "price_history": [
+    [
+     "2026-12-05",
+     4895
     ]
    ]
   },
@@ -2711,7 +2749,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 452,
-   "available": "NOW",
+   "available": "12/10/26",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -2743,7 +2781,7 @@
    "address_full": "2306 Market Street, Unit #408, San Francisco, CA 94114",
    "rent": 1195,
    "beds": 0.0,
-   "baths": 1.0,
+   "baths": 0.0,
    "sqft": null,
    "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
@@ -3089,7 +3127,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/926671e6-bbe4-47f5-b5d0-21acb0c6a251",
    "title": "Russian Hill 2 BR Apartment w/ Remodeled Kitchen & Parking Available",
    "address_full": "990 Bay Street, Apt. #103, San Francisco, CA 94109",
-   "rent": 6495,
+   "rent": 6295,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 1035,
@@ -3113,6 +3151,10 @@
     [
      "2026-11-30",
      6495
+    ],
+    [
+     "2026-12-05",
+     6295
     ]
    ]
   },
@@ -3191,7 +3233,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/95b8b33a-b60d-41a7-a182-89b2db45b517",
    "title": "Gorgeous Space, Amazing Location, Stunning Golden Gate Bridge Views!",
    "address_full": "990 Bay Street, Apt. #603, San Francisco, CA 94109",
-   "rent": 6795,
+   "rent": 6595,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 1035,
@@ -3215,6 +3257,10 @@
     [
      "2026-11-30",
      6795
+    ],
+    [
+     "2026-12-05",
+     6595
     ]
    ]
   },
