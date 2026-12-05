@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-05",
- "count": 147,
+ "count": 148,
  "john_building": {
   "v": 2,
   "graded": "2026-11-30",
@@ -56,33 +56,7 @@
    "price_drop": 0,
    "market_median": 2126,
    "vs_market": -36,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-02",
-    "parcel": "4021003",
-    "address": "655 ALABAMA ST",
-    "nhood": "Mission",
-    "lat": 37.76103378549719,
-    "lon": -122.4115060135096,
-    "grade": "A",
-    "score": 95,
-    "reasons": [
-     "1 building complaints in 3 years (0.4 per 10 units)",
-     "1 unresolved fire code violation(s)"
-    ],
-    "units": 24,
-    "built": 2009,
-    "rentControlLikely": false,
-    "rentControl": "exempt-new",
-    "rentControlLabel": "Not rent-controlled (newer building)",
-    "complaints3": 1,
-    "openNovs": 0,
-    "bart": "16th St Mission",
-    "bartMin": 14,
-    "muniStops": 16,
-    "flood": "X",
-    "affordableSite": "City affordable-housing lottery building"
-   }
+   "building": null
   },
   {
    "id": "dahlia:a0W7y00000LWcPREA1:Studio",
@@ -115,7 +89,32 @@
    "price_drop": 0,
    "market_median": 2126,
    "vs_market": -66,
-   "building": null
+   "building": {
+    "v": 2,
+    "graded": "2026-12-02",
+    "parcel": "6571053",
+    "address": "1515 SOUTH VAN NESS AVE",
+    "nhood": "Mission",
+    "lat": 37.74890199042335,
+    "lon": -122.41546156725745,
+    "grade": "A",
+    "score": 90,
+    "reasons": [
+     "6 building complaints in 3 years (unit count unknown)"
+    ],
+    "units": 1,
+    "built": null,
+    "rentControlLikely": false,
+    "rentControl": "unknown",
+    "rentControlLabel": "Rent control unknown",
+    "complaints3": 6,
+    "openNovs": 0,
+    "bart": "24th St Mission",
+    "bartMin": 8,
+    "muniStops": 18,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000LWcPREA1:1 BR",
@@ -146,9 +145,34 @@
    "beds_label": "1BR",
    "days_listed": 3,
    "price_drop": 0,
-   "market_median": 3126,
-   "vs_market": -74,
-   "building": null
+   "market_median": 2876,
+   "vs_market": -72,
+   "building": {
+    "v": 2,
+    "graded": "2026-12-02",
+    "parcel": "6571053",
+    "address": "1515 SOUTH VAN NESS AVE",
+    "nhood": "Mission",
+    "lat": 37.74890199042335,
+    "lon": -122.41546156725745,
+    "grade": "A",
+    "score": 90,
+    "reasons": [
+     "6 building complaints in 3 years (unit count unknown)"
+    ],
+    "units": 1,
+    "built": null,
+    "rentControlLikely": false,
+    "rentControl": "unknown",
+    "rentControlLabel": "Rent control unknown",
+    "complaints3": 6,
+    "openNovs": 0,
+    "bart": "24th St Mission",
+    "bartMin": 8,
+    "muniStops": 18,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000LWcPREA1:2 BR",
@@ -179,9 +203,34 @@
    "beds_label": "2BR",
    "days_listed": 3,
    "price_drop": 0,
-   "market_median": 3876,
-   "vs_market": -58,
-   "building": null
+   "market_median": 4126,
+   "vs_market": -60,
+   "building": {
+    "v": 2,
+    "graded": "2026-12-02",
+    "parcel": "6571053",
+    "address": "1515 SOUTH VAN NESS AVE",
+    "nhood": "Mission",
+    "lat": 37.74890199042335,
+    "lon": -122.41546156725745,
+    "grade": "A",
+    "score": 90,
+    "reasons": [
+     "6 building complaints in 3 years (unit count unknown)"
+    ],
+    "units": 1,
+    "built": null,
+    "rentControlLikely": false,
+    "rentControl": "unknown",
+    "rentControlLabel": "Rent control unknown",
+    "complaints3": 6,
+    "openNovs": 0,
+    "bart": "24th St Mission",
+    "bartMin": 8,
+    "muniStops": 18,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000LWcPREA1:3 BR",
@@ -212,9 +261,34 @@
    "beds_label": "3BR",
    "days_listed": 3,
    "price_drop": 0,
-   "market_median": 5126,
-   "vs_market": -65,
-   "building": null
+   "market_median": 4876,
+   "vs_market": -63,
+   "building": {
+    "v": 2,
+    "graded": "2026-12-02",
+    "parcel": "6571053",
+    "address": "1515 SOUTH VAN NESS AVE",
+    "nhood": "Mission",
+    "lat": 37.74890199042335,
+    "lon": -122.41546156725745,
+    "grade": "A",
+    "score": 90,
+    "reasons": [
+     "6 building complaints in 3 years (unit count unknown)"
+    ],
+    "units": 1,
+    "built": null,
+    "rentControlLikely": false,
+    "rentControl": "unknown",
+    "rentControlLabel": "Rent control unknown",
+    "complaints3": 6,
+    "openNovs": 0,
+    "bart": "24th St Mission",
+    "bartMin": 8,
+    "muniStops": 18,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000L5DdFEAV:1 BR",
@@ -247,30 +321,7 @@
    "price_drop": 0,
    "market_median": 3126,
    "vs_market": -44,
-   "building": {
-    "v": 2,
-    "graded": "2026-11-30",
-    "parcel": "6311021",
-    "address": "101 SANTOS ST",
-    "nhood": "Visitacion Valley",
-    "lat": 37.710834995038915,
-    "lon": -122.41842321675836,
-    "grade": "A",
-    "score": 100,
-    "reasons": [],
-    "units": 1,
-    "built": null,
-    "rentControlLikely": false,
-    "rentControl": "unknown",
-    "rentControlLabel": "Rent control unknown",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Balboa Park",
-    "bartMin": 46,
-    "muniStops": 11,
-    "flood": "X",
-    "affordableSite": "City affordable-housing lottery building"
-   }
+   "building": null
   },
   {
    "id": "dahlia:a0W7y00000L5DdFEAV:2 BR",
@@ -303,30 +354,7 @@
    "price_drop": 0,
    "market_median": 3876,
    "vs_market": -45,
-   "building": {
-    "v": 2,
-    "graded": "2026-11-30",
-    "parcel": "6311021",
-    "address": "101 SANTOS ST",
-    "nhood": "Visitacion Valley",
-    "lat": 37.710834995038915,
-    "lon": -122.41842321675836,
-    "grade": "A",
-    "score": 100,
-    "reasons": [],
-    "units": 1,
-    "built": null,
-    "rentControlLikely": false,
-    "rentControl": "unknown",
-    "rentControlLabel": "Rent control unknown",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Balboa Park",
-    "bartMin": 46,
-    "muniStops": 11,
-    "flood": "X",
-    "affordableSite": "City affordable-housing lottery building"
-   }
+   "building": null
   },
   {
    "id": "dahlia:a0W7y00000L5DdFEAV:3 BR",
@@ -359,30 +387,7 @@
    "price_drop": 0,
    "market_median": 5126,
    "vs_market": -52,
-   "building": {
-    "v": 2,
-    "graded": "2026-11-30",
-    "parcel": "6311021",
-    "address": "101 SANTOS ST",
-    "nhood": "Visitacion Valley",
-    "lat": 37.710834995038915,
-    "lon": -122.41842321675836,
-    "grade": "A",
-    "score": 100,
-    "reasons": [],
-    "units": 1,
-    "built": null,
-    "rentControlLikely": false,
-    "rentControl": "unknown",
-    "rentControlLabel": "Rent control unknown",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Balboa Park",
-    "bartMin": 46,
-    "muniStops": 11,
-    "flood": "X",
-    "affordableSite": "City affordable-housing lottery building"
-   }
+   "building": null
   },
   {
    "id": "dahlia:a0W7y00000JaZE1EAN:Studio",
@@ -415,7 +420,34 @@
    "price_drop": 0,
    "market_median": 2126,
    "vs_market": -1,
-   "building": null
+   "building": {
+    "v": 2,
+    "graded": "2026-11-30",
+    "parcel": "0735031",
+    "address": "1155 ELLIS ST",
+    "nhood": "Western Addition",
+    "lat": 37.78301179760518,
+    "lon": -122.42515491806127,
+    "grade": "B",
+    "score": 83,
+    "reasons": [
+     "15 building complaints in 3 years (1.4 per 10 units)",
+     "5 notice(s) of violation issued in 3 years",
+     "1 eviction notice(s) filed on this block in 3 years"
+    ],
+    "units": 108,
+    "built": 1968,
+    "rentControlLikely": true,
+    "rentControl": "likely",
+    "rentControlLabel": "Likely rent-controlled",
+    "complaints3": 15,
+    "openNovs": 0,
+    "bart": "Civic Center",
+    "bartMin": 17,
+    "muniStops": 18,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000JaZE1EAN:1 BR",
@@ -446,9 +478,36 @@
    "beds_label": "1BR",
    "days_listed": 6,
    "price_drop": 0,
-   "market_median": 3126,
-   "vs_market": -23,
-   "building": null
+   "market_median": 2876,
+   "vs_market": -17,
+   "building": {
+    "v": 2,
+    "graded": "2026-11-30",
+    "parcel": "0735031",
+    "address": "1155 ELLIS ST",
+    "nhood": "Western Addition",
+    "lat": 37.78301179760518,
+    "lon": -122.42515491806127,
+    "grade": "B",
+    "score": 83,
+    "reasons": [
+     "15 building complaints in 3 years (1.4 per 10 units)",
+     "5 notice(s) of violation issued in 3 years",
+     "1 eviction notice(s) filed on this block in 3 years"
+    ],
+    "units": 108,
+    "built": 1968,
+    "rentControlLikely": true,
+    "rentControl": "likely",
+    "rentControlLabel": "Likely rent-controlled",
+    "complaints3": 15,
+    "openNovs": 0,
+    "bart": "Civic Center",
+    "bartMin": 17,
+    "muniStops": 18,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000IbxrZEAR:Studio",
@@ -1250,6 +1309,62 @@
     "bart": "16th St Mission",
     "bartMin": 7,
     "muniStops": 13,
+    "flood": "X"
+   }
+  },
+  {
+   "id": "appfolio:amsires:746f7c2b-a934-49dc-a828-e88b020927f0",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/746f7c2b-a934-49dc-a828-e88b020927f0",
+   "title": "4 Bed | 4 Bath Mediterranean Elegance with Breathtaking Pacific Ocean Views",
+   "address_full": "275 Maywood Dr. , San Francisco, CA 94127",
+   "rent": 18500,
+   "beds": 4,
+   "baths": 3.5,
+   "sqft": 3973,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/773beaf3-c93a-49e9-9caf-5549539fb056/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "beds_label": "4BR+",
+   "days_listed": 0,
+   "price_drop": 0,
+   "market_median": 7500,
+   "vs_market": 147,
+   "building": {
+    "v": 2,
+    "graded": "2026-12-05",
+    "parcel": "3045010",
+    "address": "275 MAYWOOD DR",
+    "nhood": "West of Twin Peaks",
+    "lat": 37.732003484902094,
+    "lon": -122.46131229515498,
+    "grade": "A",
+    "score": 100,
+    "reasons": [],
+    "units": 1,
+    "built": 1935,
+    "rentControlLikely": false,
+    "rentControl": "exempt-sfh",
+    "rentControlLabel": "Single-family: rent increases not capped",
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "Balboa Park",
+    "bartMin": 27,
+    "muniStops": 20,
     "flood": "X"
    }
   },
@@ -4437,8 +4552,8 @@
    "beds_label": "3BR",
    "days_listed": 1,
    "price_drop": 0,
-   "market_median": 5626,
-   "vs_market": 58,
+   "market_median": 5876,
+   "vs_market": 51,
    "building": {
     "v": 2,
     "graded": "2026-12-04",

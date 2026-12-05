@@ -794,6 +794,40 @@
    ]
   },
   {
+   "id": "appfolio:amsires:746f7c2b-a934-49dc-a828-e88b020927f0",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/746f7c2b-a934-49dc-a828-e88b020927f0",
+   "title": "4 Bed | 4 Bath Mediterranean Elegance with Breathtaking Pacific Ocean Views",
+   "address_full": "275 Maywood Dr. , San Francisco, CA 94127",
+   "rent": 18500,
+   "beds": 4.0,
+   "baths": 3.5,
+   "sqft": 3973,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/773beaf3-c93a-49e9-9caf-5549539fb056/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "price_history": [
+    [
+     "2026-12-05",
+     18500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:amsires:3e14588b-8aa4-4157-bd9d-a1f3a0267393",
    "source": "appfolio",
    "source_name": "AMSI",
