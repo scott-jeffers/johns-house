@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -2513,6 +2513,66 @@
    ]
   },
   {
+   "id": "appfolio:baldinipm:0a83994f-ce5e-49da-83b7-bc6db931f8cb",
+   "source": "appfolio",
+   "source_name": "baldinipm",
+   "url": "https://baldinipm.appfolio.com/listings/detail/0a83994f-ce5e-49da-83b7-bc6db931f8cb",
+   "title": "Charming Studio in the Heart of Downtown San Francisco \u2013 Available Now!",
+   "address_full": "833 Jones Street - 833 Jones #1, San Francicso, CA 94109",
+   "rent": 2395,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/baldinipm/images/253b140e-7e2f-49f0-91c0-e52e194770f8/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-06",
+   "price_history": [
+    [
+     "2026-12-06",
+     2395
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:baldinipm:d3929ad4-d8aa-4289-8cd8-a5f609a59333",
+   "source": "appfolio",
+   "source_name": "baldinipm",
+   "url": "https://baldinipm.appfolio.com/listings/detail/d3929ad4-d8aa-4289-8cd8-a5f609a59333",
+   "title": "Top-Floor Studio with Classic San Francisco Charm \u2013 Available Now!",
+   "address_full": "833 Jones Street - 833 Jones #16, San Francicso, CA 94109",
+   "rent": 2495,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/baldinipm/images/42503c11-e337-4078-bbf4-73021fd499d6/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-06",
+   "price_history": [
+    [
+     "2026-12-06",
+     2495
+    ]
+   ]
+  },
+  {
    "id": "appfolio:baldinipm:47418642-62ec-494d-a232-2f581c08604e",
    "source": "appfolio",
    "source_name": "baldinipm",
@@ -2671,6 +2731,74 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:c42af15d-c470-43a1-9f99-9aff1644f911",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/c42af15d-c470-43a1-9f99-9aff1644f911",
+   "title": "Spacious 3-Bedroom w/ Laundry On-Site and parking included in Duboce Triangle | Nearby Parks, Shops, Dining and Transit!",
+   "address_full": "98 Castro St., San Francisco, CA 94114",
+   "rent": 8890,
+   "beds": 3.0,
+   "baths": 1.0,
+   "sqft": 1336,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": true,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/18b005c4-a8e7-47d0-bd80-94fbfeaa7b07/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     8890
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:fb9eee2d-2318-452d-a24f-6625ee33afb2",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/fb9eee2d-2318-452d-a24f-6625ee33afb2",
+   "title": "Bright Inner Richmond One Bedroom Across from Golden Gate Park! Parking Available!",
+   "address_full": "3400 Fulton Street, Unit #01, San Francisco, CA 94118",
+   "rent": 4095,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/318951f8-084f-4f3c-8871-ff7c2ea585ed/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-06",
+   "price_history": [
+    [
+     "2026-12-06",
+     4095
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:8ba21482-0b85-4e26-999a-7ae6c37ea5f4",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2701,40 +2829,6 @@
     [
      "2026-12-05",
      3395
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:c42af15d-c470-43a1-9f99-9aff1644f911",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/c42af15d-c470-43a1-9f99-9aff1644f911",
-   "title": "Spacious 3-Bedroom w/ Laundry On-Site and parking included in Duboce Triangle | Nearby Parks, Shops, Dining and Transit!",
-   "address_full": "98 Castro St., San Francisco, CA 94114",
-   "rent": 8890,
-   "beds": 3.0,
-   "baths": 1.5,
-   "sqft": 1336,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": true,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/18b005c4-a8e7-47d0-bd80-94fbfeaa7b07/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-04",
-   "price_history": [
-    [
-     "2026-12-04",
-     8890
     ]
    ]
   },
@@ -2905,40 +2999,6 @@
     [
      "2026-12-02",
      3195
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:8060f3c8-06d1-4be8-96f5-695c659426f0",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/8060f3c8-06d1-4be8-96f5-695c659426f0",
-   "title": "Gorgeous Marina Studio w/ Laundry On-Site and Walk-In-Closet! Parking Option Available!",
-   "address_full": "101 Cervantes Boulevard, 307, San Francisco, CA 94123",
-   "rent": 3495,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/6ce8e292-4d28-4a0a-949d-23c1cca8baf7/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-01",
-   "price_history": [
-    [
-     "2026-12-01",
-     3495
     ]
    ]
   },
