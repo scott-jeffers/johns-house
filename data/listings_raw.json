@@ -2901,40 +2901,6 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:961c6a54-45b5-4719-9727-3a7a75dabc11",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/961c6a54-45b5-4719-9727-3a7a75dabc11",
-   "title": "SRO in the Castro Available | Great Location!",
-   "address_full": "2306 Market Street, Unit #408, San Francisco, CA 94114",
-   "rent": 1195,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/6a166bdb-94fa-4381-a562-6614f68d3ae5/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-03",
-   "price_history": [
-    [
-     "2026-12-03",
-     1195
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:e03b9fa9-7d72-4858-be11-ad799addf8df",
    "source": "appfolio",
    "source_name": "gaetanirealestate",

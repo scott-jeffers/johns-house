@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-06",
- "count": 150,
+ "count": 149,
  "john_building": {
   "v": 2,
   "graded": "2026-11-30",
@@ -56,7 +56,33 @@
    "price_drop": 0,
    "market_median": 2126,
    "vs_market": -36,
-   "building": null
+   "building": {
+    "v": 2,
+    "graded": "2026-12-02",
+    "parcel": "4021003",
+    "address": "655 ALABAMA ST",
+    "nhood": "Mission",
+    "lat": 37.76103378549719,
+    "lon": -122.4115060135096,
+    "grade": "A",
+    "score": 95,
+    "reasons": [
+     "1 building complaints in 3 years (0.4 per 10 units)",
+     "1 unresolved fire code violation(s)"
+    ],
+    "units": 24,
+    "built": 2009,
+    "rentControlLikely": false,
+    "rentControl": "exempt-new",
+    "rentControlLabel": "Not rent-controlled (newer building)",
+    "complaints3": 1,
+    "openNovs": 0,
+    "bart": "16th St Mission",
+    "bartMin": 14,
+    "muniStops": 16,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000LWcPREA1:Studio",
@@ -4926,66 +4952,6 @@
     "bart": "Powell St",
     "bartMin": 23,
     "muniStops": 39,
-    "flood": "X"
-   }
-  },
-  {
-   "id": "appfolio:gaetanirealestate:961c6a54-45b5-4719-9727-3a7a75dabc11",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/961c6a54-45b5-4719-9727-3a7a75dabc11",
-   "title": "SRO in the Castro Available | Great Location!",
-   "address_full": "2306 Market Street, Unit #408, San Francisco, CA 94114",
-   "rent": 1195,
-   "beds": 0,
-   "baths": 0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/6a166bdb-94fa-4381-a562-6614f68d3ae5/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-03",
-   "beds_label": "Studio",
-   "days_listed": 3,
-   "price_drop": 0,
-   "market_median": 2376,
-   "vs_market": -50,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-03",
-    "parcel": "3562001",
-    "address": "2306 MARKET ST",
-    "nhood": "Castro/Upper Market",
-    "lat": 37.76399238903938,
-    "lon": -122.43379706248535,
-    "grade": "B",
-    "score": 81,
-    "reasons": [
-     "6 building complaints in 3 years (1.6 per 10 units)",
-     "4 notice(s) of violation issued in 3 years",
-     "1 unresolved fire code violation(s)"
-    ],
-    "units": 37,
-    "built": 1904,
-    "rentControlLikely": true,
-    "rentControl": "likely",
-    "rentControlLabel": "Likely rent-controlled",
-    "complaints3": 6,
-    "openNovs": 0,
-    "bart": "16th St Mission",
-    "bartMin": 20,
-    "muniStops": 28,
     "flood": "X"
    }
   },
