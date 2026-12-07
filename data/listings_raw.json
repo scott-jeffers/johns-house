@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -790,6 +790,36 @@
     [
      "2026-11-29",
      3833
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:c6a661aa-a971-4447-b1a7-51917753373c",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/c6a661aa-a971-4447-b1a7-51917753373c",
+   "title": "High end one bedroom plus at the luxurious Lumina. Gustavo Lopez AMSI",
+   "address_full": "318 Main St #6i, San Francisco, CA 94105",
+   "rent": 6500,
+   "beds": 1.0,
+   "baths": 1.5,
+   "sqft": 1100,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/edf9bb0e-a490-4e29-aa45-fb47a7f2b09d/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-07",
+   "price_history": [
+    [
+     "2026-12-07",
+     6500
     ]
    ]
   },
@@ -1717,40 +1747,6 @@
     [
      "2026-12-04",
      2895
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:chandlerproperties:41014e30-c3c9-4370-b8e9-b0696344e4a2",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/41014e30-c3c9-4370-b8e9-b0696344e4a2",
-   "title": "Top Floor | One Bedroom Apartment in Cow Hollow",
-   "address_full": "1911 Greenwich St. Apt 6, San Francisco, CA 94123",
-   "rent": 4295,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/cc42553f-12b0-496d-aa6c-9a663b975df7/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     4295
     ]
    ]
   },
@@ -3047,7 +3043,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/f6800e4a-63b5-4ed8-af98-1a900450628e",
    "title": "Gorgeous 2BR w/ Laundry On-Site on Polk St! Russian Hill",
    "address_full": "2433 Polk St., 03, San Francisco, CA 94109",
-   "rent": 6295,
+   "rent": 5995,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": null,
@@ -3075,6 +3071,10 @@
     [
      "2026-12-01",
      6295
+    ],
+    [
+     "2026-12-07",
+     5995
     ]
    ]
   },
@@ -3135,7 +3135,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ff3ae96c-f93f-4a9c-9cb8-032e697167dd/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/97c175eb-1e40-4244-8be4-ad16291523eb/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
