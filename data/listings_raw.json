@@ -1655,7 +1655,7 @@
    "url": "https://apg.appfolio.com/listings/detail/df123dcd-550b-4a8e-91f0-103cf454bdc4",
    "title": "Sunny 4 Bedroom 2 Bath with DEN! W/D and Private Deck in the Mission!",
    "address_full": "1196 Treat Ave, San Francisco, CA 94110",
-   "rent": 8950,
+   "rent": 8695,
    "beds": 4.0,
    "baths": 2.0,
    "sqft": 1450,
@@ -1679,6 +1679,10 @@
     [
      "2026-11-29",
      8950
+    ],
+    [
+     "2026-12-08",
+     8695
     ]
    ]
   },
@@ -1925,6 +1929,40 @@
    ]
   },
   {
+   "id": "appfolio:gordon:7ce01bae-dd2f-420f-afee-475507c76aef",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/7ce01bae-dd2f-420f-afee-475507c76aef",
+   "title": "Sunny 1 Bedroom Unit in Inner Richmond + Laundry + Please Contact for Showing Availability!",
+   "address_full": "153 12th Ave - 05, San Francisco, CA 94118",
+   "rent": 3595,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 402,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/655701c5-0f2c-4dda-8a79-dd72e8ee2c21/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     3595
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gordon:1a7bac92-a3bd-48d6-9764-474ae00ccf03",
    "source": "appfolio",
    "source_name": "Gordon Property Management",
@@ -2095,6 +2133,40 @@
    ]
   },
   {
+   "id": "appfolio:vestaassetmgmt:c32c37d8-c125-45c9-8641-19f37153442b",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/c32c37d8-c125-45c9-8641-19f37153442b",
+   "title": "A Hidden Gem in San Francisco's Charming Dogpatch",
+   "address_full": "901 Tennessee Street - 301, San Francisco, CA 94107",
+   "rent": 6200,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 869,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/37c7264d-86e5-459a-bd20-34e681d5bbcb/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-04",
+   "price_history": [
+    [
+     "2026-12-04",
+     4500
+    ],
+    [
+     "2026-12-08",
+     6200
+    ]
+   ]
+  },
+  {
    "id": "appfolio:vestaassetmgmt:474eb029-e05d-4314-867f-a3a6ee6891c0",
    "source": "appfolio",
    "source_name": "Vesta Asset Management",
@@ -2121,36 +2193,6 @@
     [
      "2026-12-04",
      3500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:vestaassetmgmt:c32c37d8-c125-45c9-8641-19f37153442b",
-   "source": "appfolio",
-   "source_name": "Vesta Asset Management",
-   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/c32c37d8-c125-45c9-8641-19f37153442b",
-   "title": "A Hidden Gem in San Francisco's Charming Dogpatch",
-   "address_full": "901 Tennessee Street - 301, San Francisco, CA 94107",
-   "rent": 4500,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 869,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/37c7264d-86e5-459a-bd20-34e681d5bbcb/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-04",
-   "price_history": [
-    [
-     "2026-12-04",
-     4500
     ]
    ]
   },
@@ -2399,40 +2441,6 @@
     [
      "2026-11-29",
      3800
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:adventproperties:640919f0-9c11-4cf1-af82-8bf43a01ec79",
-   "source": "appfolio",
-   "source_name": "adventproperties",
-   "url": "https://adventproperties.appfolio.com/listings/detail/640919f0-9c11-4cf1-af82-8bf43a01ec79",
-   "title": "Spacious New Two Bedroom San Francisco Loft Apartment",
-   "address_full": "73 Sumner St, Unit 203, San Francisco, CA 94103-3978",
-   "rent": 5795,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1136,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/adventproperties/images/96b12511-3517-40a2-995a-2d3d3391a8a6/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     5795
     ]
    ]
   },
@@ -2765,6 +2773,40 @@
     [
      "2026-11-30",
      4000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:3874dcde-54c2-442b-9b91-92a2518d6ce7",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/3874dcde-54c2-442b-9b91-92a2518d6ce7",
+   "title": "Freshly Painted Laurel Heights Studio Near Laurel Village \u2013 On-Site Laundry & No Pet Deposit!",
+   "address_full": "600 Laurel Street, #11, San Francisco, CA 94118",
+   "rent": 3095,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 341,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/f4554831-66b6-413a-8f7c-63a40927d783/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     3095
     ]
    ]
   },
@@ -3185,40 +3227,6 @@
     [
      "2026-12-07",
      5995
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:7ebf758b-7766-45b5-a96e-edcafb924749",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/7ebf758b-7766-45b5-a96e-edcafb924749",
-   "title": "Sunlit Two Bedroom in the Mission!",
-   "address_full": "292 14th Street, Unit #04, San Francisco, CA 94103",
-   "rent": 3495,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/7d711bba-6490-41eb-93ba-c8b208b17213/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     3495
     ]
    ]
   },
