@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -799,12 +799,12 @@
    "source_name": "AMSI",
    "url": "https://amsires.appfolio.com/listings/detail/c6a661aa-a971-4447-b1a7-51917753373c",
    "title": "High end one bedroom plus at the luxurious Lumina. Gustavo Lopez AMSI",
-   "address_full": "318 Main St #6i, San Francisco, CA 94105",
+   "address_full": "318 Main St , #6, San Francisco, CA 94105",
    "rent": 6500,
    "beds": 1.0,
    "baths": 1.5,
    "sqft": 1100,
-   "available": "NOW",
+   "available": "1/1/27",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -812,7 +812,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/amsires/images/edf9bb0e-a490-4e29-aa45-fb47a7f2b09d/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/amsires/images/68e48b95-fd09-42a2-9f72-292bd66a0212/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-07",
@@ -846,7 +846,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/amsires/images/773beaf3-c93a-49e9-9caf-5549539fb056/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/amsires/images/8bfd70c0-f0b6-4497-8a29-e5c7262ba112/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-05",
@@ -880,7 +880,7 @@
     "outdoor": true,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/amsires/images/dc3dd07f-0bc8-4853-895a-ec947da48ae6/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/amsires/images/8bfac877-aaa4-45f0-b96c-acc6989e5033/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-05",
@@ -956,40 +956,6 @@
     [
      "2026-11-29",
      5500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amsires:4dbb385e-27cf-4a6b-9ea5-253589034832",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/4dbb385e-27cf-4a6b-9ea5-253589034832",
-   "title": "*** 1 bed + Den. Fully Furnished! Financial District. Great Price***",
-   "address_full": "74 New Montgomery Street #512, San Francisco, CA 94105",
-   "rent": 4200,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 832,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/3669da6a-fe4a-4fac-ada9-43ae9fb7cdcd/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     4200
     ]
    ]
   },
@@ -1228,40 +1194,6 @@
    ]
   },
   {
-   "id": "appfolio:amsires:66eca741-6851-4ca8-88cc-016fb3ef078c",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/66eca741-6851-4ca8-88cc-016fb3ef078c",
-   "title": "1 Bedroom House-Cottage 2 Blocks From From Alamo Square",
-   "address_full": "860 Fell Street #C, San Francisco, CA 94117",
-   "rent": 5000,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 750,
-   "available": "NOW",
-   "pets": "Cats allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": null,
-    "large_dogs": null
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/59ee2531-4415-4d9e-a254-4093349ce368/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     5000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:amsires:ec2184fc-2fe3-479d-9494-9e115a862202",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -1378,6 +1310,210 @@
     [
      "2026-11-29",
      8500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:a9c2fc8d-2436-4cdd-aae8-74349c109b0b",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/a9c2fc8d-2436-4cdd-aae8-74349c109b0b",
+   "title": "Cozy 3 Bedroom 2 Bath in Oceanview with Washer/Dryer!",
+   "address_full": "182 Montana St, San Francisco, CA 94122",
+   "rent": 4950,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1300,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/2e796c52-7e1a-443d-8487-0c263085b1da/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     4950
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:45ae93b2-ab92-4fbb-81d1-7bf3cefb4ab1",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/45ae93b2-ab92-4fbb-81d1-7bf3cefb4ab1",
+   "title": "Beautiful 1 Bedroom Located in the Mission District!",
+   "address_full": "480 Potrero Ave, Unit 406, San Francisco, CA 94110",
+   "rent": 3620,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 575,
+   "available": "12/10/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/602f5cb5-9a25-44ed-bae8-7b140bb7d142/medium.crdownload",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     3620
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:2ca57485-5a5d-45ae-aefc-1e19cbecb768",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/2ca57485-5a5d-45ae-aefc-1e19cbecb768",
+   "title": "Newer Studios with Outdoor Amenities!",
+   "address_full": "345 6th St, Unit 702, San Francisco, CA 94103",
+   "rent": 2670,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 390,
+   "available": "12/15/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/11b684cd-09ed-4f50-b36f-d73ae1f15929/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     2670
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:76a2e840-15a7-495d-9d50-f4755a61215d",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/76a2e840-15a7-495d-9d50-f4755a61215d",
+   "title": "Newer Apartments in the Excelsior with Dynamic Roof Deck!",
+   "address_full": "1830 Alemany Blvd. - 1830 Alemany Blvd., Unit 702, San Francisco, CA 94112",
+   "rent": 3650,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 730,
+   "available": "12/10/26",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/e9424725-6b2f-44da-84e4-3309a6c18e12/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     3650
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:f9a43842-9257-43ec-b86b-3bbdfe34c01f",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/f9a43842-9257-43ec-b86b-3bbdfe34c01f",
+   "title": "Cute Studio Close to Caltrain!",
+   "address_full": "750 Harrison St, Unit 902, San Francisco, CA 94107-1235",
+   "rent": 2850,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 360,
+   "available": "12/10/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/58c52821-f6e5-4848-ad0f-fea18b1d4413/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     2850
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:73ce67db-2a5f-46a2-acda-80a86eaaadba",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/73ce67db-2a5f-46a2-acda-80a86eaaadba",
+   "title": "Newer Apartments With Dynamic Roof Deck!",
+   "address_full": "363 6th St, Unit 411, San Francisco, CA 94103",
+   "rent": 2790,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 390,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/40171191-bf73-49ff-9ae0-0a5d6d2f72d8/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     2790
     ]
    ]
   },
@@ -1547,36 +1683,6 @@
    ]
   },
   {
-   "id": "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/ec14e649-439d-40e0-bb18-9f9306998758",
-   "title": "Must see beautiful 2 bedroom unit #08",
-   "address_full": "340 Baker Street #8, San Francisco, CA 94117",
-   "rent": 6795,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/9f9ca65b-9d1f-4b39-82aa-03a17a8f76b2/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-05",
-   "price_history": [
-    [
-     "2026-12-05",
-     6795
-    ]
-   ]
-  },
-  {
    "id": "appfolio:chandlerproperties:e6f4a2e0-a3fc-4f40-9c91-51002d51d88e",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1595,7 +1701,7 @@
     "large_dogs": false
    },
    "features": {
-    "parking": null,
+    "parking": false,
     "outdoor": null,
     "laundry": null
    },
@@ -1607,6 +1713,40 @@
     [
      "2026-12-04",
      3895
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/ec14e649-439d-40e0-bb18-9f9306998758",
+   "title": "Beautiful Top Floor 2 bedroom",
+   "address_full": "340 Baker Street #8, San Francisco, CA 94117",
+   "rent": 6795,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/9f9ca65b-9d1f-4b39-82aa-03a17a8f76b2/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "price_history": [
+    [
+     "2026-12-05",
+     6795
     ]
    ]
   },
@@ -1675,40 +1815,6 @@
     [
      "2026-11-29",
      5395
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:chandlerproperties:2c55671a-59a4-45e8-a039-2ed2b854c6c4",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/2c55671a-59a4-45e8-a039-2ed2b854c6c4",
-   "title": "Top Floor 2-Bedroom w/ Parking Included! Close to Ocean Beach!",
-   "address_full": "3131 Vicente St. #303, San Francisco, CA 94116",
-   "rent": 4195,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1366,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/19e7b681-35d1-4f5b-954e-4a47e402c659/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     4195
     ]
    ]
   },
@@ -1879,40 +1985,6 @@
     [
      "2026-11-29",
      5500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gordon:0786a37f-62c8-4a9a-96be-b6600b3c3bca",
-   "source": "appfolio",
-   "source_name": "Gordon Property Management",
-   "url": "https://gordon.appfolio.com/listings/detail/0786a37f-62c8-4a9a-96be-b6600b3c3bca",
-   "title": "Completely Renovated Light Filled Unit - Please Contact for Showing Availability!",
-   "address_full": "917 Irving Street - #2, San Francisco, CA 94122",
-   "rent": 4600,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 866,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gordon/images/1d2fcd74-62f4-45b0-8f5c-8ee3387acd17/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     4600
     ]
    ]
   },
@@ -2241,6 +2313,36 @@
    ]
   },
   {
+   "id": "appfolio:amore:51131af0-5abd-4647-b9c7-01ef9aa50857",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/51131af0-5abd-4647-b9c7-01ef9aa50857",
+   "title": "Not vacant, roommate replacement only",
+   "address_full": "1739 Scott Street, San Francisco, CA 94115",
+   "rent": 3600,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 800,
+   "available": null,
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/bfb45806-059f-48f7-b5fc-ab75b66056ee/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     3600
+    ]
+   ]
+  },
+  {
    "id": "appfolio:amore:935d4833-5a12-44d5-bb4c-a7d6cf0e7252",
    "source": "appfolio",
    "source_name": "Amore Property Management",
@@ -2509,66 +2611,6 @@
    ]
   },
   {
-   "id": "appfolio:baldinipm:0a83994f-ce5e-49da-83b7-bc6db931f8cb",
-   "source": "appfolio",
-   "source_name": "baldinipm",
-   "url": "https://baldinipm.appfolio.com/listings/detail/0a83994f-ce5e-49da-83b7-bc6db931f8cb",
-   "title": "Charming Studio in the Heart of Downtown San Francisco \u2013 Available Now!",
-   "address_full": "833 Jones Street - 833 Jones #1, San Francicso, CA 94109",
-   "rent": 2395,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/baldinipm/images/253b140e-7e2f-49f0-91c0-e52e194770f8/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-06",
-   "price_history": [
-    [
-     "2026-12-06",
-     2395
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:baldinipm:d3929ad4-d8aa-4289-8cd8-a5f609a59333",
-   "source": "appfolio",
-   "source_name": "baldinipm",
-   "url": "https://baldinipm.appfolio.com/listings/detail/d3929ad4-d8aa-4289-8cd8-a5f609a59333",
-   "title": "Top-Floor Studio with Classic San Francisco Charm \u2013 Available Now!",
-   "address_full": "833 Jones Street - 833 Jones #16, San Francicso, CA 94109",
-   "rent": 2495,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/baldinipm/images/42503c11-e337-4078-bbf4-73021fd499d6/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-06",
-   "price_history": [
-    [
-     "2026-12-06",
-     2495
-    ]
-   ]
-  },
-  {
    "id": "appfolio:baldinipm:47418642-62ec-494d-a232-2f581c08604e",
    "source": "appfolio",
    "source_name": "baldinipm",
@@ -2749,7 +2791,7 @@
     "outdoor": true,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/18b005c4-a8e7-47d0-bd80-94fbfeaa7b07/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/5c1ed33b-1ce7-421c-8436-c94160b8794d/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-04",
@@ -2757,6 +2799,108 @@
     [
      "2026-12-04",
      8890
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:3d86f567-bdb0-4d22-bef3-ba8dd780e141",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/3d86f567-bdb0-4d22-bef3-ba8dd780e141",
+   "title": "Updated Central Richmond 2 Bedroom with Spacious Layout, Parking Option & Shared Coin-Op Laundry",
+   "address_full": "142 22nd Ave, Unit #3, San Francisco, CA 94121",
+   "rent": 5495,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "1/8/27",
+   "pets": "Cats allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/99da9a53-273d-45fd-9fc3-00ff80cbd822/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     5495
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:86acee21-3ba7-4346-9b3d-f186c8441283",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/86acee21-3ba7-4346-9b3d-f186c8441283",
+   "title": "Large Russian Hill Studio w/ Laundry On-Site & Shared Backyard! Amazing Location!",
+   "address_full": "1229 Chestnut Street, #2, San Francisco, CA 94109",
+   "rent": 3395,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 501,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/5d351e0b-0e4e-4d9f-aef4-8965ad5b5d46/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     3395
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:411cc8a1-22bb-420c-9f63-33781aea2091",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/411cc8a1-22bb-420c-9f63-33781aea2091",
+   "title": "Gorgeous Updated Noe Valley 2BR w/ Nice Views!",
+   "address_full": "692 San Jose Avenue, 06, San Francisco, CA 94110",
+   "rent": 4595,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 738,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/abc8e6fe-e229-49bd-b9aa-979bc1f4a72a/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     4595
     ]
    ]
   },
@@ -2799,7 +2943,7 @@
    "source": "appfolio",
    "source_name": "gaetanirealestate",
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/8ba21482-0b85-4e26-999a-7ae6c37ea5f4",
-   "title": "Epic 1BR/1BA w/ Laundry On-Site in The Heart of Cow Hollow!",
+   "title": "Newly Remodeled 1BR/1BA w/ Balcony, Laundry On-Site & Parking Option in The Heart of Cow Hollow!",
    "address_full": "1915 Green Street, #105, San Francisco, CA 94123",
    "rent": 3395,
    "beds": 1.0,
@@ -2814,10 +2958,10 @@
    },
    "features": {
     "parking": null,
-    "outdoor": null,
+    "outdoor": true,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/72badc97-d93b-4d10-be56-6ac3af7d2ae1/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ec627010-f843-495d-85e6-76f44967987a/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-05",
@@ -2839,7 +2983,7 @@
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 726,
-   "available": "12/8/26",
+   "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
@@ -2893,40 +3037,6 @@
     [
      "2026-12-04",
      4595
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:e03b9fa9-7d72-4858-be11-ad799addf8df",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/e03b9fa9-7d72-4858-be11-ad799addf8df",
-   "title": "Bright Inner Richmond Studio with In-Building Laundry, Original Built-In Cabinetry & Functional Layout",
-   "address_full": "427 - 18th Avenue, #5, San Francisco, CA 94121",
-   "rent": 2495,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/c1ebca4c-c19d-4654-b5cf-4d5b25c43b8e/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-02",
-   "price_history": [
-    [
-     "2026-12-02",
-     2495
     ]
    ]
   },
@@ -3625,7 +3735,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "1/1/27",
+   "available": "12/11/26",
    "pets": "Cats allowed, Dogs not allowed",
    "pet_flags": {
     "cats": true,
@@ -4191,7 +4301,7 @@
    "url": "https://tenantplanet.appfolio.com/listings/detail/912e19d9-5700-41d9-b28a-a727fe09ed7e",
    "title": "Outer Richmond 2 Bedroom / 2 Bathroom \u2013 Covered Parking Available",
    "address_full": "3333 Clement St, #4, San Francisco, CA 94121",
-   "rent": 4600,
+   "rent": 4400,
    "beds": 2.0,
    "baths": 2.0,
    "sqft": 1222,
@@ -4215,6 +4325,78 @@
     [
      "2026-11-30",
      4600
+    ],
+    [
+     "2026-12-08",
+     4400
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:thehousingguild:0246f589-b959-4a82-a21e-b7f3190ef70d",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/0246f589-b959-4a82-a21e-b7f3190ef70d",
+   "title": "Furnished Two-Level SoMa Loft with Updated Kitchen, In-Unit Laundry & Parking!!!",
+   "address_full": "340 Ritch St #5, San Francisco, CA 94107",
+   "rent": 5500,
+   "beds": 1.0,
+   "baths": 1.5,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/8e7f2844-61a2-4df3-afe9-1b53541d35b7/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     5500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:thehousingguild:7087a479-8d1b-41a5-99ad-610b975a21ae",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/7087a479-8d1b-41a5-99ad-610b975a21ae",
+   "title": "Newly Updated Full-Floor Flat in Central Richmond | 349B 25th Ave",
+   "address_full": "349 25th Ave - B, San Francisco, CA 94121",
+   "rent": 6495,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/ce1fdc0d-b3d1-44d6-9cee-fd1180046075/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     6495
     ]
    ]
   },
