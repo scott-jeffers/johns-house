@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -1725,7 +1725,7 @@
    "source": "appfolio",
    "source_name": "Chandler Properties",
    "url": "https://chandlerproperties.appfolio.com/listings/detail/ec14e649-439d-40e0-bb18-9f9306998758",
-   "title": "Beautiful Top Floor 2 bedroom",
+   "title": "Beautiful Top Floor 2 bedroom/2 bath- Parking Included!",
    "address_full": "340 Baker Street #8, San Francisco, CA 94117",
    "rent": 6795,
    "beds": 2.0,
@@ -1819,44 +1819,6 @@
     [
      "2026-11-29",
      5395
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:chandlerproperties:c59e6349-504f-4036-8e16-0b4b74f128f5",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/c59e6349-504f-4036-8e16-0b4b74f128f5",
-   "title": "Charming Studio in Cow Hollow",
-   "address_full": "1911 Greenwich St. Apt 7, San Francisco, CA 94123",
-   "rent": 2895,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/8d0611d6-f6ab-4d8a-8362-c49b04e0a75b/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     3095
-    ],
-    [
-     "2026-12-04",
-     2895
     ]
    ]
   },
@@ -2057,44 +2019,6 @@
     [
      "2026-12-04",
      5600
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:luminor:5260755f-b2a5-4299-bba2-3a80ed5a0e84",
-   "source": "appfolio",
-   "source_name": "Luminor",
-   "url": "https://luminor.appfolio.com/listings/detail/5260755f-b2a5-4299-bba2-3a80ed5a0e84",
-   "title": "Mid Floor, Sun-Drenched Updated 2-Bedroom Unit on Bustling Taraval Street",
-   "address_full": "1429 Taraval St, San Francisco, CA 94116",
-   "rent": 5495,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 1461,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/luminor/images/1abc06ce-5582-4f98-8342-30d9f393e96f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     5800
-    ],
-    [
-     "2026-12-02",
-     5495
     ]
    ]
   },
@@ -2355,6 +2279,40 @@
    ]
   },
   {
+   "id": "appfolio:amore:1152d86a-3913-490b-b95c-4e05ef67a7a9",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/1152d86a-3913-490b-b95c-4e05ef67a7a9",
+   "title": "Not vacant, roommate replacement only",
+   "address_full": "2165A Filbert Street, San Francisco, CA 94123",
+   "rent": 4600,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 1100,
+   "available": null,
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/3e7338c0-8209-444b-8d40-c966e7ed708a/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-09",
+   "price_history": [
+    [
+     "2026-12-09",
+     4600
+    ]
+   ]
+  },
+  {
    "id": "appfolio:amore:51131af0-5abd-4647-b9c7-01ef9aa50857",
    "source": "appfolio",
    "source_name": "Amore Property Management",
@@ -2441,6 +2399,40 @@
     [
      "2026-11-29",
      3800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:azaripm:037660e4-a866-4e3e-9f8a-a68a48e1993f",
+   "source": "appfolio",
+   "source_name": "azaripm",
+   "url": "https://azaripm.appfolio.com/listings/detail/037660e4-a866-4e3e-9f8a-a68a48e1993f",
+   "title": "Epic REA - Large Renovated Unit in SOMA w/Private Deck",
+   "address_full": "8 Sumner Street, San Francisco, CA 94103",
+   "rent": 4950,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 1000,
+   "available": "1/4/27",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/azaripm/images/d74bde3b-b8aa-44af-ab76-1129347df500/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-09",
+   "price_history": [
+    [
+     "2026-12-09",
+     4950
     ]
    ]
   },
@@ -2777,6 +2769,40 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:8e6bf9ed-5969-445c-b560-2216791e11d2",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/8e6bf9ed-5969-445c-b560-2216791e11d2",
+   "title": "Huge 1-Bedroom w/ Dining Room in the Marina! Laundry On-Site and Parking Option Available!",
+   "address_full": "1585 Beach Street, Unit# 202, San Francisco, CA 94123",
+   "rent": 5595,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/a4b3ab4a-8c0f-46b5-bfb4-6e56fbe0fd2b/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-09",
+   "price_history": [
+    [
+     "2026-12-09",
+     5595
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:3874dcde-54c2-442b-9b91-92a2518d6ce7",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2977,40 +3003,6 @@
     [
      "2026-12-06",
      4095
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:8ba21482-0b85-4e26-999a-7ae6c37ea5f4",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/8ba21482-0b85-4e26-999a-7ae6c37ea5f4",
-   "title": "Newly Remodeled 1BR/1BA w/ Balcony, Laundry On-Site & Parking Option in The Heart of Cow Hollow!",
-   "address_full": "1915 Green Street, #105, San Francisco, CA 94123",
-   "rent": 3395,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 485,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ec627010-f843-495d-85e6-76f44967987a/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-05",
-   "price_history": [
-    [
-     "2026-12-05",
-     3395
     ]
    ]
   },
@@ -3597,40 +3589,6 @@
     [
      "2026-12-03",
      3200
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:improperties:40fefeb9-e9ad-436e-a364-3da89d56d6fd",
-   "source": "appfolio",
-   "source_name": "improperties",
-   "url": "https://improperties.appfolio.com/listings/detail/40fefeb9-e9ad-436e-a364-3da89d56d6fd",
-   "title": "Prime Downtown SF Living | Spacious 1BR/1BA Apartment",
-   "address_full": "960 Market St #1107, San Francisco, CA 94102",
-   "rent": 3995,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 750,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/improperties/images/2e97824f-64a2-4d8c-b7d5-c8e09a9126ae/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     3995
     ]
    ]
   },
@@ -4235,6 +4193,40 @@
    ]
   },
   {
+   "id": "appfolio:skylinepmg:94601bf4-457a-4b43-a84b-2df6fdc63b04",
+   "source": "appfolio",
+   "source_name": "skylinepmg",
+   "url": "https://skylinepmg.appfolio.com/listings/detail/94601bf4-457a-4b43-a84b-2df6fdc63b04",
+   "title": "Updated 1B/1BA Unit in Great Neighborhood with Parking Available To Rent",
+   "address_full": "246 28th Street, #3, San Francisco, CA 94131",
+   "rent": 3500,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 504,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/skylinepmg/images/827ece4a-1c6f-4932-a4ac-49dc8a39a6e8/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-09",
+   "price_history": [
+    [
+     "2026-12-09",
+     3500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:skylinepmg:996cc6ac-2cbc-46c2-b863-2278efccbf25",
    "source": "appfolio",
    "source_name": "skylinepmg",
@@ -4265,40 +4257,6 @@
     [
      "2026-12-04",
      10000
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:tenantplanet:0f2c4f1e-b164-4197-8039-8d75132e578f",
-   "source": "appfolio",
-   "source_name": "tenantplanet",
-   "url": "https://tenantplanet.appfolio.com/listings/detail/0f2c4f1e-b164-4197-8039-8d75132e578f",
-   "title": "Condo for Rent in the Mission District - $5000/mo",
-   "address_full": "555 Bartlett St Unit 310, San Francisco, CA 94110",
-   "rent": 5000,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 885,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/tenantplanet/images/48043ba4-3891-4127-a627-126c213a1135/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-03",
-   "price_history": [
-    [
-     "2026-12-03",
-     5000
     ]
    ]
   },
@@ -4337,6 +4295,74 @@
     [
      "2026-12-08",
      4400
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:tenantplanet:0f2c4f1e-b164-4197-8039-8d75132e578f",
+   "source": "appfolio",
+   "source_name": "tenantplanet",
+   "url": "https://tenantplanet.appfolio.com/listings/detail/0f2c4f1e-b164-4197-8039-8d75132e578f",
+   "title": "Condo for Rent in the Mission District - $5000/mo",
+   "address_full": "555 Bartlett St Unit 310, San Francisco, CA 94110",
+   "rent": 5000,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 885,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/tenantplanet/images/48043ba4-3891-4127-a627-126c213a1135/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-03",
+   "price_history": [
+    [
+     "2026-12-03",
+     5000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:thehousingguild:e7394726-f74d-46b6-a4e0-464cdf22ecc2",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/e7394726-f74d-46b6-a4e0-464cdf22ecc2",
+   "title": "Spacious & Sunny Studio with Walk-In Closet & Eat-In Kitchen!",
+   "address_full": "965 Geary Street # 41, San Francisco, CA 94109",
+   "rent": 2050,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 540,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/e6a03e22-1971-47d0-8f48-dc1f37f8b9bb/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-09",
+   "price_history": [
+    [
+     "2026-12-09",
+     2050
     ]
    ]
   },
@@ -4487,7 +4513,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b",
    "title": "Beautiful Mission District 2-Bedroom with In-Unit Laundry & Updated Kitchen!!!",
    "address_full": "3280 Mission St. - 4, San Francisco, CA 94110",
-   "rent": 4950,
+   "rent": 4750,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": null,
@@ -4515,6 +4541,10 @@
     [
      "2026-12-01",
      4950
+    ],
+    [
+     "2026-12-09",
+     4750
     ]
    ]
   },
@@ -4635,7 +4665,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/2d649992-3766-45c4-b54a-62b7ae1eaaff",
    "title": "Stunning Top-Floor Penthouse with Sweeping City Views!!!",
    "address_full": "750 Van Ness Ave #1304 , San Francisco, CA 94102",
-   "rent": 5850,
+   "rent": 5695,
    "beds": 2.0,
    "baths": 2.0,
    "sqft": 1075,
@@ -4663,51 +4693,21 @@
     [
      "2026-12-01",
      5850
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:4e1e31d3-d2c7-4369-b291-7d42a8370a2b",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/4e1e31d3-d2c7-4369-b291-7d42a8370a2b",
-   "title": "* * * * RENOVATED CORNER STUDIO #34 IN FINANCIAL DISTRICT/ CHINATOWN * * * *",
-   "address_full": "831 Sacramento Street, Unit 34, San Francisco, CA 94108",
-   "rent": 3200,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 235,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/c4056b30-14b3-475a-9853-c1f96ff0a1a9/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
+    ],
     [
-     "2026-11-30",
-     3200
+     "2026-12-09",
+     5695
     ]
    ]
   },
   {
-   "id": "appfolio:valstockmanagement:00d6a6ce-4f56-4dca-b10c-1e27633be257",
+   "id": "appfolio:valstockmanagement:6181de67-8011-4c7b-9b66-bf94bced7baf",
    "source": "appfolio",
    "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/00d6a6ce-4f56-4dca-b10c-1e27633be257",
-   "title": "NEWLY RENOVATED 1BD/1BA | FINANCIAL DISTRICT/CHINATOWN",
-   "address_full": "831 Sacramento Street, Unit 35, San Francisco, CA 94108",
-   "rent": 3450,
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/6181de67-8011-4c7b-9b66-bf94bced7baf",
+   "title": "Updated 1BD/1BA | Chinatown | FiDi",
+   "address_full": "831 Sacramento Street, Unit 49, San Francisco, CA 94108",
+   "rent": 3500,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 300,
@@ -4723,41 +4723,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/b0e7134d-537d-4a4b-a838-acdd5fe15e72/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     3450
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:87063fb1-21a4-4f26-bc35-626dab5b2eab",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/87063fb1-21a4-4f26-bc35-626dab5b2eab",
-   "title": "Newly Renovated corner unit - 1BD/1BA Financial District / Chinatown",
-   "address_full": "831 Sacramento Street, Unit 38, San Francisco, CA 94108",
-   "rent": 3500,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 375,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/f2cff7fb-4a28-4ced-8e05-2ae3aec24cc7/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/67343246-94b2-40be-9c06-0bb1397a8b14/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -4803,13 +4769,47 @@
    ]
   },
   {
-   "id": "appfolio:valstockmanagement:6181de67-8011-4c7b-9b66-bf94bced7baf",
+   "id": "appfolio:valstockmanagement:87063fb1-21a4-4f26-bc35-626dab5b2eab",
    "source": "appfolio",
    "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/6181de67-8011-4c7b-9b66-bf94bced7baf",
-   "title": "Updated 1BD/1BA | Chinatown | FiDi",
-   "address_full": "831 Sacramento Street, Unit 49, San Francisco, CA 94108",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/87063fb1-21a4-4f26-bc35-626dab5b2eab",
+   "title": "Newly Renovated corner unit - 1BD/1BA Financial District / Chinatown",
+   "address_full": "831 Sacramento Street, Unit 38, San Francisco, CA 94108",
    "rent": 3500,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 375,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/f2cff7fb-4a28-4ced-8e05-2ae3aec24cc7/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     3500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:00d6a6ce-4f56-4dca-b10c-1e27633be257",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/00d6a6ce-4f56-4dca-b10c-1e27633be257",
+   "title": "NEWLY RENOVATED 1BD/1BA | FINANCIAL DISTRICT/CHINATOWN",
+   "address_full": "831 Sacramento Street, Unit 35, San Francisco, CA 94108",
+   "rent": 3450,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 300,
@@ -4825,28 +4825,28 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/67343246-94b2-40be-9c06-0bb1397a8b14/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/b0e7134d-537d-4a4b-a838-acdd5fe15e72/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
    "price_history": [
     [
      "2026-11-30",
-     3500
+     3450
     ]
    ]
   },
   {
-   "id": "appfolio:valstockmanagement:b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
+   "id": "appfolio:valstockmanagement:4e1e31d3-d2c7-4369-b291-7d42a8370a2b",
    "source": "appfolio",
    "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
-   "title": "Newly Renovated One-Bedroom w/AC in the heart of SF",
-   "address_full": "2330 1/2 Taylor Street, Unit F, San Francisco, CA 94133",
-   "rent": 5100,
-   "beds": 1.0,
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/4e1e31d3-d2c7-4369-b291-7d42a8370a2b",
+   "title": "* * * * RENOVATED CORNER STUDIO #34 IN FINANCIAL DISTRICT/ CHINATOWN * * * *",
+   "address_full": "831 Sacramento Street, Unit 34, San Francisco, CA 94108",
+   "rent": 3200,
+   "beds": 0.0,
    "baths": 1.0,
-   "sqft": 725,
+   "sqft": 235,
    "available": "NOW",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
@@ -4859,214 +4859,14 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/f63dbe67-1565-4026-91f3-816531a009b5/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/c4056b30-14b3-475a-9853-c1f96ff0a1a9/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
    "price_history": [
     [
      "2026-11-30",
-     5100
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:62b857bd-d366-4da1-a13b-901fcd562e80",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/62b857bd-d366-4da1-a13b-901fcd562e80",
-   "title": "Brand new Renovated Private Room Financial District | North Beach",
-   "address_full": "371 Broadway Street, Unit 204, San Francisco, CA 94133",
-   "rent": 800,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 80,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/e9407085-5e65-4f46-8a27-6447d0bc69b4/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     800
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:034aad5b-3775-450a-b91d-7a0c817ea6c2",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/034aad5b-3775-450a-b91d-7a0c817ea6c2",
-   "title": "Spacious Renovated room in Financial District / North Beach",
-   "address_full": "371 Broadway Street, Unit 211, San Francisco, CA 94133",
-   "rent": 845,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 90,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/1d86a400-f674-4efb-8588-390ef4032d9b/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     845
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:5fd65450-be32-45c7-8a69-5119c82d22e5",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/5fd65450-be32-45c7-8a69-5119c82d22e5",
-   "title": "TOP FLOOR - Renovated Private Room in Financial District / North Beach",
-   "address_full": "371 Broadway Street, Unit 301, San Francisco, CA 94133",
-   "rent": 850,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 80,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/78bd0e17-ccc0-46d7-bb39-73481123cfd9/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     850
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:63006cc4-d737-4bdc-abe6-30134e5a925e",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/63006cc4-d737-4bdc-abe6-30134e5a925e",
-   "title": "Newly Renovated Room | North Beach/FiDi",
-   "address_full": "371 Broadway Street, Unit 305, San Francisco, CA 94133",
-   "rent": 850,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 80,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/cd04e4b7-7ee6-4c76-a6b0-1258952fdc23/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     850
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:a75b23c2-2bf8-4653-aaee-db554f96b208",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/a75b23c2-2bf8-4653-aaee-db554f96b208",
-   "title": "View of the Transamerica Tower from your window | SF | FiDi | North Beach",
-   "address_full": "371 Broadway Street, Unit 307, San Francisco, CA 94133",
-   "rent": 1150,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 80,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/486b0108-e12d-4529-bb3b-3d1819fc5042/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     1150
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:8feb2f93-f6ce-4f15-827b-e39fc38e5af1",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/8feb2f93-f6ce-4f15-827b-e39fc38e5af1",
-   "title": "FRESH & CLEAN Private room in SAFE and VIBRANT neighborhood- Border of Financial District / Chinatown with loads of surrounding amenities!",
-   "address_full": "371 Broadway Street, Unit 309, San Francisco, CA 94133",
-   "rent": 900,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 80,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/bfad6b73-c1f4-41a5-8b06-a5c50b1019d4/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     900
+     3200
     ]
    ]
   },
@@ -5135,6 +4935,270 @@
     [
      "2026-11-30",
      1345
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:bdb11af5-0cbd-471e-98f4-99d675ba2106",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/bdb11af5-0cbd-471e-98f4-99d675ba2106",
+   "title": "Newly Remodeled unit in the Heart of North Beach/Chinatown",
+   "address_full": "1362 Powell Street, Unit 01, San Francisco, CA 94133",
+   "rent": 1400,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 100,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/777e1a75-96ad-45d0-8f11-c6635a0198f2/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-09",
+   "price_history": [
+    [
+     "2026-12-09",
+     1400
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:8feb2f93-f6ce-4f15-827b-e39fc38e5af1",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/8feb2f93-f6ce-4f15-827b-e39fc38e5af1",
+   "title": "FRESH & CLEAN Private room in SAFE and VIBRANT neighborhood- Border of Financial District / Chinatown with loads of surrounding amenities!",
+   "address_full": "371 Broadway Street, Unit 309, San Francisco, CA 94133",
+   "rent": 900,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 80,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/bfad6b73-c1f4-41a5-8b06-a5c50b1019d4/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     900
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:a75b23c2-2bf8-4653-aaee-db554f96b208",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/a75b23c2-2bf8-4653-aaee-db554f96b208",
+   "title": "View of the Transamerica Tower from your window | SF | FiDi | North Beach",
+   "address_full": "371 Broadway Street, Unit 307, San Francisco, CA 94133",
+   "rent": 1150,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 80,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/486b0108-e12d-4529-bb3b-3d1819fc5042/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     1150
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:63006cc4-d737-4bdc-abe6-30134e5a925e",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/63006cc4-d737-4bdc-abe6-30134e5a925e",
+   "title": "Newly Renovated Room | North Beach/FiDi",
+   "address_full": "371 Broadway Street, Unit 305, San Francisco, CA 94133",
+   "rent": 850,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 80,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/cd04e4b7-7ee6-4c76-a6b0-1258952fdc23/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     850
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:5fd65450-be32-45c7-8a69-5119c82d22e5",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/5fd65450-be32-45c7-8a69-5119c82d22e5",
+   "title": "TOP FLOOR - Renovated Private Room in Financial District / North Beach",
+   "address_full": "371 Broadway Street, Unit 301, San Francisco, CA 94133",
+   "rent": 850,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 80,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/78bd0e17-ccc0-46d7-bb39-73481123cfd9/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     850
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:034aad5b-3775-450a-b91d-7a0c817ea6c2",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/034aad5b-3775-450a-b91d-7a0c817ea6c2",
+   "title": "Spacious Renovated room in Financial District / North Beach",
+   "address_full": "371 Broadway Street, Unit 211, San Francisco, CA 94133",
+   "rent": 845,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 90,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/1d86a400-f674-4efb-8588-390ef4032d9b/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     845
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:62b857bd-d366-4da1-a13b-901fcd562e80",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/62b857bd-d366-4da1-a13b-901fcd562e80",
+   "title": "Brand new Renovated Private Room Financial District | North Beach",
+   "address_full": "371 Broadway Street, Unit 204, San Francisco, CA 94133",
+   "rent": 800,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 80,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/e9407085-5e65-4f46-8a27-6447d0bc69b4/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
+   "title": "Newly Renovated One-Bedroom w/AC in the heart of SF",
+   "address_full": "2330 1/2 Taylor Street, Unit F, San Francisco, CA 94133",
+   "rent": 5100,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 725,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/f63dbe67-1565-4026-91f3-816531a009b5/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     5100
     ]
    ]
   },
