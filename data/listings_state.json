@@ -49,6 +49,16 @@
 ]
 ]
 },
+"appfolio:amore:56aca511-3703-4c94-aafb-f3d9ad167035": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"prices": [
+[
+"2026-12-10",
+4100
+]
+]
+},
 "appfolio:amore:935d4833-5a12-44d5-bb4c-a7d6cf0e7252": {
 "first_seen": "2026-11-29",
 "last_seen": "2026-12-10",
@@ -686,6 +696,16 @@
 ]
 ]
 },
+"appfolio:gaetanirealestate:1cc4aee3-08ba-4da8-8313-115096900341": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"prices": [
+[
+"2026-12-10",
+1095
+]
+]
+},
 "appfolio:gaetanirealestate:2e589710-48df-4f1f-995b-8a16638e6f1c": {
 "first_seen": "2026-11-30",
 "last_seen": "2026-11-30",
@@ -713,6 +733,16 @@
 [
 "2026-12-08",
 5495
+]
+]
+},
+"appfolio:gaetanirealestate:3fd2b68b-f44d-44e8-a91c-694d6b16f208": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"prices": [
+[
+"2026-12-10",
+3195
 ]
 ]
 },
@@ -823,6 +853,16 @@
 [
 "2026-12-01",
 3495
+]
+]
+},
+"appfolio:gaetanirealestate:84561b85-4221-46ee-b8f3-241c340348b1": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"prices": [
+[
+"2026-12-10",
+3395
 ]
 ]
 },
@@ -1294,6 +1334,16 @@
 ]
 ]
 },
+"appfolio:luminor:c18eb4a1-bdc0-44e8-914b-840a7d1c3ed0": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"prices": [
+[
+"2026-12-10",
+4500
+]
+]
+},
 "appfolio:luminor:cc5b7bc5-c583-42a6-98a6-fb9c198dcfb7": {
 "first_seen": "2026-11-29",
 "last_seen": "2026-12-10",
@@ -1501,6 +1551,10 @@
 [
 "2026-12-01",
 3050
+],
+[
+"2026-12-10",
+2985
 ]
 ]
 },
@@ -1786,6 +1840,16 @@
 ]
 ]
 },
+"appfolio:vestaassetmgmt:63db3292-6e41-4175-8d24-091b4391b8c5": {
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"prices": [
+[
+"2026-12-10",
+3500
+]
+]
+},
 "appfolio:vestaassetmgmt:94d8dab3-5272-4f53-8a1b-8c428d2fd070": {
 "first_seen": "2026-12-02",
 "last_seen": "2026-12-10",
@@ -1837,6 +1901,10 @@
 [
 "2026-12-02",
 9500
+],
+[
+"2026-12-10",
+9350
 ]
 ]
 },

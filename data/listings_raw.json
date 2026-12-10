@@ -464,138 +464,6 @@
    ]
   },
   {
-   "id": "dahlia:a0W7y00000L0PAPEA3:Studio",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
-   "title": "160 Freelon: Studio \u00b7 Standard Lottery",
-   "address_full": "160 Freelon Street, San Francisco, CA 94107",
-   "rent": 528,
-   "rent_max": 1657,
-   "rent_note": null,
-   "beds": 0,
-   "baths": null,
-   "sqft": 405,
-   "available": "Apply by 2026-11-20",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
-   "affordable": true,
-   "ami_max": 64.0,
-   "units_available": 15.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     528
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000L0PAPEA3:1 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
-   "title": "160 Freelon: 1 BR \u00b7 Standard Lottery",
-   "address_full": "160 Freelon Street, San Francisco, CA 94107",
-   "rent": 1355,
-   "rent_max": 1749,
-   "rent_note": null,
-   "beds": 1,
-   "baths": null,
-   "sqft": 545,
-   "available": "Apply by 2026-11-20",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
-   "affordable": true,
-   "ami_max": 64.0,
-   "units_available": 10.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     1355
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000L0PAPEA3:2 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
-   "title": "160 Freelon: 2 BR \u00b7 Standard Lottery",
-   "address_full": "160 Freelon Street, San Francisco, CA 94107",
-   "rent": 651,
-   "rent_max": 2574,
-   "rent_note": null,
-   "beds": 2,
-   "baths": null,
-   "sqft": 738,
-   "available": "Apply by 2026-11-20",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
-   "affordable": true,
-   "ami_max": 77.0,
-   "units_available": 14.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     651
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000L0PAPEA3:3 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000L0PAPEA3",
-   "title": "160 Freelon: 3 BR \u00b7 Standard Lottery",
-   "address_full": "160 Freelon Street, San Francisco, CA 94107",
-   "rent": 709,
-   "rent_max": 2938,
-   "rent_note": null,
-   "beds": 3,
-   "baths": null,
-   "sqft": 1048,
-   "available": "Apply by 2026-11-20",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L0PAPEA3-4feaf70fbed8a62d8725784cbcb736e2.jpg",
-   "affordable": true,
-   "ami_max": 80.0,
-   "units_available": 18.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     709
-    ]
-   ]
-  },
-  {
    "id": "dahlia:a0W7y00000KAajREAT:1 BR",
    "source": "dahlia",
    "source_name": "DAHLIA (SF affordable housing lottery)",
@@ -1900,6 +1768,40 @@
    ]
   },
   {
+   "id": "appfolio:luminor:c18eb4a1-bdc0-44e8-914b-840a7d1c3ed0",
+   "source": "appfolio",
+   "source_name": "Luminor",
+   "url": "https://luminor.appfolio.com/listings/detail/c18eb4a1-bdc0-44e8-914b-840a7d1c3ed0",
+   "title": "Bright & Spacious 2BR Apartment in Parkside \u2013 Newly Updated with Garage Parking Included!",
+   "address_full": "735 Taraval St. Apt#D, San Francisco, CA 94116",
+   "rent": 4500,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 902,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/luminor/images/e08d11cf-51be-40dc-80bb-ddd6046aadcb/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-10",
+   "price_history": [
+    [
+     "2026-12-10",
+     4500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:luminor:1a714eb1-98a6-4685-8bd6-989d7c45fa05",
    "source": "appfolio",
    "source_name": "Luminor",
@@ -1964,6 +1866,36 @@
     [
      "2026-11-29",
      2700
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:63db3292-6e41-4175-8d24-091b4391b8c5",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/63db3292-6e41-4175-8d24-091b4391b8c5",
+   "title": "Timeless Elegance in the Heart of San Francisco's Marina District",
+   "address_full": "3146 Divisadero Street - #204, San Francisco, CA 94123",
+   "rent": 3500,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 600,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/5da2c266-4394-4038-8477-c0dc14e3a338/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-10",
+   "price_history": [
+    [
+     "2026-12-10",
+     3500
     ]
    ]
   },
@@ -2038,7 +1970,7 @@
    "url": "https://vestaassetmgmt.appfolio.com/listings/detail/ea8bdb4b-2d71-4eb3-b48d-3230a7535f1e",
    "title": "Timeless Victorian Charm in the Heart of the Mission",
    "address_full": "3144 22nd Street, San Francisco, CA 94110",
-   "rent": 9500,
+   "rent": 9350,
    "beds": 4.0,
    "baths": 1.5,
    "sqft": 1711,
@@ -2058,6 +1990,10 @@
     [
      "2026-12-02",
      9500
+    ],
+    [
+     "2026-12-10",
+     9350
     ]
    ]
   },
@@ -2092,36 +2028,6 @@
     [
      "2026-12-02",
      3500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:vestaassetmgmt:e6d982cf-b7a6-4239-a39e-7f8d977c5e4c",
-   "source": "appfolio",
-   "source_name": "Vesta Asset Management",
-   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/e6d982cf-b7a6-4239-a39e-7f8d977c5e4c",
-   "title": "Contemporary Elegance in the Heart of Hayes Valley",
-   "address_full": "388 Fulton Street, #610, San Francisco, CA 94102",
-   "rent": 3200,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/c431ee69-4d7c-4301-9263-fad7bcaf2728/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-01",
-   "price_history": [
-    [
-     "2026-12-01",
-     3200
     ]
    ]
   },
@@ -2186,6 +2092,40 @@
     [
      "2026-11-29",
      3500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amore:56aca511-3703-4c94-aafb-f3d9ad167035",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/56aca511-3703-4c94-aafb-f3d9ad167035",
+   "title": "Rarely Available Marina 1 Bedroom Blocks from Chestnut Street and the Marina Green",
+   "address_full": "2 Cervantes Blvd #201, San Francisco, CA 94123",
+   "rent": 4100,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 825,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/28a71900-5133-4efa-a95f-5912de60c106/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-10",
+   "price_history": [
+    [
+     "2026-12-10",
+     4100
     ]
    ]
   },
@@ -2522,40 +2462,6 @@
    ]
   },
   {
-   "id": "appfolio:baypropertygroup:b63bb53a-b00b-4f23-9d9b-5378d0a1c2f7",
-   "source": "appfolio",
-   "source_name": "baypropertygroup",
-   "url": "https://baypropertygroup.appfolio.com/listings/detail/b63bb53a-b00b-4f23-9d9b-5378d0a1c2f7",
-   "title": "TOTAL REMODEL Bright 1000sf 2BR/1.5BA/1GR USF Apartment AVAILABLE NOW",
-   "address_full": "3030 Turk Blvd. - 01, San Francisco, CA 94118",
-   "rent": 5250,
-   "beds": 2.0,
-   "baths": 1.5,
-   "sqft": 1100,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/baypropertygroup/images/09cbc732-1451-479d-97d0-a33af302fcea/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-03",
-   "price_history": [
-    [
-     "2026-12-03",
-     4795
-    ],
-    [
-     "2026-12-05",
-     5250
-    ]
-   ]
-  },
-  {
    "id": "appfolio:baypropertygroup:54f3430c-f0f1-4447-a755-8b36938e81ba",
    "source": "appfolio",
    "source_name": "baypropertygroup",
@@ -2646,6 +2552,108 @@
     [
      "2026-11-30",
      4000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:1cc4aee3-08ba-4da8-8313-115096900341",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/1cc4aee3-08ba-4da8-8313-115096900341",
+   "title": "Sunny SoMa SRO with Shared Kitchen & On-Site Laundry!",
+   "address_full": "205 9th street, Unit #16, San Francisco, CA 94103",
+   "rent": 1095,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/7bd83019-782b-4d37-bc3e-2e0111f4fb61/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-10",
+   "price_history": [
+    [
+     "2026-12-10",
+     1095
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:3fd2b68b-f44d-44e8-a91c-694d6b16f208",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/3fd2b68b-f44d-44e8-a91c-694d6b16f208",
+   "title": "Newly Remodeled 2 Bedroom w/ Laundry On-Site",
+   "address_full": "743 Polk Street, Unit# 310, San Francisco, CA 94109",
+   "rent": 3195,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/89bd0956-b95f-439a-97d5-d93e2884a81c/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-10",
+   "price_history": [
+    [
+     "2026-12-10",
+     3195
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:84561b85-4221-46ee-b8f3-241c340348b1",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/84561b85-4221-46ee-b8f3-241c340348b1",
+   "title": "Topf Floor, Updated 1 Bedroom with Amazing Views! Check out the Virtual Tour!",
+   "address_full": "1300 Lawton Street - Apt 307, San Francisco, CA 94122",
+   "rent": 3395,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "12/17/26",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/19d4f6b4-c701-4d44-8a27-2f1b090145ab/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-10",
+   "price_history": [
+    [
+     "2026-12-10",
+     3395
     ]
    ]
   },
@@ -3274,44 +3282,6 @@
     [
      "2026-11-30",
      5795
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:95b8b33a-b60d-41a7-a182-89b2db45b517",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/95b8b33a-b60d-41a7-a182-89b2db45b517",
-   "title": "Gorgeous Space, Amazing Location, Stunning Golden Gate Bridge Views!",
-   "address_full": "990 Bay Street, Apt. #603, San Francisco, CA 94109",
-   "rent": 6595,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 1035,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/1f4bda48-14ec-4eb1-9db9-b4d77ea091e0/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     6795
-    ],
-    [
-     "2026-12-05",
-     6595
     ]
    ]
   },
@@ -4164,7 +4134,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/e6a03e22-1971-47d0-8f48-dc1f37f8b9bb/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/61da4244-4aeb-4380-afbe-28fd8a49d1bf/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-09",
@@ -4402,7 +4372,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/1894be15-4c8c-40d0-99fe-1a1044b6ae9c",
    "title": "Charming and Beautiful furnished studio in the Lower Haight!!!",
    "address_full": "735 Waller St., San Francisco, CA 94117",
-   "rent": 3050,
+   "rent": 2985,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": null,
@@ -4430,6 +4400,10 @@
     [
      "2026-12-01",
      3050
+    ],
+    [
+     "2026-12-10",
+     2985
     ]
    ]
   },
@@ -4910,40 +4884,6 @@
     [
      "2026-11-30",
      850
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:034aad5b-3775-450a-b91d-7a0c817ea6c2",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/034aad5b-3775-450a-b91d-7a0c817ea6c2",
-   "title": "Spacious Renovated room in Financial District / North Beach",
-   "address_full": "371 Broadway Street, Unit 211, San Francisco, CA 94133",
-   "rent": 845,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 90,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/1d86a400-f674-4efb-8588-390ef4032d9b/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     845
     ]
    ]
   },
