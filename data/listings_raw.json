@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -1500,6 +1500,40 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:cee3adbe-126a-4701-a268-a483e763361d",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/cee3adbe-126a-4701-a268-a483e763361d",
+   "title": "Charming 1 Bedroom / 1 Bath | First Floor Apartment",
+   "address_full": "2984 Clay Street #1, San Franciso, CA 94115",
+   "rent": 3995,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/1052f0e4-98b2-4132-9045-795526171a67/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-11",
+   "price_history": [
+    [
+     "2026-12-11",
+     3995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1876,7 +1910,7 @@
    "url": "https://vestaassetmgmt.appfolio.com/listings/detail/63db3292-6e41-4175-8d24-091b4391b8c5",
    "title": "Timeless Elegance in the Heart of San Francisco's Marina District",
    "address_full": "3146 Divisadero Street - #204, San Francisco, CA 94123",
-   "rent": 3500,
+   "rent": 3600,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 600,
@@ -1896,6 +1930,10 @@
     [
      "2026-12-10",
      3500
+    ],
+    [
+     "2026-12-11",
+     3600
     ]
    ]
   },
@@ -2096,6 +2134,40 @@
    ]
   },
   {
+   "id": "appfolio:amore:f83eec08-7761-4ed1-a3dc-4f947b05e5a2",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/f83eec08-7761-4ed1-a3dc-4f947b05e5a2",
+   "title": "Fully Remodeled Cow Hollow Studio w/ Dishwasher, Bonus Room",
+   "address_full": "2849 Fillmore Street - A, San Francisco, CA 94123",
+   "rent": 2800,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 355,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/10739a1a-e40f-427b-ae9f-0fe6914fcd4f/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-11",
+   "price_history": [
+    [
+     "2026-12-11",
+     2800
+    ]
+   ]
+  },
+  {
    "id": "appfolio:amore:56aca511-3703-4c94-aafb-f3d9ad167035",
    "source": "appfolio",
    "source_name": "Amore Property Management",
@@ -2268,7 +2340,7 @@
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 315,
-   "available": "1/8/27",
+   "available": "1/10/27",
    "pets": "Cats allowed, Dogs not allowed",
    "pet_flags": {
     "cats": true,
@@ -2794,40 +2866,6 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:86acee21-3ba7-4346-9b3d-f186c8441283",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/86acee21-3ba7-4346-9b3d-f186c8441283",
-   "title": "Large Russian Hill Studio w/ Laundry On-Site & Shared Backyard! Amazing Location!",
-   "address_full": "1229 Chestnut Street, #2, San Francisco, CA 94109",
-   "rent": 3395,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 501,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/5d351e0b-0e4e-4d9f-aef4-8965ad5b5d46/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "price_history": [
-    [
-     "2026-12-08",
-     3395
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:411cc8a1-22bb-420c-9f63-33781aea2091",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2902,7 +2940,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
    "title": "Sutro Heights 2 BR w/ Laundry On-site & Parking Included- close to Ocean Beach!",
    "address_full": "8101 Geary Boulevard #103, San Francisco, CA 94121",
-   "rent": 4895,
+   "rent": 4695,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 726,
@@ -2926,6 +2964,10 @@
     [
      "2026-12-05",
      4895
+    ],
+    [
+     "2026-12-11",
+     4695
     ]
    ]
   },
@@ -2952,7 +2994,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/822c278a-aa48-4922-98b8-303c4db2b415/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/625bb13f-e520-4a4c-94bd-5e4e8b0467c2/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-04",
@@ -2986,7 +3028,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/20370195-f7c0-4849-92ee-aed93ef9c6cd/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/14fb1de5-c236-48e7-97ac-b849f44ff0d3/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-02",
@@ -3020,7 +3062,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/fcde53f3-9355-40a2-aed2-45eceaa154cb/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/a4d21acb-4f08-4c09-b172-0fa57d32f6b8/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3054,7 +3096,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/f65b70f4-7898-4885-8b50-e8eb8cb39303/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0dc1c16a-b51c-44a2-862c-edb3ed151be4/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3092,7 +3134,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/d43a1c89-f85b-49d6-8458-46cfb633ce11/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/2140fc89-7e70-4cb8-a6cf-0b95b3d94f2d/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3134,7 +3176,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/97c175eb-1e40-4244-8be4-ad16291523eb/medium.png",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/daf61707-3197-438c-8131-d2a340f28b33/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3168,7 +3210,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/498e8f52-5629-4da2-8068-c67ec8306849/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/cae82974-7127-4136-ade2-ae1c68ae03c0/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3202,7 +3244,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/14fc6e63-d637-46b6-9325-705a0359b18b/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/4b343896-6765-4935-9497-5b9454d32b0f/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3240,7 +3282,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/7da0c89a-015a-4e67-a9ae-6840bf695dc9/medium.png",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/b959c63e-3c45-429d-b370-72a5b53afb31/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3274,7 +3316,7 @@
     "outdoor": true,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ebaa0547-82f8-4803-a4e5-a45e0bf45fbf/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0051bf3c-9281-4eb0-ab24-afdb0762cd58/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3910,7 +3952,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "12/11/26",
+   "available": "NOW",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,

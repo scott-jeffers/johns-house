@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-10T23:11+00:00",
- "listings": 148,
- "market_rate": 128,
+ "updated_at": "2026-12-11T15:25+00:00",
+ "listings": 149,
+ "market_rate": 129,
  "by_source": {
   "dahlia": 20,
-  "appfolio": 128
+  "appfolio": 129
  },
  "managers": 28,
  "jhx": {
   "m": "2026-11",
-  "v": 164.3
+  "v": 163.9
  },
  "ok": true,
  "problems": []
