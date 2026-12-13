@@ -1394,74 +1394,6 @@
    ]
   },
   {
-   "id": "appfolio:apg:73ce67db-2a5f-46a2-acda-80a86eaaadba",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/73ce67db-2a5f-46a2-acda-80a86eaaadba",
-   "title": "Newer Apartments With Dynamic Roof Deck!",
-   "address_full": "363 6th St, Unit 411, San Francisco, CA 94103",
-   "rent": 2790,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 390,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/40171191-bf73-49ff-9ae0-0a5d6d2f72d8/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "price_history": [
-    [
-     "2026-12-08",
-     2790
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:apg:dfe1dd02-4265-40a3-b51a-f7aad710bb9a",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/dfe1dd02-4265-40a3-b51a-f7aad710bb9a",
-   "title": "Newly Renovated 3 Bedroom 2 Bath in the Bayview",
-   "address_full": "1784 McKinnon Ave, Unit C, San Francisco, CA 94124",
-   "rent": 4495,
-   "beds": 3.0,
-   "baths": 2.0,
-   "sqft": 1000,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/4a05b394-fa93-44c9-a735-84ba9e6cb352/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     4495
-    ]
-   ]
-  },
-  {
    "id": "appfolio:apg:df123dcd-550b-4a8e-91f0-103cf454bdc4",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -2504,6 +2436,44 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
+   "title": "Sutro Heights 2 BR w/ Laundry On-site & Parking Included- close to Ocean Beach!",
+   "address_full": "8101 Geary Boulevard #103, San Francisco, CA 94121",
+   "rent": 4695,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 726,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/28b0d0f4-925e-454d-847f-437333896a95/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-05",
+   "price_history": [
+    [
+     "2026-12-05",
+     4895
+    ],
+    [
+     "2026-12-11",
+     4695
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:a56a5779-eb31-4148-993e-2dbb1177325e",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2806,44 +2776,6 @@
     [
      "2026-12-06",
      4095
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
-   "title": "Sutro Heights 2 BR w/ Laundry On-site & Parking Included- close to Ocean Beach!",
-   "address_full": "8101 Geary Boulevard #103, San Francisco, CA 94121",
-   "rent": 4695,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 726,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0f2ab587-a484-4b14-b6d4-ddf59dd9b86b/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-05",
-   "price_history": [
-    [
-     "2026-12-05",
-     4895
-    ],
-    [
-     "2026-12-11",
-     4695
     ]
    ]
   },
