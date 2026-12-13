@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -672,7 +672,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "12/13/26",
+   "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
@@ -1806,40 +1806,6 @@
    ]
   },
   {
-   "id": "appfolio:luminor:1a714eb1-98a6-4685-8bd6-989d7c45fa05",
-   "source": "appfolio",
-   "source_name": "Luminor",
-   "url": "https://luminor.appfolio.com/listings/detail/1a714eb1-98a6-4685-8bd6-989d7c45fa05",
-   "title": "Spacious Bernal Heights 2BR/2BA with Private Balcony",
-   "address_full": "222 Kingston Street, San Francisco, CA 94110",
-   "rent": 5600,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1252,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/luminor/images/5bf1316a-ff18-487a-8478-e1d36aeb2cc6/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-04",
-   "price_history": [
-    [
-     "2026-12-04",
-     5600
-    ]
-   ]
-  },
-  {
    "id": "appfolio:luminor:cc5b7bc5-c583-42a6-98a6-fb9c198dcfb7",
    "source": "appfolio",
    "source_name": "Luminor",
@@ -1910,7 +1876,7 @@
    "url": "https://vestaassetmgmt.appfolio.com/listings/detail/63db3292-6e41-4175-8d24-091b4391b8c5",
    "title": "Timeless Elegance in the Heart of San Francisco's Marina District",
    "address_full": "3146 Divisadero Street - #204, San Francisco, CA 94123",
-   "rent": 3600,
+   "rent": 3700,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 600,
@@ -1934,6 +1900,10 @@
     [
      "2026-12-11",
      3600
+    ],
+    [
+     "2026-12-13",
+     3700
     ]
    ]
   },
@@ -2008,7 +1978,7 @@
    "url": "https://vestaassetmgmt.appfolio.com/listings/detail/ea8bdb4b-2d71-4eb3-b48d-3230a7535f1e",
    "title": "Timeless Victorian Charm in the Heart of the Mission",
    "address_full": "3144 22nd Street, San Francisco, CA 94110",
-   "rent": 9350,
+   "rent": 9200,
    "beds": 4.0,
    "baths": 1.5,
    "sqft": 1711,
@@ -2032,6 +2002,10 @@
     [
      "2026-12-10",
      9350
+    ],
+    [
+     "2026-12-13",
+     9200
     ]
    ]
   },
@@ -2066,70 +2040,6 @@
     [
      "2026-12-03",
      3200
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:vestaassetmgmt:b6880d94-1abf-4d4f-889e-89b89b6587d2",
-   "source": "appfolio",
-   "source_name": "Vesta Asset Management",
-   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/b6880d94-1abf-4d4f-889e-89b89b6587d2",
-   "title": "A Hidden Gem in San Francisco's Charming Dogpatch",
-   "address_full": "901 Tennessee Street - 402, San Francisco, CA 94107",
-   "rent": 3500,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 396,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/2620a159-7154-450e-ab75-017e86af8b37/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     3500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amore:f83eec08-7761-4ed1-a3dc-4f947b05e5a2",
-   "source": "appfolio",
-   "source_name": "Amore Property Management",
-   "url": "https://amore.appfolio.com/listings/detail/f83eec08-7761-4ed1-a3dc-4f947b05e5a2",
-   "title": "Fully Remodeled Cow Hollow Studio w/ Dishwasher, Bonus Room",
-   "address_full": "2849 Fillmore Street - A, San Francisco, CA 94123",
-   "rent": 2800,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 355,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/amore/images/10739a1a-e40f-427b-ae9f-0fe6914fcd4f/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-11",
-   "price_history": [
-    [
-     "2026-12-11",
-     2800
     ]
    ]
   },
@@ -2496,36 +2406,6 @@
     [
      "2026-12-04",
      7500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:baypropertygroup:5e599677-58ff-4df2-9215-dd9e2d9c1784",
-   "source": "appfolio",
-   "source_name": "baypropertygroup",
-   "url": "https://baypropertygroup.appfolio.com/listings/detail/5e599677-58ff-4df2-9215-dd9e2d9c1784",
-   "title": "UPDATED BRIGHT 950 Sq/Ft 2BR/2BA Top Rear USF Apartment AVAILABLE NOW",
-   "address_full": "3167 Turk Street #3, San Francisco, CA 94118",
-   "rent": 3500,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 950,
-   "available": "2/10/27",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/baypropertygroup/images/6238da9f-8dbc-4164-ba53-63dcca5149dc/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-12",
-   "price_history": [
-    [
-     "2026-12-12",
-     3500
     ]
    ]
   },
