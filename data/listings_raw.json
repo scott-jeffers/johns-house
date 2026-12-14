@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -1096,36 +1096,6 @@
     [
      "2026-11-29",
      15000
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amsires:b8bc2d3a-a2e2-4c90-aec0-42842c57826d",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/b8bc2d3a-a2e2-4c90-aec0-42842c57826d",
-   "title": "Beautiful 3 Bedroom 2 Bath Potrero Hill Home with Private Backyard & 2-Car Garage",
-   "address_full": "507 Potrero Ave, San Francisco, CA 94110",
-   "rent": 14000,
-   "beds": 3.0,
-   "baths": 2.0,
-   "sqft": 1694,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": true,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/0ee203c0-3281-41ed-ae0b-d13b51dd81f6/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     14000
     ]
    ]
   },
@@ -3362,40 +3332,6 @@
     [
      "2026-11-30",
      1500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:lkjrealty:583f68f1-f04c-43ff-873f-aaa117d656ab",
-   "source": "appfolio",
-   "source_name": "lkjrealty",
-   "url": "https://lkjrealty.appfolio.com/listings/detail/583f68f1-f04c-43ff-873f-aaa117d656ab",
-   "title": "Spacious Marina 1bd with Deck and Parking",
-   "address_full": "2300 North Point St - Apt 104, San Francisco, CA 94123",
-   "rent": 5200,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 800,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/lkjrealty/images/d3a14f4b-56a2-48c2-a925-9fbc48257147/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     5200
     ]
    ]
   },
