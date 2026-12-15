@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -464,105 +464,6 @@
    ]
   },
   {
-   "id": "dahlia:a0W7y00000KAajREAT:1 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000KAajREAT",
-   "title": "Luca: 1 BR \u00b7 Standard Lottery",
-   "address_full": "1652 Sunnydale Ave, San Francisco, CA 94134",
-   "rent": 1749,
-   "rent_max": 1749,
-   "rent_note": null,
-   "beds": 1,
-   "baths": null,
-   "sqft": 516,
-   "available": "Apply by 2026-10-23",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000KAajREAT-b5632a86d74473d68cb63dec9acdd02e.jpg",
-   "affordable": true,
-   "ami_max": 60.0,
-   "units_available": 6.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     1749
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000KAajREAT:2 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000KAajREAT",
-   "title": "Luca: 2 BR \u00b7 Standard Lottery",
-   "address_full": "1652 Sunnydale Ave, San Francisco, CA 94134",
-   "rent": 2101,
-   "rent_max": 2101,
-   "rent_note": null,
-   "beds": 2,
-   "baths": null,
-   "sqft": 740,
-   "available": "Apply by 2026-10-23",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000KAajREAT-b5632a86d74473d68cb63dec9acdd02e.jpg",
-   "affordable": true,
-   "ami_max": 60.0,
-   "units_available": 15.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     2101
-    ]
-   ]
-  },
-  {
-   "id": "dahlia:a0W7y00000KAajREAT:3 BR",
-   "source": "dahlia",
-   "source_name": "DAHLIA (SF affordable housing lottery)",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000KAajREAT",
-   "title": "Luca: 3 BR \u00b7 Standard Lottery",
-   "address_full": "1652 Sunnydale Ave, San Francisco, CA 94134",
-   "rent": 2426,
-   "rent_max": 2426,
-   "rent_note": null,
-   "beds": 3,
-   "baths": null,
-   "sqft": 1002,
-   "available": "Apply by 2026-10-23",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000KAajREAT-b5632a86d74473d68cb63dec9acdd02e.jpg",
-   "affordable": true,
-   "ami_max": 60.0,
-   "units_available": 2.0,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     2426
-    ]
-   ]
-  },
-  {
    "id": "dahlia:a0W7y00000JBEBBEA5:1 BR",
    "source": "dahlia",
    "source_name": "DAHLIA (SF affordable housing lottery)",
@@ -684,7 +585,7 @@
     "outdoor": true,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/amsires/images/ce255c65-7277-4bdf-8f92-5c268e207384/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/amsires/images/c570464f-abca-4928-a648-43809400ccdc/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-12",
@@ -804,7 +705,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 525,
-   "available": "12/15/26",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -876,7 +777,7 @@
    "beds": 3.0,
    "baths": 2.0,
    "sqft": 1500,
-   "available": "12/15/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -948,7 +849,7 @@
    "beds": 2.0,
    "baths": 2.0,
    "sqft": 1250,
-   "available": "NOW",
+   "available": "1/1/27",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1160,6 +1061,40 @@
    ]
   },
   {
+   "id": "appfolio:apg:4a50eaf3-adfd-4ffd-8da6-77e99b921248",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/4a50eaf3-adfd-4ffd-8da6-77e99b921248",
+   "title": "Newer Studios with Outdoor Amenities!",
+   "address_full": "345 6th St, Unit 413, San Francisco, CA 94103",
+   "rent": 2720,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 440,
+   "available": "12/16/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/b90e5283-b251-4760-8fe6-d0fa96bbfcb2/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-15",
+   "price_history": [
+    [
+     "2026-12-15",
+     2720
+    ]
+   ]
+  },
+  {
    "id": "appfolio:apg:dd9e1e5e-ec51-4282-aa85-26a124149a8a",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1272,7 +1207,7 @@
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 390,
-   "available": "12/15/26",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1330,40 +1265,6 @@
    ]
   },
   {
-   "id": "appfolio:apg:f9a43842-9257-43ec-b86b-3bbdfe34c01f",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/f9a43842-9257-43ec-b86b-3bbdfe34c01f",
-   "title": "Cute Studio Close to Caltrain!",
-   "address_full": "750 Harrison St, Unit 902, San Francisco, CA 94107-1235",
-   "rent": 2850,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 360,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/58c52821-f6e5-4848-ad0f-fea18b1d4413/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "price_history": [
-    [
-     "2026-12-08",
-     2850
-    ]
-   ]
-  },
-  {
    "id": "appfolio:apg:df123dcd-550b-4a8e-91f0-103cf454bdc4",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1398,6 +1299,40 @@
     [
      "2026-12-08",
      8695
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/2790ba00-91fb-422d-87d6-10b0742c528c",
+   "title": "Studio Apartment on Alamo Square",
+   "address_full": "625 Scott Street #205, San Francisco, CA 94117",
+   "rent": 3895,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d52ff519-f0f6-4d32-bab5-bb694f050ef1/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-15",
+   "price_history": [
+    [
+     "2026-12-15",
+     3895
     ]
    ]
   },
@@ -1466,40 +1401,6 @@
     [
      "2026-12-05",
      6795
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:chandlerproperties:5c8951a4-eefd-43e3-8c2e-d0d5d614b91d",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/5c8951a4-eefd-43e3-8c2e-d0d5d614b91d",
-   "title": "What a Gem! Updated End Unit in Fabulous Location (Pacific Heights)",
-   "address_full": "2890 California Street, #105, San Francisco, CA 94115",
-   "rent": 4695,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/746839b8-2e98-4b7b-a1e2-1b041dcb1f60/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-03",
-   "price_history": [
-    [
-     "2026-12-03",
-     4695
     ]
    ]
   },
@@ -1640,36 +1541,36 @@
    ]
   },
   {
-   "id": "appfolio:gordon:1a7bac92-a3bd-48d6-9764-474ae00ccf03",
+   "id": "appfolio:luminor:8f15a82e-b295-4bb9-b19e-01649729dbd6",
    "source": "appfolio",
-   "source_name": "Gordon Property Management",
-   "url": "https://gordon.appfolio.com/listings/detail/1a7bac92-a3bd-48d6-9764-474ae00ccf03",
-   "title": "Charming Studio in NOPA - Please Contact for Showing Availability!",
-   "address_full": "1364 Grove Street - 07, San Francisco, CA 94117",
-   "rent": 2650,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 304,
+   "source_name": "Luminor",
+   "url": "https://luminor.appfolio.com/listings/detail/8f15a82e-b295-4bb9-b19e-01649729dbd6",
+   "title": "Bright & Spacious 2BR/2BA Flat with Private Balcony and Garage Parking Near Ocean Beach",
+   "address_full": "4242 Irving Street, San Francisco, CA 94122",
+   "rent": 4500,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1050,
    "available": "NOW",
-   "pets": "Cats allowed",
+   "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
-    "cats": true,
-    "dogs": null,
-    "large_dogs": null
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
    },
    "features": {
-    "parking": null,
-    "outdoor": null,
+    "parking": true,
+    "outdoor": true,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gordon/images/483c0f5c-e29c-4c5d-be8c-81913e85f726/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/luminor/images/aaf67891-0cb3-42da-af12-b2513cc6a594/medium.jpg",
    "affordable": false,
    "income_note": null,
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-15",
    "price_history": [
     [
-     "2026-12-02",
-     2650
+     "2026-12-15",
+     4500
     ]
    ]
   },
@@ -2074,6 +1975,40 @@
    ]
   },
   {
+   "id": "appfolio:azaripm:c74cb2e0-821d-4e76-b06a-afa15039f8a8",
+   "source": "appfolio",
+   "source_name": "azaripm",
+   "url": "https://azaripm.appfolio.com/listings/detail/c74cb2e0-821d-4e76-b06a-afa15039f8a8",
+   "title": "Epic REA - Diamond Heights Renovated Unit - Spectacular City Views w/Garage Parking",
+   "address_full": "55 Ora Way #B204, San Francisco, CA 94131",
+   "rent": 4250,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 676,
+   "available": "NOW",
+   "pets": "Cats not allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/azaripm/images/a0da71f1-ef50-4d9c-a84e-85237b4af3ba/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-15",
+   "price_history": [
+    [
+     "2026-12-15",
+     4250
+    ]
+   ]
+  },
+  {
    "id": "appfolio:azaripm:037660e4-a866-4e3e-9f8a-a68a48e1993f",
    "source": "appfolio",
    "source_name": "azaripm",
@@ -2312,17 +2247,17 @@
    ]
   },
   {
-   "id": "appfolio:baypropertygroup:54f3430c-f0f1-4447-a755-8b36938e81ba",
+   "id": "appfolio:baypropertygroup:ccb45807-d2c1-42cc-afaa-26db84296510",
    "source": "appfolio",
    "source_name": "baypropertygroup",
-   "url": "https://baypropertygroup.appfolio.com/listings/detail/54f3430c-f0f1-4447-a755-8b36938e81ba",
-   "title": "TOTAL REMODEL GORGEOUS 1BR/1BA Top Flr Apt LOTs of Natural Light AVAILABLE NOW",
-   "address_full": "1223-1225 44th Avenue - 1223 D, San Francisco, CA 94122",
-   "rent": 3295,
-   "beds": 1.0,
+   "url": "https://baypropertygroup.appfolio.com/listings/detail/ccb45807-d2c1-42cc-afaa-26db84296510",
+   "title": "REMODELED Central SOMA 300sf Studio Steps from Downtown, CalTrain, BART AVAILABLE NOW",
+   "address_full": "195 7th St. #205, San Francisco, CA 94103",
+   "rent": 1895,
+   "beds": 0.0,
    "baths": 1.0,
-   "sqft": 550,
-   "available": "NOW",
+   "sqft": 300,
+   "available": "12/21/26",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2330,14 +2265,14 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/baypropertygroup/images/53640320-3c82-486b-bca8-32434b1d3667/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/baypropertygroup/images/327e1739-0399-4ab6-bb25-3e50456470e0/medium.jpg",
    "affordable": false,
    "income_note": null,
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-15",
    "price_history": [
     [
-     "2026-11-30",
-     3295
+     "2026-12-15",
+     1895
     ]
    ]
   },
@@ -2406,6 +2341,74 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:d768ce09-718a-4557-b222-f3e9149f405c",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/d768ce09-718a-4557-b222-f3e9149f405c",
+   "title": "Gorgeous NOPA 3 Bedroom w/ Laundry On-site",
+   "address_full": "518 Lyon Street, San Francisco, CA 94117",
+   "rent": 6795,
+   "beds": 3.0,
+   "baths": 1.0,
+   "sqft": 993,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/937bad0c-8460-4137-a527-f0aa635e38b9/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-15",
+   "price_history": [
+    [
+     "2026-12-15",
+     6795
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:73a62a77-182f-4902-938c-3a7397447a1c",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/73a62a77-182f-4902-938c-3a7397447a1c",
+   "title": "Charming Studio w/ Laundry On-Site in Lower Nob Hill!",
+   "address_full": "1167 Bush St., Unit# 606, San Francisco, CA 94109",
+   "rent": 2995,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/4c332c77-9317-45be-829d-9422f746434d/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-15",
+   "price_history": [
+    [
+     "2026-12-15",
+     2995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2428,7 +2431,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/28b0d0f4-925e-454d-847f-437333896a95/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ae8ef155-961f-4b03-b7aa-8b713aaf9a04/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-05",
@@ -2546,47 +2549,13 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:84561b85-4221-46ee-b8f3-241c340348b1",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/84561b85-4221-46ee-b8f3-241c340348b1",
-   "title": "Topf Floor, Updated 1 Bedroom with Amazing Views! Check out the Virtual Tour!",
-   "address_full": "1300 Lawton Street - Apt 307, San Francisco, CA 94122",
-   "rent": 3395,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "12/17/26",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/19d4f6b4-c701-4d44-8a27-2f1b090145ab/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-10",
-   "price_history": [
-    [
-     "2026-12-10",
-     3395
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:8e6bf9ed-5969-445c-b560-2216791e11d2",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/8e6bf9ed-5969-445c-b560-2216791e11d2",
    "title": "Huge 1-Bedroom w/ Dining Room in the Marina! Laundry On-Site and Parking Option Available!",
    "address_full": "1585 Beach Street, Unit# 202, San Francisco, CA 94123",
-   "rent": 5595,
+   "rent": 5395,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
@@ -2610,6 +2579,10 @@
     [
      "2026-12-09",
      5595
+    ],
+    [
+     "2026-12-15",
+     5395
     ]
    ]
   },
@@ -2654,7 +2627,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/c42af15d-c470-43a1-9f99-9aff1644f911",
    "title": "Spacious 3-Bedroom w/ Laundry On-Site and parking included in Duboce Triangle | Nearby Parks, Shops, Dining and Transit!",
    "address_full": "98 Castro St., San Francisco, CA 94114",
-   "rent": 8890,
+   "rent": 8390,
    "beds": 3.0,
    "baths": 1.0,
    "sqft": 1336,
@@ -2678,6 +2651,10 @@
     [
      "2026-12-04",
      8890
+    ],
+    [
+     "2026-12-15",
+     8390
     ]
    ]
   },
@@ -2756,7 +2733,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/0f6975d2-f3d0-49f9-bcc2-386da93c011d",
    "title": "Freshly Painted & Clean One Bedroom Near Polk Street! Laundry On-Site & Parking Included!",
    "address_full": "1730 Sacramento Street, 07, San Francisco, CA 94109",
-   "rent": 4595,
+   "rent": 4395,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 452,
@@ -2772,7 +2749,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/625bb13f-e520-4a4c-94bd-5e4e8b0467c2/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/822c278a-aa48-4922-98b8-303c4db2b415/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-04",
@@ -2780,6 +2757,10 @@
     [
      "2026-12-04",
      4595
+    ],
+    [
+     "2026-12-15",
+     4395
     ]
    ]
   },
@@ -2824,7 +2805,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/fbc24d1b-4b24-435f-bab0-2f73c8586b66",
    "title": "Newly Renovated One-Bedroom w/ Laundry On-Site | SOMA",
    "address_full": "906 Howard, Unit #502, San Francisco, CA 94103",
-   "rent": 3595,
+   "rent": 3395,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 584,
@@ -2852,6 +2833,10 @@
     [
      "2026-12-01",
      3595
+    ],
+    [
+     "2026-12-15",
+     3395
     ]
    ]
   },
@@ -3044,7 +3029,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/e035f04d-1cba-40e6-8f36-25ac84ab505c",
    "title": "Updated 2BR Apartment Across from Panhandle | In-Unit Laundry & Shared Yard!",
    "address_full": "1555 Oak Street, 03, San Francisco, CA 94117",
-   "rent": 5795,
+   "rent": 5495,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 603,
@@ -3068,6 +3053,10 @@
     [
      "2026-11-30",
      5795
+    ],
+    [
+     "2026-12-15",
+     5495
     ]
    ]
   },
@@ -4030,7 +4019,7 @@
    "beds": 2.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "12/15/26",
+   "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
