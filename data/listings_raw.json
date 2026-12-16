@@ -2,6 +2,62 @@
  "fetched": "2026-12-16",
  "listings": [
   {
+   "id": "dahlia:a0W7y00000LJEZREA5:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LJEZREA5",
+   "title": "Turk and Eddy Apartments Waitlist: Studio \u00b7 Waitlist Listing",
+   "address_full": "165 Turk St. and 249 Eddy St., San Francisco, CA 94102",
+   "rent": null,
+   "rent_max": null,
+   "rent_note": "30% of income",
+   "beds": 0,
+   "baths": null,
+   "sqft": 437,
+   "available": "Apply by 2027-01-07",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LJEZREA5-7bd51225ea2631058303dc78412069ac.jpg",
+   "affordable": true,
+   "ami_max": 50.0,
+   "units_available": 1.0,
+   "first_seen": "2026-12-16",
+   "price_history": []
+  },
+  {
+   "id": "dahlia:a0W7y00000LJEZREA5:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LJEZREA5",
+   "title": "Turk and Eddy Apartments Waitlist: 1 BR \u00b7 Waitlist Listing",
+   "address_full": "165 Turk St. and 249 Eddy St., San Francisco, CA 94102",
+   "rent": null,
+   "rent_max": null,
+   "rent_note": "30% of income",
+   "beds": 1,
+   "baths": null,
+   "sqft": null,
+   "available": "Apply by 2027-01-07",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LJEZREA5-7bd51225ea2631058303dc78412069ac.jpg",
+   "affordable": true,
+   "ami_max": 50.0,
+   "units_available": 0.0,
+   "first_seen": "2026-12-16",
+   "price_history": []
+  },
+  {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
    "source": "dahlia",
    "source_name": "DAHLIA (SF affordable housing lottery)",
@@ -937,36 +993,6 @@
    ]
   },
   {
-   "id": "appfolio:amsires:ec2184fc-2fe3-479d-9494-9e115a862202",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/ec2184fc-2fe3-479d-9494-9e115a862202",
-   "title": "AVAILABLE NOW! 4 Bedroom/3 Bath Single Family Home in Bernal Heights - AMSI/Mo Couture",
-   "address_full": "44 Bradford Street, San Francisco, CA 94110",
-   "rent": 15000,
-   "beds": 4.0,
-   "baths": 3.0,
-   "sqft": 2226,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/58e3c429-2646-4879-9cbf-44375215cb1a/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     15000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:amsires:579020cd-0426-4648-a036-c8a804312b5e",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -1520,10 +1546,14 @@
    "rent": 4200,
    "beds": 1.0,
    "baths": 1.0,
-   "sqft": 539,
+   "sqft": 532,
    "available": "12/20/26",
-   "pets": null,
-   "pet_flags": null,
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
    "features": {
     "parking": null,
     "outdoor": null,
@@ -2345,40 +2375,6 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:d768ce09-718a-4557-b222-f3e9149f405c",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/d768ce09-718a-4557-b222-f3e9149f405c",
-   "title": "Gorgeous NOPA 3 Bedroom w/ Laundry On-site",
-   "address_full": "518 Lyon Street, San Francisco, CA 94117",
-   "rent": 6795,
-   "beds": 3.0,
-   "baths": 1.0,
-   "sqft": 993,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/937bad0c-8460-4137-a527-f0aa635e38b9/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-15",
-   "price_history": [
-    [
-     "2026-12-15",
-     6795
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:73a62a77-182f-4902-938c-3a7397447a1c",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2841,48 +2837,6 @@
     [
      "2026-12-15",
      3395
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:f6800e4a-63b5-4ed8-af98-1a900450628e",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/f6800e4a-63b5-4ed8-af98-1a900450628e",
-   "title": "Gorgeous 2BR w/ Laundry On-Site on Polk St! Russian Hill",
-   "address_full": "2433 Polk St., 03, San Francisco, CA 94109",
-   "rent": 5995,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/2140fc89-7e70-4cb8-a6cf-0b95b3d94f2d/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     6495
-    ],
-    [
-     "2026-12-01",
-     6295
-    ],
-    [
-     "2026-12-07",
-     5995
     ]
    ]
   },
@@ -3835,6 +3789,40 @@
     [
      "2026-12-03",
      5000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:thehousingguild:3096ea0b-44f8-48ea-9b14-fbf9c3d06d94",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/3096ea0b-44f8-48ea-9b14-fbf9c3d06d94",
+   "title": "Modern 3BD/2BA Condo with Private View Deck & Parking \u2013 101 Oak Court, Daly City!!!",
+   "address_full": "101 Oak Court, Daly City, CA 94104",
+   "rent": 4795,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/8c026a96-9f7f-41e9-8b8e-70baec481f02/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-16",
+   "price_history": [
+    [
+     "2026-12-16",
+     4795
     ]
    ]
   },

@@ -1792,6 +1792,16 @@
 ]
 ]
 },
+"appfolio:thehousingguild:3096ea0b-44f8-48ea-9b14-fbf9c3d06d94": {
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"prices": [
+[
+"2026-12-16",
+4795
+]
+]
+},
 "appfolio:thehousingguild:7087a479-8d1b-41a5-99ad-610b975a21ae": {
 "first_seen": "2026-12-08",
 "last_seen": "2026-12-16",
@@ -2385,6 +2395,16 @@
 1366
 ]
 ]
+},
+"dahlia:a0W7y00000LJEZREA5:1 BR": {
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"prices": []
+},
+"dahlia:a0W7y00000LJEZREA5:Studio": {
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"prices": []
 },
 "dahlia:a0W7y00000LWcPREA1:1 BR": {
 "first_seen": "2026-12-02",
