@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "listings": [
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -563,40 +563,6 @@
    ]
   },
   {
-   "id": "appfolio:amsires:d23e09ea-511c-40fa-8092-55d01a1f5309",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/d23e09ea-511c-40fa-8092-55d01a1f5309",
-   "title": "Recently Updated 1BR/1BA in Sunny Eastern Mission \u2014 Garage Parking & Yard!",
-   "address_full": "2783 22nd St #B - LT222783B (DOWN), San Francisco, CA 94110",
-   "rent": 2795,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/c570464f-abca-4928-a648-43809400ccdc/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-12",
-   "price_history": [
-    [
-     "2026-12-12",
-     2795
-    ]
-   ]
-  },
-  {
    "id": "appfolio:amsires:c6a661aa-a971-4447-b1a7-51917753373c",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -1061,6 +1027,40 @@
    ]
   },
   {
+   "id": "appfolio:apg:a9c2fc8d-2436-4cdd-aae8-74349c109b0b",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/a9c2fc8d-2436-4cdd-aae8-74349c109b0b",
+   "title": "Cozy 3 Bedroom 2 Bath in Oceanview with Washer/Dryer!",
+   "address_full": "182 Montana St, San Francisco, CA 94122",
+   "rent": 4950,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1300,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/2e796c52-7e1a-443d-8487-0c263085b1da/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-08",
+   "price_history": [
+    [
+     "2026-12-08",
+     4950
+    ]
+   ]
+  },
+  {
    "id": "appfolio:apg:4a50eaf3-adfd-4ffd-8da6-77e99b921248",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1071,7 +1071,7 @@
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 440,
-   "available": "12/16/26",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1125,40 +1125,6 @@
     [
      "2026-12-12",
      3940
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:apg:a9c2fc8d-2436-4cdd-aae8-74349c109b0b",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/a9c2fc8d-2436-4cdd-aae8-74349c109b0b",
-   "title": "Cozy 3 Bedroom 2 Bath in Oceanview with Washer/Dryer!",
-   "address_full": "182 Montana St, San Francisco, CA 94122",
-   "rent": 4950,
-   "beds": 3.0,
-   "baths": 2.0,
-   "sqft": 1300,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/2e796c52-7e1a-443d-8487-0c263085b1da/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "price_history": [
-    [
-     "2026-12-08",
-     4950
     ]
    ]
   },
@@ -1303,6 +1269,40 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:c9d4c48e-f2b5-4752-8187-e5fda9cb1eca",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/c9d4c48e-f2b5-4752-8187-e5fda9cb1eca",
+   "title": "1 Bed/1 Bath near Alamo Square | Parking, Webpass internet included | Private Patio",
+   "address_full": "1816 Eddy Street, #104, San Francisco, CA 94115",
+   "rent": 3995,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/5120cb4d-6d98-474e-95b0-b9644cae9b9e/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-16",
+   "price_history": [
+    [
+     "2026-12-16",
+     3995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1337,47 +1337,13 @@
    ]
   },
   {
-   "id": "appfolio:chandlerproperties:cee3adbe-126a-4701-a268-a483e763361d",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/cee3adbe-126a-4701-a268-a483e763361d",
-   "title": "Charming 1 Bedroom / 1 Bath | First Floor Apartment",
-   "address_full": "2984 Clay Street #1, San Franciso, CA 94115",
-   "rent": 3995,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/1052f0e4-98b2-4132-9045-795526171a67/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-11",
-   "price_history": [
-    [
-     "2026-12-11",
-     3995
-    ]
-   ]
-  },
-  {
    "id": "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758",
    "source": "appfolio",
    "source_name": "Chandler Properties",
    "url": "https://chandlerproperties.appfolio.com/listings/detail/ec14e649-439d-40e0-bb18-9f9306998758",
    "title": "Beautiful Top Floor 2 bedroom/2 bath- Parking Included!",
    "address_full": "340 Baker Street #8, San Francisco, CA 94117",
-   "rent": 6795,
+   "rent": 6495,
    "beds": 2.0,
    "baths": 2.0,
    "sqft": null,
@@ -1401,6 +1367,10 @@
     [
      "2026-12-05",
      6795
+    ],
+    [
+     "2026-12-16",
+     6495
     ]
    ]
   },
@@ -1537,6 +1507,36 @@
     [
      "2026-12-08",
      3595
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:luminor:340b497d-1f52-455d-96e0-6a9f4e90c549",
+   "source": "appfolio",
+   "source_name": "Luminor",
+   "url": "https://luminor.appfolio.com/listings/detail/340b497d-1f52-455d-96e0-6a9f4e90c549",
+   "title": "Charming Mission Dolores One-Bedroom with in-unit Laundry!",
+   "address_full": "3410 22nd St. #9, San Francisco, CA 94110",
+   "rent": 4200,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 539,
+   "available": "12/20/26",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/luminor/images/d67f984a-f2cb-4d35-a0f3-e81215b9f0f4/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-16",
+   "price_history": [
+    [
+     "2026-12-16",
+     4200
     ]
    ]
   },
@@ -1741,36 +1741,6 @@
     [
      "2026-12-08",
      6200
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:vestaassetmgmt:474eb029-e05d-4314-867f-a3a6ee6891c0",
-   "source": "appfolio",
-   "source_name": "Vesta Asset Management",
-   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/474eb029-e05d-4314-867f-a3a6ee6891c0",
-   "title": "A Hidden Gem in San Francisco's Charming Dogpatch",
-   "address_full": "901 Tennessee Street - 302, San Francisco, CA 94107",
-   "rent": 3500,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 380,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/f6750677-8194-45ce-9639-d9967bc9115c/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-04",
-   "price_history": [
-    [
-     "2026-12-04",
-     3500
     ]
    ]
   },
@@ -2341,6 +2311,40 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:3218cc76-5653-408f-b7e8-24e0fb042b13",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/3218cc76-5653-408f-b7e8-24e0fb042b13",
+   "title": "SoMa SRO with Shared Kitchen & On-Site Laundry!",
+   "address_full": "205 9th street, Unit #18, San Francisco, CA 94103",
+   "rent": 1395,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/2d298894-b405-43e0-be57-48e711d1c8be/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-16",
+   "price_history": [
+    [
+     "2026-12-16",
+     1395
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:d768ce09-718a-4557-b222-f3e9149f405c",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2397,7 +2401,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/4c332c77-9317-45be-829d-9422f746434d/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/21082e0a-4a31-4809-ac2a-15e875f27f82/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-15",
@@ -2957,7 +2961,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/926671e6-bbe4-47f5-b5d0-21acb0c6a251",
    "title": "Russian Hill 2 BR Apartment w/ Remodeled Kitchen & Parking Available",
    "address_full": "990 Bay Street, Apt. #103, San Francisco, CA 94109",
-   "rent": 6295,
+   "rent": 6195,
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 1035,
@@ -2985,6 +2989,10 @@
     [
      "2026-12-05",
      6295
+    ],
+    [
+     "2026-12-16",
+     6195
     ]
    ]
   },
@@ -3071,7 +3079,7 @@
    "beds": 2.0,
    "baths": 1.0,
    "sqft": 1180,
-   "available": "12/16/26",
+   "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
@@ -3659,7 +3667,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "NOW",
+   "available": "12/20/26",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -3671,7 +3679,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/8cd2f0af-d637-42ef-950b-297db8607d10/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/c57073cb-c518-49a1-bfb9-27637e9881ed/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -4305,40 +4313,6 @@
     [
      "2026-11-30",
      3500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:00d6a6ce-4f56-4dca-b10c-1e27633be257",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/00d6a6ce-4f56-4dca-b10c-1e27633be257",
-   "title": "NEWLY RENOVATED 1BD/1BA | FINANCIAL DISTRICT/CHINATOWN",
-   "address_full": "831 Sacramento Street, Unit 35, San Francisco, CA 94108",
-   "rent": 3450,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 300,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/b0e7134d-537d-4a4b-a838-acdd5fe15e72/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     3450
     ]
    ]
   },
