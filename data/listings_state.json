@@ -39,6 +39,16 @@
 ]
 ]
 },
+"appfolio:amore:4e63bd29-e514-474b-bfe7-dcee4fb1500f": {
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"prices": [
+[
+"2026-12-17",
+3200
+]
+]
+},
 "appfolio:amore:51131af0-5abd-4647-b9c7-01ef9aa50857": {
 "first_seen": "2026-12-08",
 "last_seen": "2026-12-09",
@@ -742,7 +752,7 @@
 },
 "appfolio:chandlerproperties:cee3adbe-126a-4701-a268-a483e763361d": {
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-17",
 "prices": [
 [
 "2026-12-11",
@@ -1173,6 +1183,16 @@
 [
 "2026-11-30",
 8100
+]
+]
+},
+"appfolio:gaetanirealestate:ed3b6b87-97d6-4724-98c0-363e7d7b10f7": {
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"prices": [
+[
+"2026-12-17",
+2895
 ]
 ]
 },

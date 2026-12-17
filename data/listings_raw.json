@@ -1287,6 +1287,40 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:cee3adbe-126a-4701-a268-a483e763361d",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/cee3adbe-126a-4701-a268-a483e763361d",
+   "title": "Charming 1 Bedroom / 1 Bath | First Floor Apartment",
+   "address_full": "2984 Clay Street #1, San Franciso, CA 94115",
+   "rent": 3995,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/1052f0e4-98b2-4132-9045-795526171a67/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-11",
+   "price_history": [
+    [
+     "2026-12-11",
+     3995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:e8b24d56-e21d-496c-80e0-4de922af6ae1",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1877,21 +1911,21 @@
    ]
   },
   {
-   "id": "appfolio:amore:b39dafb2-6d88-45ae-b12c-35244a8cdd1f",
+   "id": "appfolio:amore:4e63bd29-e514-474b-bfe7-dcee4fb1500f",
    "source": "appfolio",
    "source_name": "Amore Property Management",
-   "url": "https://amore.appfolio.com/listings/detail/b39dafb2-6d88-45ae-b12c-35244a8cdd1f",
-   "title": "Top Floor, Amazing Location 1BR Blocks from Mission Dolores, Castro",
-   "address_full": "3538 18th Street #7, San Francisco, CA 94110",
-   "rent": 3800,
-   "beds": 1.0,
+   "url": "https://amore.appfolio.com/listings/detail/4e63bd29-e514-474b-bfe7-dcee4fb1500f",
+   "title": "Amazing Location Studio Blocks From Alamo Square Park",
+   "address_full": "1700 Golden Gate Avenue #26, San Francisco, CA 94115",
+   "rent": 3200,
+   "beds": 0.0,
    "baths": 1.0,
-   "sqft": 700,
+   "sqft": 473,
    "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
+   "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
-    "cats": false,
-    "dogs": false,
+    "cats": true,
+    "dogs": true,
     "large_dogs": false
    },
    "features": {
@@ -1899,14 +1933,14 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/amore/images/ce187dd6-f318-4fec-8eec-6629f3e3f8aa/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/amore/images/0d795d6a-86bc-4e19-a85f-1587362f0f3e/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-17",
    "price_history": [
     [
      "2026-12-17",
-     3800
+     3200
     ]
    ]
   },
@@ -2375,6 +2409,40 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:ed3b6b87-97d6-4724-98c0-363e7d7b10f7",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/ed3b6b87-97d6-4724-98c0-363e7d7b10f7",
+   "title": "Charming Studio w/ Laundry On-Site in Lower Nob Hill!",
+   "address_full": "1167 Bush St., Unit# 204, San Francisco, CA 94109",
+   "rent": 2895,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/b196c3ca-03c6-4356-b545-423b8aa3a2d9/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-17",
+   "price_history": [
+    [
+     "2026-12-17",
+     2895
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:84c36ae5-a915-4e31-a4ff-8bf6b72f02a2",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2477,44 +2545,6 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/5a53e69c-f899-47a3-9fc7-ad01bf1fea63",
-   "title": "Sutro Heights 2 BR w/ Laundry On-site & Parking Included- close to Ocean Beach!",
-   "address_full": "8101 Geary Boulevard #103, San Francisco, CA 94121",
-   "rent": 4695,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 726,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ae8ef155-961f-4b03-b7aa-8b713aaf9a04/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-05",
-   "price_history": [
-    [
-     "2026-12-05",
-     4895
-    ],
-    [
-     "2026-12-11",
-     4695
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:a56a5779-eb31-4148-993e-2dbb1177325e",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2579,40 +2609,6 @@
     [
      "2026-12-10",
      1095
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:3fd2b68b-f44d-44e8-a91c-694d6b16f208",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/3fd2b68b-f44d-44e8-a91c-694d6b16f208",
-   "title": "Newly Remodeled 2 Bedroom w/ Laundry On-Site",
-   "address_full": "743 Polk Street, Unit# 310, San Francisco, CA 94109",
-   "rent": 3195,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/89bd0956-b95f-439a-97d5-d93e2884a81c/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-10",
-   "price_history": [
-    [
-     "2026-12-10",
-     3195
     ]
    ]
   },
