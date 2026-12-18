@@ -791,7 +791,7 @@
    "beds": 3.0,
    "baths": 2.0,
    "sqft": 1500,
-   "available": "NOW",
+   "available": "1/1/27",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -1601,6 +1601,36 @@
    ]
   },
   {
+   "id": "appfolio:gordon:aa5d126b-ef5b-4dc5-aeb3-9ad895913eaa",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/aa5d126b-ef5b-4dc5-aeb3-9ad895913eaa",
+   "title": "Spacious Three Bedroom Home in Forest Knolls - Please Contact for Showing Availability!",
+   "address_full": "170 Oak Park Drive, San Francisco, CA 94131",
+   "rent": 7800,
+   "beds": 3.0,
+   "baths": 3.0,
+   "sqft": 1433,
+   "available": "12/19/26",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/e5bd9b25-3c89-4cf3-a060-261713061f27/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     7800
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gordon:7ce01bae-dd2f-420f-afee-475507c76aef",
    "source": "appfolio",
    "source_name": "Gordon Property Management",
@@ -1941,74 +1971,6 @@
     [
      "2026-12-03",
      3200
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amore:4e63bd29-e514-474b-bfe7-dcee4fb1500f",
-   "source": "appfolio",
-   "source_name": "Amore Property Management",
-   "url": "https://amore.appfolio.com/listings/detail/4e63bd29-e514-474b-bfe7-dcee4fb1500f",
-   "title": "Amazing Location Studio Blocks From Alamo Square Park",
-   "address_full": "1700 Golden Gate Avenue #26, San Francisco, CA 94115",
-   "rent": 3200,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 473,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amore/images/0d795d6a-86bc-4e19-a85f-1587362f0f3e/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-17",
-   "price_history": [
-    [
-     "2026-12-17",
-     3200
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amore:56aca511-3703-4c94-aafb-f3d9ad167035",
-   "source": "appfolio",
-   "source_name": "Amore Property Management",
-   "url": "https://amore.appfolio.com/listings/detail/56aca511-3703-4c94-aafb-f3d9ad167035",
-   "title": "Rarely Available Marina 1 Bedroom Blocks from Chestnut Street and the Marina Green",
-   "address_full": "2 Cervantes Blvd #201, San Francisco, CA 94123",
-   "rent": 4100,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 825,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amore/images/28a71900-5133-4efa-a95f-5912de60c106/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-10",
-   "price_history": [
-    [
-     "2026-12-10",
-     4100
     ]
    ]
   },
@@ -2385,7 +2347,7 @@
    "url": "https://baypropertygroup.appfolio.com/listings/detail/75a7cca0-485c-43a3-a778-fb860fe74424",
    "title": "UPDATED BRIGHT Top Floor 1BR/1BA 650sf Marina Flat Steps from Presidio, Chesnut, Union St. AVAILABLE NOW",
    "address_full": "3133-3137 Broderick St. - 3137 #1, San Francisco, CA 94123",
-   "rent": 4995,
+   "rent": 4750,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 650,
@@ -2405,6 +2367,10 @@
     [
      "2026-11-30",
      4995
+    ],
+    [
+     "2026-12-18",
+     4750
     ]
    ]
   },
@@ -2809,7 +2775,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/6a253758-56ef-40fb-8b3a-9e640ec418b7/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/189010fc-62ba-4d4b-b68e-3232d39ec733/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-06",
@@ -3739,6 +3705,78 @@
    ]
   },
   {
+   "id": "appfolio:peakrealtygroup:93267c2c-6e1a-40a1-aed6-a0de9d5a331e",
+   "source": "appfolio",
+   "source_name": "peakrealtygroup",
+   "url": "https://peakrealtygroup.appfolio.com/listings/detail/93267c2c-6e1a-40a1-aed6-a0de9d5a331e",
+   "title": "Spacious Marina One-Bedroom Near the Waterfront | 3655 Broderick St. #201",
+   "address_full": "3655 Broderick Street, Unit 201, San Francisco, CA 94123",
+   "rent": 5300,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": null,
+    "large_dogs": null
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/peakrealtygroup/images/fb44cef4-007c-4d95-a42d-e94a7ac2ab7f/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     5300
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:ralstonmgmt:016eb823-57f7-4990-a5ea-a3ecb6c0486f",
+   "source": "appfolio",
+   "source_name": "ralstonmgmt",
+   "url": "https://ralstonmgmt.appfolio.com/listings/detail/016eb823-57f7-4990-a5ea-a3ecb6c0486f",
+   "title": "Gorgeous Russian Hill 1-Bedroom Corner Unit - Garage Parking Available!",
+   "address_full": "1304 Lombard Street, #04, San Francisco, CA 94109",
+   "rent": 4995,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "12/20/26",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/c57073cb-c518-49a1-bfb9-27637e9881ed/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     5195
+    ],
+    [
+     "2026-12-03",
+     4995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:skylinepmg:996cc6ac-2cbc-46c2-b863-2278efccbf25",
    "source": "appfolio",
    "source_name": "skylinepmg",
@@ -4181,7 +4219,7 @@
    "url": "https://thehousingguild.appfolio.com/listings/detail/b9f1a85f-f46d-431f-8a6b-dcd32599b98d",
    "title": "ADORABLE, TOP FLOOR NOB HILL ONE BEDROOM!!!",
    "address_full": "1332 California St - 10, San Francisco, CA 94109",
-   "rent": 3650,
+   "rent": 3550,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
@@ -4209,6 +4247,10 @@
     [
      "2026-12-01",
      3650
+    ],
+    [
+     "2026-12-18",
+     3550
     ]
    ]
   },
