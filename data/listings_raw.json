@@ -3739,44 +3739,6 @@
    ]
   },
   {
-   "id": "appfolio:ralstonmgmt:016eb823-57f7-4990-a5ea-a3ecb6c0486f",
-   "source": "appfolio",
-   "source_name": "ralstonmgmt",
-   "url": "https://ralstonmgmt.appfolio.com/listings/detail/016eb823-57f7-4990-a5ea-a3ecb6c0486f",
-   "title": "Gorgeous Russian Hill 1-Bedroom Corner Unit - Garage Parking Available!",
-   "address_full": "1304 Lombard Street, #04, San Francisco, CA 94109",
-   "rent": 4995,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "12/20/26",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/c57073cb-c518-49a1-bfb9-27637e9881ed/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     5195
-    ],
-    [
-     "2026-12-03",
-     4995
-    ]
-   ]
-  },
-  {
    "id": "appfolio:skylinepmg:996cc6ac-2cbc-46c2-b863-2278efccbf25",
    "source": "appfolio",
    "source_name": "skylinepmg",

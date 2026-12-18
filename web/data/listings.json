@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 140,
+ "count": 139,
  "john_building": {
   "v": 2,
   "graded": "2026-12-14",
@@ -6223,66 +6223,6 @@
     "bartMin": 28,
     "muniStops": 13,
     "flood": "X"
-   }
-  },
-  {
-   "id": "appfolio:ralstonmgmt:016eb823-57f7-4990-a5ea-a3ecb6c0486f",
-   "source": "appfolio",
-   "source_name": "ralstonmgmt",
-   "url": "https://ralstonmgmt.appfolio.com/listings/detail/016eb823-57f7-4990-a5ea-a3ecb6c0486f",
-   "title": "Gorgeous Russian Hill 1-Bedroom Corner Unit - Garage Parking Available!",
-   "address_full": "1304 Lombard Street, #04, San Francisco, CA 94109",
-   "rent": 4995,
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "available": "12/20/26",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/ralstonmgmt/images/c57073cb-c518-49a1-bfb9-27637e9881ed/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "beds_label": "1BR",
-   "days_listed": 18,
-   "price_drop": 200,
-   "market_median": 3376,
-   "vs_market": 48,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-14",
-    "parcel": "0499002A",
-    "address": "1304 LOMBARD ST",
-    "nhood": "Russian Hill",
-    "lat": 37.801758598476184,
-    "lon": -122.4231302010909,
-    "grade": "C",
-    "score": 77,
-    "reasons": [
-     "6 building complaints in 3 years (5.0 per 10 units)",
-     "1 notice(s) of violation issued in 3 years",
-     "1 eviction notice(s) filed on this block in 3 years"
-    ],
-    "units": 12,
-    "built": 1924,
-    "rentControlLikely": true,
-    "rentControl": "likely",
-    "rentControlLabel": "Likely rent-controlled",
-    "complaints3": 6,
-    "openNovs": 0,
-    "bart": "Powell St",
-    "bartMin": 38,
-    "muniStops": 31,
-    "flood": null
    }
   },
   {
