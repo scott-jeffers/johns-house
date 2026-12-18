@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1287,6 +1287,40 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:e77bd778-0533-4339-abe5-4154e95e5a97",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/e77bd778-0533-4339-abe5-4154e95e5a97",
+   "title": "Top Floor Spacious Studio with Large Walk-in Closet",
+   "address_full": "845 O'Farrell Street #22, San Francisco, CA 94109",
+   "rent": 1925,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/4e75c390-017d-4925-b42e-06e9fcc5cea8/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     1925
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:cee3adbe-126a-4701-a268-a483e763361d",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1612,11 +1646,11 @@
    "baths": 1.0,
    "sqft": 532,
    "available": "12/20/26",
-   "pets": "Cats allowed, Small dogs allowed",
+   "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
     "dogs": true,
-    "large_dogs": false
+    "large_dogs": true
    },
    "features": {
     "parking": null,
@@ -2409,6 +2443,40 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:d768ce09-718a-4557-b222-f3e9149f405c",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/d768ce09-718a-4557-b222-f3e9149f405c",
+   "title": "Gorgeous NOPA 3 Bedroom w/ Laundry On-site",
+   "address_full": "518 Lyon Street, San Francisco, CA 94117",
+   "rent": 6795,
+   "beds": 3.0,
+   "baths": 1.0,
+   "sqft": 993,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/937bad0c-8460-4137-a527-f0aa635e38b9/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-15",
+   "price_history": [
+    [
+     "2026-12-15",
+     6795
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:ed3b6b87-97d6-4724-98c0-363e7d7b10f7",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2567,7 +2635,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/c760cbb7-a63a-440d-9d2c-7940612aa39e/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/76303326-d125-4611-ac10-debd2e84f91c/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-12",
@@ -2601,7 +2669,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/7bd83019-782b-4d37-bc3e-2e0111f4fb61/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/03029a64-baf8-4f93-9798-41e7f95055f3/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-10",
@@ -2609,44 +2677,6 @@
     [
      "2026-12-10",
      1095
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:8e6bf9ed-5969-445c-b560-2216791e11d2",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/8e6bf9ed-5969-445c-b560-2216791e11d2",
-   "title": "Huge 1-Bedroom w/ Dining Room in the Marina! Laundry On-Site and Parking Option Available!",
-   "address_full": "1585 Beach Street, Unit# 202, San Francisco, CA 94123",
-   "rent": 5395,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/a4b3ab4a-8c0f-46b5-bfb4-6e56fbe0fd2b/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-09",
-   "price_history": [
-    [
-     "2026-12-09",
-     5595
-    ],
-    [
-     "2026-12-15",
-     5395
     ]
    ]
   },
@@ -2673,7 +2703,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/f4554831-66b6-413a-8f7c-63a40927d783/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/15bb3d3a-c322-47aa-b74f-7acda4dfb5eb/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-08",
@@ -2707,7 +2737,7 @@
     "outdoor": true,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/5c1ed33b-1ce7-421c-8436-c94160b8794d/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/1b955471-1c02-4b84-b71c-5ea5dd9fcc73/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-04",
@@ -2745,7 +2775,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/99da9a53-273d-45fd-9fc3-00ff80cbd822/medium.png",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/14af052b-4543-4ff9-88ab-b746993eb0af/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-08",
@@ -2779,7 +2809,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/318951f8-084f-4f3c-8871-ff7c2ea585ed/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/6a253758-56ef-40fb-8b3a-9e640ec418b7/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-06",
@@ -2813,7 +2843,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/822c278a-aa48-4922-98b8-303c4db2b415/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/acb878ad-5ccf-4f3f-87e0-8f4be17282e5/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-04",
@@ -2851,7 +2881,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/a4d21acb-4f08-4c09-b172-0fa57d32f6b8/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/fcde53f3-9355-40a2-aed2-45eceaa154cb/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2885,7 +2915,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0dc1c16a-b51c-44a2-862c-edb3ed151be4/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/f65b70f4-7898-4885-8b50-e8eb8cb39303/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2927,7 +2957,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/daf61707-3197-438c-8131-d2a340f28b33/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/97c175eb-1e40-4244-8be4-ad16291523eb/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2961,7 +2991,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/cae82974-7127-4136-ade2-ae1c68ae03c0/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/88aeded2-4029-4112-b290-24fb321c1efe/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -2995,7 +3025,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/4b343896-6765-4935-9497-5b9454d32b0f/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/9ef09902-295f-45af-97b2-0f7f868901e2/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3037,7 +3067,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/b959c63e-3c45-429d-b370-72a5b53afb31/medium.png",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/7da0c89a-015a-4e67-a9ae-6840bf695dc9/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3071,7 +3101,7 @@
     "outdoor": true,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0051bf3c-9281-4eb0-ab24-afdb0762cd58/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ebaa0547-82f8-4803-a4e5-a45e0bf45fbf/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3743,44 +3773,6 @@
     [
      "2026-12-03",
      4995
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:skylinepmg:94601bf4-457a-4b43-a84b-2df6fdc63b04",
-   "source": "appfolio",
-   "source_name": "skylinepmg",
-   "url": "https://skylinepmg.appfolio.com/listings/detail/94601bf4-457a-4b43-a84b-2df6fdc63b04",
-   "title": "Updated 1B/1BA Unit in Great Neighborhood with Parking Available To Rent",
-   "address_full": "246 28th Street, #3, San Francisco, CA 94131",
-   "rent": 3300,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 504,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/skylinepmg/images/827ece4a-1c6f-4932-a4ac-49dc8a39a6e8/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-09",
-   "price_history": [
-    [
-     "2026-12-09",
-     3500
-    ],
-    [
-     "2026-12-12",
-     3300
     ]
    ]
   },
