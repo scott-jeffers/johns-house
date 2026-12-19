@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1045,6 +1045,40 @@
    ]
   },
   {
+   "id": "appfolio:apg:73c9f7f3-48b1-4ded-97b9-9068cf72ba5c",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/73c9f7f3-48b1-4ded-97b9-9068cf72ba5c",
+   "title": "Beautiful 1 Bedroom 1 Bath in Hayes Valley with Washer and Dryer!!",
+   "address_full": "24 Franklin St, Unit 602, San Francisco, CA 94102",
+   "rent": 3630,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 560,
+   "available": "12/20/26",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/ce09f358-e4f1-4b01-8b0e-1eaa7b2aa7f4/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-19",
+   "price_history": [
+    [
+     "2026-12-19",
+     3630
+    ]
+   ]
+  },
+  {
    "id": "appfolio:apg:a9c2fc8d-2436-4cdd-aae8-74349c109b0b",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1389,40 +1423,6 @@
    ]
   },
   {
-   "id": "appfolio:chandlerproperties:c9d4c48e-f2b5-4752-8187-e5fda9cb1eca",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/c9d4c48e-f2b5-4752-8187-e5fda9cb1eca",
-   "title": "1 Bed/1 Bath near Alamo Square | Parking, Webpass internet included | Private Patio",
-   "address_full": "1816 Eddy Street, #104, San Francisco, CA 94115",
-   "rent": 3995,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/5120cb4d-6d98-474e-95b0-b9644cae9b9e/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-16",
-   "price_history": [
-    [
-     "2026-12-16",
-     3995
-    ]
-   ]
-  },
-  {
    "id": "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1611,7 +1611,7 @@
    "beds": 3.0,
    "baths": 3.0,
    "sqft": 1433,
-   "available": "12/19/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2069,6 +2069,40 @@
    ]
   },
   {
+   "id": "appfolio:azaripm:a7012c7b-0196-48a0-bf52-bb66e3aa2394",
+   "source": "appfolio",
+   "source_name": "azaripm",
+   "url": "https://azaripm.appfolio.com/listings/detail/a7012c7b-0196-48a0-bf52-bb66e3aa2394",
+   "title": "EPIC REA -AZARI PM--180 Degree Views, Trees, Balcony, 4 BR, 3 BA Home w/loft office",
+   "address_full": "365 Edgehill Way , San Francisco, CA 94127",
+   "rent": 7950,
+   "beds": 4.0,
+   "baths": 3.0,
+   "sqft": 2204,
+   "available": "2/10/27",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/azaripm/images/0b56c90b-f323-4357-a531-79313c57e2d7/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-19",
+   "price_history": [
+    [
+     "2026-12-19",
+     7950
+    ]
+   ]
+  },
+  {
    "id": "appfolio:azaripm:c74cb2e0-821d-4e76-b06a-afa15039f8a8",
    "source": "appfolio",
    "source_name": "azaripm",
@@ -2405,6 +2439,74 @@
     [
      "2026-11-30",
      4000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:fb3b1828-66cf-405d-ab29-656b98e3f7d8",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/fb3b1828-66cf-405d-ab29-656b98e3f7d8",
+   "title": "Stunning Luxury 2BR/2BA with Parking, In-Unit Laundry & Gym Access in Laurel Heights!",
+   "address_full": "145 Laurel Street, Apt. #17, San Francisco, CA 94118",
+   "rent": 11295,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1600,
+   "available": "1/22/27",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/5d775723-2f0f-41af-9cca-748703355949/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-19",
+   "price_history": [
+    [
+     "2026-12-19",
+     11295
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:19f3d511-dcbb-4759-9305-54d5196a1f54",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/19f3d511-dcbb-4759-9305-54d5196a1f54",
+   "title": "Spacious 2BR/2BA with Private Deck, Hardwood Floors & In-Unit Laundry!",
+   "address_full": "550 18th St., Unit #501, San Francisco, CA 94107",
+   "rent": 8395,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1285,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/c555d306-a236-4c98-8248-22190e82ee16/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-19",
+   "price_history": [
+    [
+     "2026-12-19",
+     8395
     ]
    ]
   },
