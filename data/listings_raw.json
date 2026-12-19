@@ -3807,40 +3807,6 @@
    ]
   },
   {
-   "id": "appfolio:peakrealtygroup:93267c2c-6e1a-40a1-aed6-a0de9d5a331e",
-   "source": "appfolio",
-   "source_name": "peakrealtygroup",
-   "url": "https://peakrealtygroup.appfolio.com/listings/detail/93267c2c-6e1a-40a1-aed6-a0de9d5a331e",
-   "title": "Spacious Marina One-Bedroom Near the Waterfront | 3655 Broderick St. #201",
-   "address_full": "3655 Broderick Street, Unit 201, San Francisco, CA 94123",
-   "rent": 5300,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": null,
-    "large_dogs": null
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/peakrealtygroup/images/fb44cef4-007c-4d95-a42d-e94a7ac2ab7f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-18",
-     5300
-    ]
-   ]
-  },
-  {
    "id": "appfolio:ralstonmgmt:016eb823-57f7-4990-a5ea-a3ecb6c0486f",
    "source": "appfolio",
    "source_name": "ralstonmgmt",

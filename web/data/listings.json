@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 143,
+ "count": 142,
  "john_building": {
   "v": 2,
   "graded": "2026-12-14",
@@ -1361,8 +1361,8 @@
    "beds_label": "3BR",
    "days_listed": 20,
    "price_drop": 0,
-   "market_median": 5376,
-   "vs_market": 2,
+   "market_median": 5626,
+   "vs_market": -2,
    "building": {
     "v": 2,
     "graded": "2026-12-14",
@@ -1747,8 +1747,8 @@
    "beds_label": "3BR",
    "days_listed": 20,
    "price_drop": 0,
-   "market_median": 5376,
-   "vs_market": 123,
+   "market_median": 5626,
+   "vs_market": 113,
    "building": {
     "v": 2,
     "graded": "2026-12-14",
@@ -2762,8 +2762,8 @@
    "beds_label": "3BR",
    "days_listed": 1,
    "price_drop": 0,
-   "market_median": 5376,
-   "vs_market": 45,
+   "market_median": 5626,
+   "vs_market": 39,
    "building": {
     "v": 2,
     "graded": "2026-12-18",
@@ -6334,62 +6334,6 @@
     "bart": "16th St Mission",
     "bartMin": 28,
     "muniStops": 13,
-    "flood": "X"
-   }
-  },
-  {
-   "id": "appfolio:peakrealtygroup:93267c2c-6e1a-40a1-aed6-a0de9d5a331e",
-   "source": "appfolio",
-   "source_name": "peakrealtygroup",
-   "url": "https://peakrealtygroup.appfolio.com/listings/detail/93267c2c-6e1a-40a1-aed6-a0de9d5a331e",
-   "title": "Spacious Marina One-Bedroom Near the Waterfront | 3655 Broderick St. #201",
-   "address_full": "3655 Broderick Street, Unit 201, San Francisco, CA 94123",
-   "rent": 5300,
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": null,
-    "large_dogs": null
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/peakrealtygroup/images/fb44cef4-007c-4d95-a42d-e94a7ac2ab7f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-18",
-   "beds_label": "1BR",
-   "days_listed": 1,
-   "price_drop": 0,
-   "market_median": 3626,
-   "vs_market": 46,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-18",
-    "parcel": "0915001",
-    "address": "3655 BRODERICK ST",
-    "nhood": "Marina",
-    "lat": 37.80415142034814,
-    "lon": -122.44563377391921,
-    "grade": "A",
-    "score": 100,
-    "reasons": [],
-    "units": 18,
-    "built": 1936,
-    "rentControlLikely": true,
-    "rentControl": "likely",
-    "rentControlLabel": "Likely rent-controlled",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Civic Center",
-    "bartMin": 64,
-    "muniStops": 10,
     "flood": "X"
    }
   },
