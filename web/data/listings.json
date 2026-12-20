@@ -54,35 +54,9 @@
    "beds_label": "Studio",
    "days_listed": 4,
    "price_drop": 0,
-   "market_median": 1626,
+   "market_median": 2126,
    "vs_market": null,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-17",
-    "parcel": "0343017",
-    "address": "165 TURK ST",
-    "nhood": "Tenderloin",
-    "lat": 37.78280746285635,
-    "lon": -122.41170431516143,
-    "grade": "A",
-    "score": 92,
-    "reasons": [
-     "2 unresolved fire code violation(s)",
-     "2 eviction notice(s) filed on this block in 3 years"
-    ],
-    "units": 27,
-    "built": 1923,
-    "rentControlLikely": true,
-    "rentControl": "likely",
-    "rentControlLabel": "Likely rent-controlled",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Powell St",
-    "bartMin": 6,
-    "muniStops": 38,
-    "flood": "X",
-    "affordableSite": "City affordable-housing lottery building"
-   }
+   "building": null
   },
   {
    "id": "dahlia:a0W7y00000LJEZREA5:1 BR",
@@ -113,35 +87,9 @@
    "beds_label": "1BR",
    "days_listed": 4,
    "price_drop": 0,
-   "market_median": 2376,
+   "market_median": 3126,
    "vs_market": null,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-17",
-    "parcel": "0343017",
-    "address": "165 TURK ST",
-    "nhood": "Tenderloin",
-    "lat": 37.78280746285635,
-    "lon": -122.41170431516143,
-    "grade": "A",
-    "score": 92,
-    "reasons": [
-     "2 unresolved fire code violation(s)",
-     "2 eviction notice(s) filed on this block in 3 years"
-    ],
-    "units": 27,
-    "built": 1923,
-    "rentControlLikely": true,
-    "rentControl": "likely",
-    "rentControlLabel": "Likely rent-controlled",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Powell St",
-    "bartMin": 6,
-    "muniStops": 38,
-    "flood": "X",
-    "affordableSite": "City affordable-housing lottery building"
-   }
+   "building": null
   },
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -5173,9 +5121,34 @@
    "beds_label": "1BR",
    "days_listed": 20,
    "price_drop": 0,
-   "market_median": 3126,
-   "vs_market": 92,
-   "building": null
+   "market_median": 2626,
+   "vs_market": 128,
+   "building": {
+    "v": 2,
+    "graded": "2026-12-14",
+    "parcel": "3704113",
+    "address": "10 MINT PLZ #1",
+    "nhood": "South of Market",
+    "lat": 37.782799868135044,
+    "lon": -122.40795760308224,
+    "grade": "B",
+    "score": 83,
+    "reasons": [
+     "8 unresolved fire code violation(s)",
+     "2 eviction notice(s) filed on this block in 3 years"
+    ],
+    "units": 6,
+    "built": null,
+    "rentControlLikely": false,
+    "rentControl": "unknown",
+    "rentControlLabel": "Rent control unknown",
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "Powell St",
+    "bartMin": 3,
+    "muniStops": 28,
+    "flood": null
+   }
   },
   {
    "id": "appfolio:gaetanirealestate:e035f04d-1cba-40e6-8f36-25ac84ab505c",
