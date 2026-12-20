@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1055,7 +1055,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 560,
-   "available": "12/20/26",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1675,7 +1675,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 532,
-   "available": "12/20/26",
+   "available": "NOW",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -2361,7 +2361,7 @@
    "features": {
     "parking": null,
     "outdoor": null,
-    "laundry": null
+    "laundry": "building"
    },
    "image": "https://images.cdn.appfolio.com/baypropertygroup/images/327e1739-0399-4ab6-bb25-3e50456470e0/medium.jpg",
    "affordable": false,
@@ -3817,7 +3817,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "12/20/26",
+   "available": "NOW",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
