@@ -54,9 +54,35 @@
    "beds_label": "Studio",
    "days_listed": 4,
    "price_drop": 0,
-   "market_median": 2126,
+   "market_median": 1626,
    "vs_market": null,
-   "building": null
+   "building": {
+    "v": 2,
+    "graded": "2026-12-17",
+    "parcel": "0343017",
+    "address": "165 TURK ST",
+    "nhood": "Tenderloin",
+    "lat": 37.78280746285635,
+    "lon": -122.41170431516143,
+    "grade": "A",
+    "score": 92,
+    "reasons": [
+     "2 unresolved fire code violation(s)",
+     "2 eviction notice(s) filed on this block in 3 years"
+    ],
+    "units": 27,
+    "built": 1923,
+    "rentControlLikely": true,
+    "rentControl": "likely",
+    "rentControlLabel": "Likely rent-controlled",
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "Powell St",
+    "bartMin": 6,
+    "muniStops": 38,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000LJEZREA5:1 BR",
@@ -87,9 +113,35 @@
    "beds_label": "1BR",
    "days_listed": 4,
    "price_drop": 0,
-   "market_median": 3126,
+   "market_median": 2376,
    "vs_market": null,
-   "building": null
+   "building": {
+    "v": 2,
+    "graded": "2026-12-17",
+    "parcel": "0343017",
+    "address": "165 TURK ST",
+    "nhood": "Tenderloin",
+    "lat": 37.78280746285635,
+    "lon": -122.41170431516143,
+    "grade": "A",
+    "score": 92,
+    "reasons": [
+     "2 unresolved fire code violation(s)",
+     "2 eviction notice(s) filed on this block in 3 years"
+    ],
+    "units": 27,
+    "built": 1923,
+    "rentControlLikely": true,
+    "rentControl": "likely",
+    "rentControlLabel": "Likely rent-controlled",
+    "complaints3": 0,
+    "openNovs": 0,
+    "bart": "Powell St",
+    "bartMin": 6,
+    "muniStops": 38,
+    "flood": "X",
+    "affordableSite": "City affordable-housing lottery building"
+   }
   },
   {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
@@ -1066,13 +1118,13 @@
    "source": "appfolio",
    "source_name": "AMSI",
    "url": "https://amsires.appfolio.com/listings/detail/ec2184fc-2fe3-479d-9494-9e115a862202",
-   "title": "AVAILABLE NOW! 4 Bedroom/3 Bath Single Family Home in Bernal Heights - AMSI/Mo Couture",
+   "title": "Spacious 4 Bedroom/3 Bath Single Family Home in Bernal Heights - AMSI/Mo Couture",
    "address_full": "44 Bradford Street, San Francisco, CA 94110",
    "rent": 15000,
    "beds": 4,
    "baths": 3,
    "sqft": 2226,
-   "available": "NOW",
+   "available": "2/1/27",
    "pets": null,
    "pet_flags": null,
    "features": {
