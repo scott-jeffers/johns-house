@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20",
+ "fetched": "2026-12-21",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1767,40 +1767,6 @@
    ]
   },
   {
-   "id": "appfolio:luminor:cc5b7bc5-c583-42a6-98a6-fb9c198dcfb7",
-   "source": "appfolio",
-   "source_name": "Luminor",
-   "url": "https://luminor.appfolio.com/listings/detail/cc5b7bc5-c583-42a6-98a6-fb9c198dcfb7",
-   "title": "Crocker Amazon \u2022 Ground-Floor 2 Bedroom, 1 Bath",
-   "address_full": "130 S Hill Blvd - Lower Level, San Francisco, CA 94112",
-   "rent": 2700,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 844,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/luminor/images/42dca3eb-30a3-4c19-9fa9-acc8feea333f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     2700
-    ]
-   ]
-  },
-  {
    "id": "appfolio:vestaassetmgmt:8d7a9b42-b55f-41dd-9f88-3cf38ac63ef0",
    "source": "appfolio",
    "source_name": "Vesta Asset Management",
@@ -2355,7 +2321,7 @@
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 300,
-   "available": "12/21/26",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2983,7 +2949,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/f65b70f4-7898-4885-8b50-e8eb8cb39303/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0dc1c16a-b51c-44a2-862c-edb3ed151be4/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
