@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21",
+ "fetched": "2026-12-22",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1355,40 +1355,6 @@
    ]
   },
   {
-   "id": "appfolio:chandlerproperties:cee3adbe-126a-4701-a268-a483e763361d",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/cee3adbe-126a-4701-a268-a483e763361d",
-   "title": "Charming 1 Bedroom / 1 Bath | First Floor Apartment",
-   "address_full": "2984 Clay Street #1, San Franciso, CA 94115",
-   "rent": 3995,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/1052f0e4-98b2-4132-9045-795526171a67/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-11",
-   "price_history": [
-    [
-     "2026-12-11",
-     3995
-    ]
-   ]
-  },
-  {
    "id": "appfolio:chandlerproperties:e8b24d56-e21d-496c-80e0-4de922af6ae1",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1699,40 +1665,6 @@
    ]
   },
   {
-   "id": "appfolio:luminor:8f15a82e-b295-4bb9-b19e-01649729dbd6",
-   "source": "appfolio",
-   "source_name": "Luminor",
-   "url": "https://luminor.appfolio.com/listings/detail/8f15a82e-b295-4bb9-b19e-01649729dbd6",
-   "title": "Bright & Spacious 2BR/2BA Flat with Private Balcony and Garage Parking Near Ocean Beach",
-   "address_full": "4242 Irving Street, San Francisco, CA 94122",
-   "rent": 4500,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1050,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/luminor/images/aaf67891-0cb3-42da-af12-b2513cc6a594/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-15",
-   "price_history": [
-    [
-     "2026-12-15",
-     4500
-    ]
-   ]
-  },
-  {
    "id": "appfolio:luminor:c18eb4a1-bdc0-44e8-914b-840a7d1c3ed0",
    "source": "appfolio",
    "source_name": "Luminor",
@@ -1763,6 +1695,36 @@
     [
      "2026-12-10",
      4500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:d3191915-793a-408a-baf3-deb7f79d2d30",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/d3191915-793a-408a-baf3-deb7f79d2d30",
+   "title": "Timeless Elegance in the Heart of San Francisco's Marina District",
+   "address_full": "3146 Divisadero Street - #103, San Francisco, CA 94123",
+   "rent": 3700,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 600,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/5ec61c08-cc5a-4fa0-8db2-6cf29f587ce1/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     3700
     ]
    ]
   },
@@ -1913,7 +1875,7 @@
    "url": "https://vestaassetmgmt.appfolio.com/listings/detail/1ec2d1a7-f4ca-495f-8030-c27bd28c6125",
    "title": "Sun-Kissed Serenity in Diamond Heights \u2013 Resort-Style Living Above the City",
    "address_full": "95 Red Rock Way, #M207, San Francisco, CA 94131",
-   "rent": 3200,
+   "rent": 3050,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 592,
@@ -1937,6 +1899,10 @@
     [
      "2026-12-03",
      3200
+    ],
+    [
+     "2026-12-22",
+     3050
     ]
    ]
   },
@@ -2311,6 +2277,36 @@
    ]
   },
   {
+   "id": "appfolio:baypropertygroup:d83d46b3-3ebb-4747-9888-8b63416993cd",
+   "source": "appfolio",
+   "source_name": "baypropertygroup",
+   "url": "https://baypropertygroup.appfolio.com/listings/detail/d83d46b3-3ebb-4747-9888-8b63416993cd",
+   "title": "UPDATED Castro/Upper Market LOVELY 1BR/1BA Twin Peaks Views 2 blocks from Castro",
+   "address_full": "4108 17th St - #4, San Francisco, CA 94114",
+   "rent": 2695,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 750,
+   "available": null,
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/baypropertygroup/images/869886cc-e939-4c01-807b-88dfc8db148d/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     2695
+    ]
+   ]
+  },
+  {
    "id": "appfolio:baypropertygroup:ccb45807-d2c1-42cc-afaa-26db84296510",
    "source": "appfolio",
    "source_name": "baypropertygroup",
@@ -2375,40 +2371,6 @@
    ]
   },
   {
-   "id": "appfolio:citywidepm:0ef520d5-0601-4825-95dd-5c68ffd599e6",
-   "source": "appfolio",
-   "source_name": "citywidepm",
-   "url": "https://citywidepm.appfolio.com/listings/detail/0ef520d5-0601-4825-95dd-5c68ffd599e6",
-   "title": "Spacious Bi Level Loft, Parking, Laundry in-unit, Pet Friendly, Balcony, Close to Public Transit",
-   "address_full": "699 Mississippi, #224, San Francisco, CA 94107",
-   "rent": 4000,
-   "beds": 1.0,
-   "baths": 1.5,
-   "sqft": 1152,
-   "available": "12/24/26",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": true,
-    "outdoor": true,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/citywidepm/images/16f0d72a-d0c0-4d1b-8cdd-c0059a10cea1/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     4000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:fb3b1828-66cf-405d-ab29-656b98e3f7d8",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2465,7 +2427,7 @@
     "outdoor": true,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/c555d306-a236-4c98-8248-22190e82ee16/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/bcbc4777-8f35-4b50-abea-1b5626910126/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-19",
@@ -2647,46 +2609,12 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:a56a5779-eb31-4148-993e-2dbb1177325e",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/a56a5779-eb31-4148-993e-2dbb1177325e",
-   "title": "Bright & Spacious Laurel Heights 1BR/1BA w/ Parking Option Available!",
-   "address_full": "303 Arguello Blvd., Unit #303, San Francisco, CA 94118",
-   "rent": 4095,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/76303326-d125-4611-ac10-debd2e84f91c/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-12",
-   "price_history": [
-    [
-     "2026-12-12",
-     4095
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:1cc4aee3-08ba-4da8-8313-115096900341",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/1cc4aee3-08ba-4da8-8313-115096900341",
    "title": "Sunny SoMa SRO with Shared Kitchen & On-Site Laundry!",
-   "address_full": "205 9th street, Unit #16, San Francisco, CA 94103",
+   "address_full": "205 9th Street, Unit #16, San Francisco, CA 94103",
    "rent": 1095,
    "beds": 0.0,
    "baths": 1.0,
@@ -2711,40 +2639,6 @@
     [
      "2026-12-10",
      1095
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:3874dcde-54c2-442b-9b91-92a2518d6ce7",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/3874dcde-54c2-442b-9b91-92a2518d6ce7",
-   "title": "Freshly Painted Laurel Heights Studio Near Laurel Village \u2013 On-Site Laundry & No Pet Deposit!",
-   "address_full": "600 Laurel Street, #11, San Francisco, CA 94118",
-   "rent": 3095,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 341,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/15bb3d3a-c322-47aa-b74f-7acda4dfb5eb/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "price_history": [
-    [
-     "2026-12-08",
-     3095
     ]
    ]
   },
@@ -2843,7 +2737,7 @@
     "outdoor": null,
     "laundry": "building"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/189010fc-62ba-4d4b-b68e-3232d39ec733/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/b0e46e4e-348e-4bd8-a034-06ac607436ca/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-06",
@@ -2861,7 +2755,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/0f6975d2-f3d0-49f9-bcc2-386da93c011d",
    "title": "Freshly Painted & Clean One Bedroom Near Polk Street! Laundry On-Site & Parking Included!",
    "address_full": "1730 Sacramento Street, 07, San Francisco, CA 94109",
-   "rent": 4395,
+   "rent": 4095,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 452,
@@ -2889,6 +2783,10 @@
     [
      "2026-12-15",
      4395
+    ],
+    [
+     "2026-12-22",
+     4095
     ]
    ]
   },
@@ -4327,6 +4225,40 @@
     [
      "2026-12-09",
      5695
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:69facc18-1c45-4f04-9225-891127603b39",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/69facc18-1c45-4f04-9225-891127603b39",
+   "title": "Large Newly Renovated 2 Bedroom 2 Bath in Telegraph Hill",
+   "address_full": "1750 Grant Avenue #C, San Francisco, CA 94133",
+   "rent": 6500,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1200,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/9909c947-51b6-49d0-9a43-26a3e263b99f/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     6500
     ]
    ]
   },
