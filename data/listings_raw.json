@@ -3181,40 +3181,6 @@
    ]
   },
   {
-   "id": "appfolio:improperties:d00a1b74-a412-445d-b8ea-edf0176ef69a",
-   "source": "appfolio",
-   "source_name": "improperties",
-   "url": "https://improperties.appfolio.com/listings/detail/d00a1b74-a412-445d-b8ea-edf0176ef69a",
-   "title": "Spacious 2-Bedroom / 1-Bathroom with Breathtaking San Francisco Skyline Views",
-   "address_full": "11 Castro Street, San Francisco, CA 94117",
-   "rent": 6250,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 900,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/improperties/images/c73cf40c-881a-4f0b-bdf0-b7fa40d84871/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-17",
-   "price_history": [
-    [
-     "2026-12-17",
-     6250
-    ]
-   ]
-  },
-  {
    "id": "appfolio:improperties:5ef353fb-1be3-44c1-a260-b5eeb7679e77",
    "source": "appfolio",
    "source_name": "improperties",

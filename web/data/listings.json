@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 139,
+ "count": 138,
  "john_building": {
   "v": 2,
   "graded": "2026-12-14",
@@ -3723,16 +3723,16 @@
    "vs_market": 59,
    "building": {
     "v": 2,
-    "graded": "2026-12-14",
-    "parcel": "3704170",
+    "graded": "2026-12-22",
+    "parcel": "3704145",
     "address": "6 MINT PLZ",
     "nhood": "South of Market",
     "lat": 37.782961130352774,
     "lon": -122.40776032758542,
-    "grade": "F",
-    "score": 49,
+    "grade": "C",
+    "score": 79,
     "reasons": [
-     "1 building complaints in 3 years (10.0 per 10 units)",
+     "1 building complaints in 3 years (unit count unknown)",
      "2 notice(s) of violation issued in 3 years",
      "5 unresolved fire code violation(s)"
     ],
@@ -3887,34 +3887,9 @@
    "beds_label": "Studio",
    "days_listed": 7,
    "price_drop": 0,
-   "market_median": 1876,
-   "vs_market": 1,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-15",
-    "parcel": "3726118",
-    "address": "195 07TH ST",
-    "nhood": "South of Market",
-    "lat": 37.77827514832359,
-    "lon": -122.40943198152738,
-    "grade": "A",
-    "score": 92,
-    "reasons": [
-     "1 notice(s) of violation issued in 3 years",
-     "2 unresolved fire code violation(s)"
-    ],
-    "units": 32,
-    "built": 1991,
-    "rentControlLikely": false,
-    "rentControl": "exempt-new",
-    "rentControlLabel": "Not rent-controlled (newer building)",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "Civic Center",
-    "bartMin": 7,
-    "muniStops": 23,
-    "flood": "X"
-   }
+   "market_median": 2126,
+   "vs_market": -11,
+   "building": null
   },
   {
    "id": "appfolio:baypropertygroup:75a7cca0-485c-43a3-a778-fb860fe74424",
@@ -5270,62 +5245,6 @@
    }
   },
   {
-   "id": "appfolio:improperties:d00a1b74-a412-445d-b8ea-edf0176ef69a",
-   "source": "appfolio",
-   "source_name": "improperties",
-   "url": "https://improperties.appfolio.com/listings/detail/d00a1b74-a412-445d-b8ea-edf0176ef69a",
-   "title": "Spacious 2-Bedroom / 1-Bathroom with Breathtaking San Francisco Skyline Views",
-   "address_full": "11 Castro Street, San Francisco, CA 94117",
-   "rent": 6250,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 900,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/improperties/images/c73cf40c-881a-4f0b-bdf0-b7fa40d84871/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-17",
-   "beds_label": "2BR",
-   "days_listed": 5,
-   "price_drop": 0,
-   "market_median": 3876,
-   "vs_market": 61,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-17",
-    "parcel": "1260042",
-    "address": "11 CASTRO ST",
-    "nhood": "Haight Ashbury",
-    "lat": 37.76998626760778,
-    "lon": -122.43619022790838,
-    "grade": "A",
-    "score": 100,
-    "reasons": [],
-    "units": 2,
-    "built": 1963,
-    "rentControlLikely": true,
-    "rentControl": "likely",
-    "rentControlLabel": "Likely rent-controlled",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "16th St Mission",
-    "bartMin": 25,
-    "muniStops": 25,
-    "flood": "X"
-   }
-  },
-  {
    "id": "appfolio:improperties:5ef353fb-1be3-44c1-a260-b5eeb7679e77",
    "source": "appfolio",
    "source_name": "improperties",
@@ -5706,8 +5625,8 @@
    "vs_market": 30,
    "building": {
     "v": 2,
-    "graded": "2026-12-10",
-    "parcel": "0144048",
+    "graded": "2026-12-17",
+    "parcel": "0144043",
     "address": "455 VALLEJO ST",
     "nhood": "North Beach",
     "lat": 37.79879322697141,
