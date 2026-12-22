@@ -619,6 +619,74 @@
    ]
   },
   {
+   "id": "appfolio:amsires:41940528-1742-4278-8dc3-5bfc8ec82ac9",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/41940528-1742-4278-8dc3-5bfc8ec82ac9",
+   "title": "Full of natural light one bedroom apt. Gustavo Lipez AMSI",
+   "address_full": "501 41st Avenue, Apt 7, San Francisco, CA 94121",
+   "rent": 3250,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 700,
+   "available": "1/7/27",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/a517a788-c4a8-4bca-ac53-18cb76203fd2/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     3250
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amsires:b2bd7a0c-eac7-4360-a383-43d151b07d47",
+   "source": "appfolio",
+   "source_name": "AMSI",
+   "url": "https://amsires.appfolio.com/listings/detail/b2bd7a0c-eac7-4360-a383-43d151b07d47",
+   "title": "Marina Classic: Furnished 2 Bed/2 Bath.",
+   "address_full": "3789 Fillmore Street #1, San Francisco, CA 94123",
+   "rent": 8995,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1245,
+   "available": "3/1/27",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amsires/images/47d7c065-313f-4764-a8ba-9bc44304e139/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     8995
+    ]
+   ]
+  },
+  {
    "id": "appfolio:amsires:ec2184fc-2fe3-479d-9494-9e115a862202",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -1147,40 +1215,6 @@
    ]
   },
   {
-   "id": "appfolio:apg:dd9e1e5e-ec51-4282-aa85-26a124149a8a",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/dd9e1e5e-ec51-4282-aa85-26a124149a8a",
-   "title": "Beautiful 2 Bedroom Apartments in Hayes Valley!",
-   "address_full": "24 Franklin St, Unit 404, San Francisco, CA 94102",
-   "rent": 3940,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 700,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/d9b6f8a1-7b07-4189-973b-a50d10c81228/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-12",
-   "price_history": [
-    [
-     "2026-12-12",
-     3940
-    ]
-   ]
-  },
-  {
    "id": "appfolio:apg:45ae93b2-ab92-4fbb-81d1-7bf3cefb4ab1",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1283,40 +1317,78 @@
    ]
   },
   {
-   "id": "appfolio:apg:df123dcd-550b-4a8e-91f0-103cf454bdc4",
+   "id": "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c",
    "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/df123dcd-550b-4a8e-91f0-103cf454bdc4",
-   "title": "Sunny 4 Bedroom 2 Bath with DEN! W/D and Private Deck in the Mission!",
-   "address_full": "1196 Treat Ave, San Francisco, CA 94110",
-   "rent": 8695,
-   "beds": 4.0,
-   "baths": 2.0,
-   "sqft": 1450,
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/2790ba00-91fb-422d-87d6-10b0742c528c",
+   "title": "Studio Apartment on Alamo Square",
+   "address_full": "625 Scott Street #205, San Francisco, CA 94117",
+   "rent": 3495,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
    "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
+   "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
-    "cats": true,
-    "dogs": true,
+    "cats": false,
+    "dogs": false,
     "large_dogs": false
    },
    "features": {
     "parking": null,
-    "outdoor": true,
+    "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/apg/images/df28235b-e732-413a-9560-9cf7f4578b01/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d52ff519-f0f6-4d32-bab5-bb694f050ef1/medium.jpg",
    "affordable": false,
    "income_note": null,
-   "first_seen": "2026-11-29",
+   "first_seen": "2026-12-15",
    "price_history": [
     [
-     "2026-11-29",
-     8950
+     "2026-12-15",
+     3895
     ],
     [
-     "2026-12-08",
-     8695
+     "2026-12-17",
+     3795
+    ],
+    [
+     "2026-12-22",
+     3495
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:chandlerproperties:0cc239ad-4b08-4f5c-940c-3777b1222ec6",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/0cc239ad-4b08-4f5c-940c-3777b1222ec6",
+   "title": "Modern Top-Floor Studio in the Heart of Hayes Valley",
+   "address_full": "207 Gough Street, #53, San Francisco, CA 94102-5961",
+   "rent": 3500,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/0f095ab1-7c83-4e9e-9a20-0f1f82d494e8/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     3500
     ]
    ]
   },
@@ -1385,44 +1457,6 @@
     [
      "2026-12-17",
      3695
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/2790ba00-91fb-422d-87d6-10b0742c528c",
-   "title": "Studio Apartment on Alamo Square",
-   "address_full": "625 Scott Street #205, San Francisco, CA 94117",
-   "rent": 3795,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d52ff519-f0f6-4d32-bab5-bb694f050ef1/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-15",
-   "price_history": [
-    [
-     "2026-12-15",
-     3895
-    ],
-    [
-     "2026-12-17",
-     3795
     ]
    ]
   },
@@ -1627,40 +1661,6 @@
     [
      "2026-12-08",
      3595
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:luminor:340b497d-1f52-455d-96e0-6a9f4e90c549",
-   "source": "appfolio",
-   "source_name": "Luminor",
-   "url": "https://luminor.appfolio.com/listings/detail/340b497d-1f52-455d-96e0-6a9f4e90c549",
-   "title": "Charming Mission Dolores One-Bedroom with in-unit Laundry!",
-   "address_full": "3410 22nd St. #9, San Francisco, CA 94110",
-   "rent": 4200,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 532,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/luminor/images/d67f984a-f2cb-4d35-a0f3-e81215b9f0f4/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-16",
-   "price_history": [
-    [
-     "2026-12-16",
-     4200
     ]
    ]
   },
@@ -1903,6 +1903,40 @@
     [
      "2026-12-22",
      3050
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amore:4e63bd29-e514-474b-bfe7-dcee4fb1500f",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/4e63bd29-e514-474b-bfe7-dcee4fb1500f",
+   "title": "Amazing Location Studio Blocks From Alamo Square Park",
+   "address_full": "1700 Golden Gate Avenue #26, San Francisco, CA 94115",
+   "rent": 3200,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 473,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/0d795d6a-86bc-4e19-a85f-1587362f0f3e/medium.png",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-17",
+   "price_history": [
+    [
+     "2026-12-17",
+     3200
     ]
    ]
   },
@@ -2347,7 +2381,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 650,
-   "available": "NOW",
+   "available": "1/1/27",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2375,7 +2409,7 @@
    "source": "appfolio",
    "source_name": "gaetanirealestate",
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/fb3b1828-66cf-405d-ab29-656b98e3f7d8",
-   "title": "Stunning Luxury 2BR/2BA with Parking, In-Unit Laundry & Gym Access in Laurel Heights!",
+   "title": "Stunning Luxury 2BR/2BA with In-Unit Laundry & Gym Access in Laurel Heights!",
    "address_full": "145 Laurel Street, Apt. #17, San Francisco, CA 94118",
    "rent": 11295,
    "beds": 2.0,
@@ -3177,40 +3211,6 @@
     [
      "2026-11-30",
      7450
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:improperties:5ef353fb-1be3-44c1-a260-b5eeb7679e77",
-   "source": "appfolio",
-   "source_name": "improperties",
-   "url": "https://improperties.appfolio.com/listings/detail/5ef353fb-1be3-44c1-a260-b5eeb7679e77",
-   "title": "Prime Downtown SF Living | Spacious Studio",
-   "address_full": "960 Market St #716, San Francisco, CA 94102",
-   "rent": 3595,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 526,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/improperties/images/3c50409c-cceb-469a-aa61-b627dd43210f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-12",
-   "price_history": [
-    [
-     "2026-12-12",
-     3595
     ]
    ]
   },
@@ -4191,6 +4191,40 @@
     [
      "2026-12-09",
      5695
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:ccb1d71c-50d3-4f1a-8476-4ed4646eba74",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/ccb1d71c-50d3-4f1a-8476-4ed4646eba74",
+   "title": "Brand New Renovated Room | Walk Score of 99 | North Beach | Chinatown",
+   "address_full": "785 Broadway Street, Unit 15, San Francisco, CA 94133",
+   "rent": 1450,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 100,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/911ded70-a50a-4f9a-a106-db8799bb6d4d/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     1450
     ]
    ]
   },

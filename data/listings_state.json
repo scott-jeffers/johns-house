@@ -41,7 +41,7 @@
 },
 "appfolio:amore:4e63bd29-e514-474b-bfe7-dcee4fb1500f": {
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-22",
 "prices": [
 [
 "2026-12-17",
@@ -177,6 +177,16 @@
 ]
 ]
 },
+"appfolio:amsires:41940528-1742-4278-8dc3-5bfc8ec82ac9": {
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-22",
+"prices": [
+[
+"2026-12-22",
+3250
+]
+]
+},
 "appfolio:amsires:4dbb385e-27cf-4a6b-9ea5-253589034832": {
 "first_seen": "2026-11-29",
 "last_seen": "2026-12-07",
@@ -262,6 +272,16 @@
 [
 "2026-11-29",
 7999
+]
+]
+},
+"appfolio:amsires:b2bd7a0c-eac7-4360-a383-43d151b07d47": {
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-22",
+"prices": [
+[
+"2026-12-22",
+8995
 ]
 ]
 },
@@ -686,6 +706,16 @@
 ]
 ]
 },
+"appfolio:chandlerproperties:0cc239ad-4b08-4f5c-940c-3777b1222ec6": {
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-22",
+"prices": [
+[
+"2026-12-22",
+3500
+]
+]
+},
 "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c": {
 "first_seen": "2026-12-15",
 "last_seen": "2026-12-22",
@@ -697,6 +727,10 @@
 [
 "2026-12-17",
 3795
+],
+[
+"2026-12-22",
+3495
 ]
 ]
 },
@@ -2205,6 +2239,16 @@
 [
 "2026-12-09",
 1400
+]
+]
+},
+"appfolio:valstockmanagement:ccb1d71c-50d3-4f1a-8476-4ed4646eba74": {
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-22",
+"prices": [
+[
+"2026-12-22",
+1450
 ]
 ]
 },
