@@ -2679,5 +2679,45 @@
 728
 ]
 ]
+},
+"dahlia:a0W7y00000LumPFEAZ:1 BR": {
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"prices": [
+[
+"2026-12-23",
+1784
+]
+]
+},
+"dahlia:a0W7y00000LumPFEAZ:2 BR": {
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"prices": [
+[
+"2026-12-23",
+2006
+]
+]
+},
+"dahlia:a0W7y00000LumPFEAZ:3 BR": {
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"prices": [
+[
+"2026-12-23",
+2229
+]
+]
+},
+"dahlia:a0W7y00000LumPFEAZ:Studio": {
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"prices": [
+[
+"2026-12-23",
+1560
+]
+]
 }
 }

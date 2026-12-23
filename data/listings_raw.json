@@ -58,6 +58,138 @@
    "price_history": []
   },
   {
+   "id": "dahlia:a0W7y00000LumPFEAZ:Studio",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LumPFEAZ",
+   "title": "Astella Units 115 135: Studio \u00b7 Standard Lottery",
+   "address_full": "975 Bryant St, San Francisco, CA 94103",
+   "rent": 1560,
+   "rent_max": 1560,
+   "rent_note": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": 394,
+   "available": "Apply by 2026-12-31",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LumPFEAZ-c3c4a2bf7925f6e940ad7ea1039de7ba.jpg",
+   "affordable": true,
+   "ami_max": 55.0,
+   "units_available": 2.0,
+   "first_seen": "2026-12-23",
+   "price_history": [
+    [
+     "2026-12-23",
+     1560
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000LumPFEAZ:1 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LumPFEAZ",
+   "title": "Astella Units 115 135: 1 BR \u00b7 Standard Lottery",
+   "address_full": "975 Bryant St, San Francisco, CA 94103",
+   "rent": 1784,
+   "rent_max": 1784,
+   "rent_note": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": 571,
+   "available": "Apply by 2026-12-31",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LumPFEAZ-c3c4a2bf7925f6e940ad7ea1039de7ba.jpg",
+   "affordable": true,
+   "ami_max": 55.0,
+   "units_available": 0.0,
+   "first_seen": "2026-12-23",
+   "price_history": [
+    [
+     "2026-12-23",
+     1784
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000LumPFEAZ:2 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LumPFEAZ",
+   "title": "Astella Units 115 135: 2 BR \u00b7 Standard Lottery",
+   "address_full": "975 Bryant St, San Francisco, CA 94103",
+   "rent": 2006,
+   "rent_max": 2006,
+   "rent_note": null,
+   "beds": 2,
+   "baths": null,
+   "sqft": 811,
+   "available": "Apply by 2026-12-31",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LumPFEAZ-c3c4a2bf7925f6e940ad7ea1039de7ba.jpg",
+   "affordable": true,
+   "ami_max": 55.0,
+   "units_available": 0.0,
+   "first_seen": "2026-12-23",
+   "price_history": [
+    [
+     "2026-12-23",
+     2006
+    ]
+   ]
+  },
+  {
+   "id": "dahlia:a0W7y00000LumPFEAZ:3 BR",
+   "source": "dahlia",
+   "source_name": "DAHLIA (SF affordable housing lottery)",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LumPFEAZ",
+   "title": "Astella Units 115 135: 3 BR \u00b7 Standard Lottery",
+   "address_full": "975 Bryant St, San Francisco, CA 94103",
+   "rent": 2229,
+   "rent_max": 2229,
+   "rent_note": null,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1050,
+   "available": "Apply by 2026-12-31",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LumPFEAZ-c3c4a2bf7925f6e940ad7ea1039de7ba.jpg",
+   "affordable": true,
+   "ami_max": 55.0,
+   "units_available": 0.0,
+   "first_seen": "2026-12-23",
+   "price_history": [
+    [
+     "2026-12-23",
+     2229
+    ]
+   ]
+  },
+  {
    "id": "dahlia:a0W7y00000L860vEAB:Studio",
    "source": "dahlia",
    "source_name": "DAHLIA (SF affordable housing lottery)",
@@ -1695,44 +1827,6 @@
    ]
   },
   {
-   "id": "appfolio:vestaassetmgmt:63db3292-6e41-4175-8d24-091b4391b8c5",
-   "source": "appfolio",
-   "source_name": "Vesta Asset Management",
-   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/63db3292-6e41-4175-8d24-091b4391b8c5",
-   "title": "Classic San Francisco Charm in the Heart of the Marina District",
-   "address_full": "3146 Divisadero Street - #204, San Francisco, CA 94123",
-   "rent": 3700,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 600,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/13714665-86ec-4ffb-9c73-91e4c36293c5/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-10",
-   "price_history": [
-    [
-     "2026-12-10",
-     3500
-    ],
-    [
-     "2026-12-11",
-     3600
-    ],
-    [
-     "2026-12-13",
-     3700
-    ]
-   ]
-  },
-  {
    "id": "appfolio:vestaassetmgmt:c32c37d8-c125-45c9-8641-19f37153442b",
    "source": "appfolio",
    "source_name": "Vesta Asset Management",
@@ -2247,36 +2341,6 @@
    ]
   },
   {
-   "id": "appfolio:baypropertygroup:d83d46b3-3ebb-4747-9888-8b63416993cd",
-   "source": "appfolio",
-   "source_name": "baypropertygroup",
-   "url": "https://baypropertygroup.appfolio.com/listings/detail/d83d46b3-3ebb-4747-9888-8b63416993cd",
-   "title": "UPDATED Castro/Upper Market LOVELY 1BR/1BA Twin Peaks Views 2 blocks from Castro",
-   "address_full": "4108 17th St - #4, San Francisco, CA 94114",
-   "rent": 2695,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 750,
-   "available": null,
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/baypropertygroup/images/869886cc-e939-4c01-807b-88dfc8db148d/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-22",
-   "price_history": [
-    [
-     "2026-12-22",
-     2695
-    ]
-   ]
-  },
-  {
    "id": "appfolio:baypropertygroup:ccb45807-d2c1-42cc-afaa-26db84296510",
    "source": "appfolio",
    "source_name": "baypropertygroup",
@@ -2575,40 +2639,6 @@
     [
      "2026-12-16",
      1395
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:73a62a77-182f-4902-938c-3a7397447a1c",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/73a62a77-182f-4902-938c-3a7397447a1c",
-   "title": "Charming Studio w/ Laundry On-Site in Lower Nob Hill!",
-   "address_full": "1167 Bush St., Unit# 606, San Francisco, CA 94109",
-   "rent": 2995,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/21082e0a-4a31-4809-ac2a-15e875f27f82/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-15",
-   "price_history": [
-    [
-     "2026-12-15",
-     2995
     ]
    ]
   },
@@ -2935,48 +2965,6 @@
     [
      "2026-11-30",
      4595
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:926671e6-bbe4-47f5-b5d0-21acb0c6a251",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/926671e6-bbe4-47f5-b5d0-21acb0c6a251",
-   "title": "Russian Hill 2 BR Apartment w/ Remodeled Kitchen & Parking Available",
-   "address_full": "990 Bay Street, Apt. #103, San Francisco, CA 94109",
-   "rent": 6195,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 1035,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/9ef09902-295f-45af-97b2-0f7f868901e2/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     6495
-    ],
-    [
-     "2026-12-05",
-     6295
-    ],
-    [
-     "2026-12-16",
-     6195
     ]
    ]
   },
@@ -3679,44 +3667,6 @@
    ]
   },
   {
-   "id": "appfolio:tenantplanet:912e19d9-5700-41d9-b28a-a727fe09ed7e",
-   "source": "appfolio",
-   "source_name": "tenantplanet",
-   "url": "https://tenantplanet.appfolio.com/listings/detail/912e19d9-5700-41d9-b28a-a727fe09ed7e",
-   "title": "Outer Richmond 2 Bedroom / 2 Bathroom \u2013 Covered Parking Available",
-   "address_full": "3333 Clement St, #4, San Francisco, CA 94121",
-   "rent": 4400,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1222,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/tenantplanet/images/dea28d4c-1b2b-4611-9a7f-c8fb0d2f9af0/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     4600
-    ],
-    [
-     "2026-12-08",
-     4400
-    ]
-   ]
-  },
-  {
    "id": "appfolio:tenantplanet:0f2c4f1e-b164-4197-8039-8d75132e578f",
    "source": "appfolio",
    "source_name": "tenantplanet",
@@ -3883,48 +3833,6 @@
     [
      "2026-12-08",
      6495
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:thehousingguild:f2f2fe56-8872-4366-ba71-3e8a7966a9d3",
-   "source": "appfolio",
-   "source_name": "thehousingguild",
-   "url": "https://thehousingguild.appfolio.com/listings/detail/f2f2fe56-8872-4366-ba71-3e8a7966a9d3",
-   "title": "One-of-a-Kind Full-Floor Victorian Flat in the Heart of the Castro!!!",
-   "address_full": "4116 17th Street, San Francisco, CA 94114",
-   "rent": 6950,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/cf6f1b03-dbe6-4995-9f1e-6fb8929e85c8/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     7495
-    ],
-    [
-     "2026-12-03",
-     7195
-    ],
-    [
-     "2026-12-10",
-     6950
     ]
    ]
   },
@@ -4165,6 +4073,40 @@
    ]
   },
   {
+   "id": "appfolio:valstockmanagement:69facc18-1c45-4f04-9225-891127603b39",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/69facc18-1c45-4f04-9225-891127603b39",
+   "title": "Large Newly Renovated 2 Bedroom 2 Bath in Telegraph Hill",
+   "address_full": "1750 Grant Avenue #C, San Francisco, CA 94133",
+   "rent": 6500,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 900,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/9909c947-51b6-49d0-9a43-26a3e263b99f/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     6500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:valstockmanagement:ccb1d71c-50d3-4f1a-8476-4ed4646eba74",
    "source": "appfolio",
    "source_name": "valstockmanagement",
@@ -4195,40 +4137,6 @@
     [
      "2026-12-22",
      1450
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:69facc18-1c45-4f04-9225-891127603b39",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/69facc18-1c45-4f04-9225-891127603b39",
-   "title": "Large Newly Renovated 2 Bedroom 2 Bath in Telegraph Hill",
-   "address_full": "1750 Grant Avenue #C, San Francisco, CA 94133",
-   "rent": 6500,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1200,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/9909c947-51b6-49d0-9a43-26a3e263b99f/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-22",
-   "price_history": [
-    [
-     "2026-12-22",
-     6500
     ]
    ]
   },
