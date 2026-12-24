@@ -1271,7 +1271,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/apg/images/2e796c52-7e1a-443d-8487-0c263085b1da/medium.jpeg",
+   "image": "https://images.cdn.appfolio.com/apg/images/08e64d78-6e73-46f3-9143-f7083493cc59/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-08",
@@ -1313,40 +1313,6 @@
     [
      "2026-12-15",
      2720
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:apg:2ca57485-5a5d-45ae-aefc-1e19cbecb768",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/2ca57485-5a5d-45ae-aefc-1e19cbecb768",
-   "title": "Newer Studios with Outdoor Amenities!",
-   "address_full": "345 6th St, Unit 702, San Francisco, CA 94103",
-   "rent": 2670,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 390,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/11b684cd-09ed-4f50-b36f-d73ae1f15929/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "price_history": [
-    [
-     "2026-12-08",
-     2670
     ]
    ]
   },
@@ -1933,40 +1899,6 @@
     [
      "2026-12-22",
      3050
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amore:4e63bd29-e514-474b-bfe7-dcee4fb1500f",
-   "source": "appfolio",
-   "source_name": "Amore Property Management",
-   "url": "https://amore.appfolio.com/listings/detail/4e63bd29-e514-474b-bfe7-dcee4fb1500f",
-   "title": "Amazing Location Studio Blocks From Alamo Square Park",
-   "address_full": "1700 Golden Gate Avenue #26, San Francisco, CA 94115",
-   "rent": 3200,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 473,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/amore/images/0d795d6a-86bc-4e19-a85f-1587362f0f3e/medium.png",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-17",
-   "price_history": [
-    [
-     "2026-12-17",
-     3200
     ]
    ]
   },
