@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "count": 135,
+ "count": 132,
  "john_building": {
   "v": 2,
   "graded": "2026-12-14",
@@ -349,8 +349,8 @@
    "beds_label": "3BR",
    "days_listed": 2,
    "price_drop": 0,
-   "market_median": 4376,
-   "vs_market": -49,
+   "market_median": 4626,
+   "vs_market": -52,
    "building": {
     "v": 2,
     "graded": "2026-12-23",
@@ -5961,64 +5961,6 @@
    }
   },
   {
-   "id": "appfolio:tenantplanet:0f2c4f1e-b164-4197-8039-8d75132e578f",
-   "source": "appfolio",
-   "source_name": "tenantplanet",
-   "url": "https://tenantplanet.appfolio.com/listings/detail/0f2c4f1e-b164-4197-8039-8d75132e578f",
-   "title": "Condo for Rent in the Mission District - $5000/mo",
-   "address_full": "555 Bartlett St Unit 310, San Francisco, CA 94110",
-   "rent": 5000,
-   "beds": 2,
-   "baths": 2,
-   "sqft": 885,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/tenantplanet/images/48043ba4-3891-4127-a627-126c213a1135/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-03",
-   "beds_label": "2BR",
-   "days_listed": 22,
-   "price_drop": 0,
-   "market_median": 4126,
-   "vs_market": 21,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-17",
-    "parcel": "6569124",
-    "address": "555 BARTLETT ST #201",
-    "nhood": "Mission",
-    "lat": 37.74837254347666,
-    "lon": -122.41903790698323,
-    "grade": "A",
-    "score": 99,
-    "reasons": [
-     "1 building complaints in 3 years (0.2 per 10 units)"
-    ],
-    "units": 59,
-    "built": null,
-    "rentControlLikely": false,
-    "rentControl": "unknown",
-    "rentControlLabel": "Rent control unknown",
-    "complaints3": 1,
-    "openNovs": 0,
-    "bart": "24th St Mission",
-    "bartMin": 7,
-    "muniStops": 11,
-    "flood": null
-   }
-  },
-  {
    "id": "appfolio:thehousingguild:3096ea0b-44f8-48ea-9b14-fbf9c3d06d94",
    "source": "appfolio",
    "source_name": "thehousingguild",
@@ -6191,96 +6133,6 @@
     "bartMin": 21,
     "muniStops": 21,
     "flood": "X"
-   }
-  },
-  {
-   "id": "appfolio:thehousingguild:7087a479-8d1b-41a5-99ad-610b975a21ae",
-   "source": "appfolio",
-   "source_name": "thehousingguild",
-   "url": "https://thehousingguild.appfolio.com/listings/detail/7087a479-8d1b-41a5-99ad-610b975a21ae",
-   "title": "Newly Updated Full-Floor Flat in Central Richmond | 349B 25th Ave",
-   "address_full": "349 25th Ave - B, San Francisco, CA 94121",
-   "rent": 6495,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/ce1fdc0d-b3d1-44d6-9cee-fd1180046075/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "beds_label": "3BR",
-   "days_listed": 17,
-   "price_drop": 0,
-   "market_median": 5126,
-   "vs_market": 27,
-   "building": null
-  },
-  {
-   "id": "appfolio:thehousingguild:f2a926a6-63d6-47fb-8a91-332b2a25a750",
-   "source": "appfolio",
-   "source_name": "thehousingguild",
-   "url": "https://thehousingguild.appfolio.com/listings/detail/f2a926a6-63d6-47fb-8a91-332b2a25a750",
-   "title": "Classic Mission District 2BR/1BA with Updated Eat-In Kitchen — 215 Guerrero Street!",
-   "address_full": "215 Guerrero St - 5, San Francisco, CA 94103",
-   "rent": 5250,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 900,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/57960765-432f-4f36-a1a4-5723e8a020ff/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "beds_label": "2BR",
-   "days_listed": 26,
-   "price_drop": 0,
-   "market_median": 4126,
-   "vs_market": 27,
-   "building": {
-    "v": 2,
-    "graded": "2026-12-14",
-    "parcel": "3546017",
-    "address": "215 GUERRERO ST",
-    "nhood": "Mission",
-    "lat": 37.767737485552736,
-    "lon": -122.42406910695496,
-    "grade": "A",
-    "score": 100,
-    "reasons": [],
-    "units": 6,
-    "built": 1907,
-    "rentControlLikely": true,
-    "rentControl": "likely",
-    "rentControlLabel": "Likely rent-controlled",
-    "complaints3": 0,
-    "openNovs": 0,
-    "bart": "16th St Mission",
-    "bartMin": 8,
-    "muniStops": 8,
-    "flood": null
    }
   },
   {

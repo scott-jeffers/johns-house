@@ -3565,40 +3565,6 @@
    ]
   },
   {
-   "id": "appfolio:tenantplanet:0f2c4f1e-b164-4197-8039-8d75132e578f",
-   "source": "appfolio",
-   "source_name": "tenantplanet",
-   "url": "https://tenantplanet.appfolio.com/listings/detail/0f2c4f1e-b164-4197-8039-8d75132e578f",
-   "title": "Condo for Rent in the Mission District - $5000/mo",
-   "address_full": "555 Bartlett St Unit 310, San Francisco, CA 94110",
-   "rent": 5000,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 885,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/tenantplanet/images/48043ba4-3891-4127-a627-126c213a1135/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-03",
-   "price_history": [
-    [
-     "2026-12-03",
-     5000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:thehousingguild:3096ea0b-44f8-48ea-9b14-fbf9c3d06d94",
    "source": "appfolio",
    "source_name": "thehousingguild",
@@ -3697,74 +3663,6 @@
     [
      "2026-12-08",
      5500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:thehousingguild:7087a479-8d1b-41a5-99ad-610b975a21ae",
-   "source": "appfolio",
-   "source_name": "thehousingguild",
-   "url": "https://thehousingguild.appfolio.com/listings/detail/7087a479-8d1b-41a5-99ad-610b975a21ae",
-   "title": "Newly Updated Full-Floor Flat in Central Richmond | 349B 25th Ave",
-   "address_full": "349 25th Ave - B, San Francisco, CA 94121",
-   "rent": 6495,
-   "beds": 3.0,
-   "baths": 2.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/ce1fdc0d-b3d1-44d6-9cee-fd1180046075/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-08",
-   "price_history": [
-    [
-     "2026-12-08",
-     6495
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:thehousingguild:f2a926a6-63d6-47fb-8a91-332b2a25a750",
-   "source": "appfolio",
-   "source_name": "thehousingguild",
-   "url": "https://thehousingguild.appfolio.com/listings/detail/f2a926a6-63d6-47fb-8a91-332b2a25a750",
-   "title": "Classic Mission District 2BR/1BA with Updated Eat-In Kitchen \u2014 215 Guerrero Street!",
-   "address_full": "215 Guerrero St - 5, San Francisco, CA 94103",
-   "rent": 5250,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 900,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/57960765-432f-4f36-a1a4-5723e8a020ff/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     5250
     ]
    ]
   },
