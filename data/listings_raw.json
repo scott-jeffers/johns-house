@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24",
+ "fetched": "2026-12-25",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1563,40 +1563,6 @@
     [
      "2026-11-29",
      5395
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:ggproperties:ff3c57de-0ac5-4d42-a31a-10df34ff5f21",
-   "source": "appfolio",
-   "source_name": "GG Properties",
-   "url": "https://ggproperties.appfolio.com/listings/detail/ff3c57de-0ac5-4d42-a31a-10df34ff5f21",
-   "title": "Dolores Heights - 2 BR, 1 BA Apartment 927 Sq. Ft. - 3D Virtual Tour, Top Unit Flat, Washer & Dryer",
-   "address_full": "120 San Jose Avenue, Unit 1/2, San Francisco, CA 94110",
-   "rent": 5250,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 927,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/ggproperties/images/18360764-7a15-40b0-a0ab-06b8031aad53/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     5250
     ]
    ]
   },
