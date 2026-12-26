@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25",
+ "fetched": "2026-12-26",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -2313,7 +2313,7 @@
    "beds": 0.0,
    "baths": 1.0,
    "sqft": null,
-   "available": "12/26/26",
+   "available": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "pet_flags": {
     "cats": false,
