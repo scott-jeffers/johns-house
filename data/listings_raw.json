@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1215,6 +1215,74 @@
    ]
   },
   {
+   "id": "appfolio:apg:6beb34a2-434e-47ac-bd4a-1a231294f9cd",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/6beb34a2-434e-47ac-bd4a-1a231294f9cd",
+   "title": "Newer Apartments With Dynamic Roof Deck!",
+   "address_full": "363 6th St, Unit 805, San Francisco, CA 94103",
+   "rent": 5360,
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 960,
+   "available": "1/1/27",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/806800f3-8050-46ea-a10f-a4825561f82c/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     5360
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:apg:1ad814ef-b9b2-41dd-9b62-dae04fe41ffb",
+   "source": "appfolio",
+   "source_name": "Apartment Group (APG)",
+   "url": "https://apg.appfolio.com/listings/detail/1ad814ef-b9b2-41dd-9b62-dae04fe41ffb",
+   "title": "Newer Apartments in the Excelsior with Dynamic Roof Deck!",
+   "address_full": "1830 Alemany Blvd. - 1830 Alemany Blvd., Unit 322, San Francisco, CA 94112",
+   "rent": 3990,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 840,
+   "available": "1/12/27",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": true,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/apg/images/80cffa55-9a13-4a50-b5a8-ebf68a343f21/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     3990
+    ]
+   ]
+  },
+  {
    "id": "appfolio:apg:73c9f7f3-48b1-4ded-97b9-9068cf72ba5c",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1271,7 +1339,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/apg/images/08e64d78-6e73-46f3-9143-f7083493cc59/medium.png",
+   "image": "https://images.cdn.appfolio.com/apg/images/86ec61f2-f4de-4232-b925-858273cda555/medium.png",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-08",
@@ -1865,6 +1933,40 @@
     [
      "2026-12-22",
      3050
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amore:70420aa3-0847-4333-9bd9-082cd624f701",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/70420aa3-0847-4333-9bd9-082cd624f701",
+   "title": "Beautiful 2BR, 1BA in Russian Hill with Brand New Kitchen, Laundry",
+   "address_full": "1165 Francisco Street #7, San Francisco, CA 94109",
+   "rent": 5800,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 1188,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/e489e5f0-9184-4912-bdf6-cdb5b5254d78/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     5800
     ]
    ]
   },
@@ -3311,7 +3413,7 @@
    "beds": 3.0,
    "baths": 3.0,
    "sqft": 2330,
-   "available": "12/27/26",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
