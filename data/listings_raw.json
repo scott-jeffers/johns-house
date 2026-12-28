@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27",
+ "fetched": "2026-12-28",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -1669,6 +1669,36 @@
    ]
   },
   {
+   "id": "appfolio:gordon:f38a9e05-1b02-4db1-9369-c81e4a74aec6",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/f38a9e05-1b02-4db1-9369-c81e4a74aec6",
+   "title": "Spacious Two Bedroom Condo in Potrero Hill - Please Contact for Showing Availability!",
+   "address_full": "415 Arkansas Street, San Francisco, CA 94107",
+   "rent": 5950,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1159,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/d9ff10e0-59af-4560-a92e-41796dd65047/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-28",
+   "price_history": [
+    [
+     "2026-12-28",
+     5950
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gordon:aa5d126b-ef5b-4dc5-aeb3-9ad895913eaa",
    "source": "appfolio",
    "source_name": "Gordon Property Management",
@@ -1933,6 +1963,40 @@
     [
      "2026-12-22",
      3050
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:amore:b39dafb2-6d88-45ae-b12c-35244a8cdd1f",
+   "source": "appfolio",
+   "source_name": "Amore Property Management",
+   "url": "https://amore.appfolio.com/listings/detail/b39dafb2-6d88-45ae-b12c-35244a8cdd1f",
+   "title": "Top Floor, Amazing Location 1BR Blocks from Mission Dolores, Castro",
+   "address_full": "3538 18th Street #7, San Francisco, CA 94110",
+   "rent": 3800,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 700,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/amore/images/ce187dd6-f318-4fec-8eec-6629f3e3f8aa/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-17",
+   "price_history": [
+    [
+     "2026-12-17",
+     3800
     ]
    ]
   },
@@ -2351,7 +2415,7 @@
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 300,
-   "available": "NOW",
+   "available": "1/1/27",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -3025,7 +3089,7 @@
     "outdoor": true,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/ebaa0547-82f8-4803-a4e5-a45e0bf45fbf/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/0051bf3c-9281-4eb0-ab24-afdb0762cd58/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-30",
@@ -3591,6 +3655,40 @@
     [
      "2026-11-30",
      2400
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:peakrealtygroup:ab77486d-ed7e-4696-8a8c-f8992f7b9bfb",
+   "source": "appfolio",
+   "source_name": "peakrealtygroup",
+   "url": "https://peakrealtygroup.appfolio.com/listings/detail/ab77486d-ed7e-4696-8a8c-f8992f7b9bfb",
+   "title": "Exceptional Oversized 1 Bedroom with Luxury Finishes in the Heart of the Marina",
+   "address_full": "3655 Broderick Street, Unit 105, San Francisco, CA 94123",
+   "rent": 5600,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 1089,
+   "available": "NOW",
+   "pets": "Cats allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": null,
+    "large_dogs": null
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/peakrealtygroup/images/bb525fe8-f32e-4b1d-b3b5-5fb6960aeca7/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-28",
+   "price_history": [
+    [
+     "2026-12-28",
+     5600
     ]
    ]
   },
