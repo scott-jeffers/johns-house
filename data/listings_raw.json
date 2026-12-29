@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28",
+ "fetched": "2026-12-29",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -913,40 +913,6 @@
    ]
   },
   {
-   "id": "appfolio:amsires:3e14588b-8aa4-4157-bd9d-a1f3a0267393",
-   "source": "appfolio",
-   "source_name": "AMSI",
-   "url": "https://amsires.appfolio.com/listings/detail/3e14588b-8aa4-4157-bd9d-a1f3a0267393",
-   "title": "Charming 1-Bedroom Garden-View Retreat in Midtown Terrace! Laundry!",
-   "address_full": "109 Marview Way , A, San Francisco, CA 94131",
-   "rent": 2995,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "1/1/27",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": true,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/amsires/images/8bfac877-aaa4-45f0-b96c-acc6989e5033/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-05",
-   "price_history": [
-    [
-     "2026-12-05",
-     2995
-    ]
-   ]
-  },
-  {
    "id": "appfolio:amsires:bf99dab8-515f-4ea5-8340-41de18d89fe3",
    "source": "appfolio",
    "source_name": "AMSI",
@@ -1057,7 +1023,7 @@
    "source": "appfolio",
    "source_name": "AMSI",
    "url": "https://amsires.appfolio.com/listings/detail/123bd5d1-e51c-4b15-b079-b3f28fdb4898",
-   "title": "Panoramic views of San Francisco Bay and GG Bridge. Remodeled Gourmet Kitchen w/updated baths, jacuzzi tub and parking!",
+   "title": "New Year, New Pad! Panoramic views of San Francisco Bay and GG Bridge. Fully emodeled Gourmet Kitchen w/updated baths, jacuzzi tub and parki",
    "address_full": "47 Grenard Terrace, San Francisco, CA 94109",
    "rent": 9499,
    "beds": 2.0,
@@ -1419,6 +1385,44 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/6cf5af90-22c6-492b-b476-f97a35ae9a76",
+   "title": "Spacious 1,800 SQFT Potrero Hill Loft | 2-Bedroom | Private Garage & In-Unit Laundry!",
+   "address_full": "2111 26th Street #101, San Francisco, CA 94107",
+   "rent": 5195,
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": 1800,
+   "available": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": true,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d65ce562-92e2-47fb-841f-96dfadc85ad1/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-29",
+   "price_history": [
+    [
+     "2026-11-29",
+     5395
+    ],
+    [
+     "2026-12-29",
+     5195
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1601,40 +1605,6 @@
    ]
   },
   {
-   "id": "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/6cf5af90-22c6-492b-b476-f97a35ae9a76",
-   "title": "Spacious 1,800 SQFT Potrero Hill Loft | 2-Bedroom | Private Garage & In-Unit Laundry!",
-   "address_full": "2111 26th Street #101, San Francisco, CA 94107",
-   "rent": 5395,
-   "beds": 2.0,
-   "baths": 1.5,
-   "sqft": 1800,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "in-unit"
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/d65ce562-92e2-47fb-841f-96dfadc85ad1/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     5395
-    ]
-   ]
-  },
-  {
    "id": "appfolio:ggproperties:27c6b367-6f5c-4d60-8f4d-dcca375c6597",
    "source": "appfolio",
    "source_name": "GG Properties",
@@ -1669,36 +1639,6 @@
    ]
   },
   {
-   "id": "appfolio:gordon:f38a9e05-1b02-4db1-9369-c81e4a74aec6",
-   "source": "appfolio",
-   "source_name": "Gordon Property Management",
-   "url": "https://gordon.appfolio.com/listings/detail/f38a9e05-1b02-4db1-9369-c81e4a74aec6",
-   "title": "Spacious Two Bedroom Condo in Potrero Hill - Please Contact for Showing Availability!",
-   "address_full": "415 Arkansas Street, San Francisco, CA 94107",
-   "rent": 5950,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1159,
-   "available": "NOW",
-   "pets": null,
-   "pet_flags": null,
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/gordon/images/d9ff10e0-59af-4560-a92e-41796dd65047/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-28",
-   "price_history": [
-    [
-     "2026-12-28",
-     5950
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gordon:aa5d126b-ef5b-4dc5-aeb3-9ad895913eaa",
    "source": "appfolio",
    "source_name": "Gordon Property Management",
@@ -1725,6 +1665,36 @@
     [
      "2026-12-18",
      7800
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gordon:f38a9e05-1b02-4db1-9369-c81e4a74aec6",
+   "source": "appfolio",
+   "source_name": "Gordon Property Management",
+   "url": "https://gordon.appfolio.com/listings/detail/f38a9e05-1b02-4db1-9369-c81e4a74aec6",
+   "title": "Spacious Two Bedroom Condo in Potrero Hill - Please Contact for Showing Availability!",
+   "address_full": "415 Arkansas Street, San Francisco, CA 94107",
+   "rent": 5950,
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1159,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gordon/images/d9ff10e0-59af-4560-a92e-41796dd65047/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-28",
+   "price_history": [
+    [
+     "2026-12-28",
+     5950
     ]
    ]
   },
@@ -1793,6 +1763,36 @@
     [
      "2026-12-10",
      4500
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:vestaassetmgmt:6f864323-66fe-46ab-b843-b34d55622da5",
+   "source": "appfolio",
+   "source_name": "Vesta Asset Management",
+   "url": "https://vestaassetmgmt.appfolio.com/listings/detail/6f864323-66fe-46ab-b843-b34d55622da5",
+   "title": "Spacious San Francisco Charm in the Heart of the Richmond District",
+   "address_full": "559 26th Avenue, San Francisco, CA 94121",
+   "rent": 5100,
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 1115,
+   "available": "NOW",
+   "pets": null,
+   "pet_flags": null,
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "in-unit"
+   },
+   "image": "https://images.cdn.appfolio.com/vestaassetmgmt/images/1b3c03b6-5618-4160-9397-3dae87f04103/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-29",
+   "price_history": [
+    [
+     "2026-12-29",
+     5100
     ]
    ]
   },
@@ -1997,40 +1997,6 @@
     [
      "2026-12-17",
      3800
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:amore:70420aa3-0847-4333-9bd9-082cd624f701",
-   "source": "appfolio",
-   "source_name": "Amore Property Management",
-   "url": "https://amore.appfolio.com/listings/detail/70420aa3-0847-4333-9bd9-082cd624f701",
-   "title": "Beautiful 2BR, 1BA in Russian Hill with Brand New Kitchen, Laundry",
-   "address_full": "1165 Francisco Street #7, San Francisco, CA 94109",
-   "rent": 5800,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": 1188,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/amore/images/e489e5f0-9184-4912-bdf6-cdb5b5254d78/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-27",
-   "price_history": [
-    [
-     "2026-12-27",
-     5800
     ]
    ]
   },
@@ -2469,40 +2435,6 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:2a8d9821-1a4c-4f43-b6ad-8a3ebd78f221",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/2a8d9821-1a4c-4f43-b6ad-8a3ebd78f221",
-   "title": "Victorian Studio | Shared Laundry On-Site & Elevator in Bldg | Lower Nob Hill",
-   "address_full": "839 Jones Street, #11, San Francisco, CA 94109",
-   "rent": 2595,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/57296f24-8ee8-45d0-8592-ce4ddb536cc5/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-23",
-   "price_history": [
-    [
-     "2026-12-23",
-     2595
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:fb3b1828-66cf-405d-ab29-656b98e3f7d8",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2577,7 +2509,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/d768ce09-718a-4557-b222-f3e9149f405c",
    "title": "Gorgeous NOPA 3 Bedroom w/ Laundry On-site",
    "address_full": "518 Lyon Street, San Francisco, CA 94117",
-   "rent": 6795,
+   "rent": 6495,
    "beds": 3.0,
    "baths": 1.0,
    "sqft": 993,
@@ -2601,40 +2533,10 @@
     [
      "2026-12-15",
      6795
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:gaetanirealestate:ed3b6b87-97d6-4724-98c0-363e7d7b10f7",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/ed3b6b87-97d6-4724-98c0-363e7d7b10f7",
-   "title": "Charming Studio w/ Laundry On-Site in Lower Nob Hill!",
-   "address_full": "1167 Bush St., Unit# 204, San Francisco, CA 94109",
-   "rent": 2895,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/b196c3ca-03c6-4356-b545-423b8aa3a2d9/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-17",
-   "price_history": [
+    ],
     [
-     "2026-12-17",
-     2895
+     "2026-12-29",
+     6495
     ]
    ]
   },
@@ -2847,48 +2749,6 @@
    ]
   },
   {
-   "id": "appfolio:gaetanirealestate:0f6975d2-f3d0-49f9-bcc2-386da93c011d",
-   "source": "appfolio",
-   "source_name": "gaetanirealestate",
-   "url": "https://gaetanirealestate.appfolio.com/listings/detail/0f6975d2-f3d0-49f9-bcc2-386da93c011d",
-   "title": "Freshly Painted & Clean One Bedroom Near Polk Street! Laundry On-Site & Parking Included!",
-   "address_full": "1730 Sacramento Street, 07, San Francisco, CA 94109",
-   "rent": 4095,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 452,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": true,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/acb878ad-5ccf-4f3f-87e0-8f4be17282e5/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-04",
-   "price_history": [
-    [
-     "2026-12-04",
-     4595
-    ],
-    [
-     "2026-12-15",
-     4395
-    ],
-    [
-     "2026-12-22",
-     4095
-    ]
-   ]
-  },
-  {
    "id": "appfolio:gaetanirealestate:40673488-6fe2-4273-9a00-bbf91a8b6320",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -2929,7 +2789,7 @@
    "url": "https://gaetanirealestate.appfolio.com/listings/detail/fbc24d1b-4b24-435f-bab0-2f73c8586b66",
    "title": "Newly Renovated One-Bedroom w/ Laundry On-Site | SOMA",
    "address_full": "906 Howard, Unit #502, San Francisco, CA 94103",
-   "rent": 3395,
+   "rent": 3250,
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 584,
@@ -2961,6 +2821,10 @@
     [
      "2026-12-15",
      3395
+    ],
+    [
+     "2026-12-29",
+     3250
     ]
    ]
   },
@@ -3335,6 +3199,40 @@
    ]
   },
   {
+   "id": "appfolio:lkjrealty:68eb852e-e704-4cc0-9a0c-192f3dec4d10",
+   "source": "appfolio",
+   "source_name": "lkjrealty",
+   "url": "https://lkjrealty.appfolio.com/listings/detail/68eb852e-e704-4cc0-9a0c-192f3dec4d10",
+   "title": "Charming Sunny Studio w/Updated Kitchen",
+   "address_full": "2300 N Point St Apt 203, San Francisco, CA 94123-1439",
+   "rent": 3000,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "1/20/27",
+   "pets": "Cats allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": null,
+    "large_dogs": null
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/lkjrealty/images/d500ca38-72a7-4801-bc06-6ce6fb063773/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-29",
+   "price_history": [
+    [
+     "2026-12-29",
+     3000
+    ]
+   ]
+  },
+  {
    "id": "appfolio:lkjrealty:617e238c-fd95-4d5c-a584-d06b66afef17",
    "source": "appfolio",
    "source_name": "lkjrealty",
@@ -3507,7 +3405,7 @@
    "url": "https://morleyfredericks.appfolio.com/listings/detail/f6d4a90f-31a4-4c8d-8d9d-eb1a843f4997",
    "title": "Furnished Efficiency Studios in Union Square | Utilities Included | Flexible Leases",
    "address_full": "225 Ellis - 16, San Francisco, CA 94102",
-   "rent": 1195,
+   "rent": 1350,
    "beds": 0.0,
    "baths": 0.0,
    "sqft": 250,
@@ -3527,6 +3425,10 @@
     [
      "2026-11-30",
      1195
+    ],
+    [
+     "2026-12-29",
+     1350
     ]
    ]
   },
@@ -3537,7 +3439,7 @@
    "url": "https://morleyfredericks.appfolio.com/listings/detail/32ee9276-b7ef-4830-b000-a66a409a0a75",
    "title": "Furnished Efficiency Studios in Union Square | Utilities Included | Flexible Leases",
    "address_full": "225 Ellis - 06, San Francisco, CA 94102",
-   "rent": 1195,
+   "rent": 1350,
    "beds": 0.0,
    "baths": 0.0,
    "sqft": 250,
@@ -3557,6 +3459,10 @@
     [
      "2026-11-30",
      1195
+    ],
+    [
+     "2026-12-29",
+     1350
     ]
    ]
   },
@@ -3567,7 +3473,7 @@
    "url": "https://morleyfredericks.appfolio.com/listings/detail/c6afc617-4026-41a9-b9bd-6075e7e30251",
    "title": "Furnished Efficiency Studios in Union Square | Utilities Included | Flexible Leases",
    "address_full": "225 Ellis - 05, San Francisco, CA 94102",
-   "rent": 1195,
+   "rent": 1350,
    "beds": 0.0,
    "baths": 0.0,
    "sqft": 250,
@@ -3587,6 +3493,10 @@
     [
      "2026-11-30",
      1195
+    ],
+    [
+     "2026-12-29",
+     1350
     ]
    ]
   },
@@ -3655,40 +3565,6 @@
     [
      "2026-11-30",
      2400
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:peakrealtygroup:ab77486d-ed7e-4696-8a8c-f8992f7b9bfb",
-   "source": "appfolio",
-   "source_name": "peakrealtygroup",
-   "url": "https://peakrealtygroup.appfolio.com/listings/detail/ab77486d-ed7e-4696-8a8c-f8992f7b9bfb",
-   "title": "Exceptional Oversized 1 Bedroom with Luxury Finishes in the Heart of the Marina",
-   "address_full": "3655 Broderick Street, Unit 105, San Francisco, CA 94123",
-   "rent": 5600,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 1089,
-   "available": "NOW",
-   "pets": "Cats allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": null,
-    "large_dogs": null
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/peakrealtygroup/images/bb525fe8-f32e-4b1d-b3b5-5fb6960aeca7/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-28",
-   "price_history": [
-    [
-     "2026-12-28",
-     5600
     ]
    ]
   },
@@ -3889,7 +3765,7 @@
     "outdoor": null,
     "laundry": "in-unit"
    },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/e9588e64-899f-415b-bb60-e954691e8188/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/55d58a35-038e-40f3-a390-468c14af9b83/medium.jpeg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-11-29",
@@ -4027,44 +3903,36 @@
    ]
   },
   {
-   "id": "appfolio:thehousingguild:2d649992-3766-45c4-b54a-62b7ae1eaaff",
+   "id": "appfolio:valstockmanagement:b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
    "source": "appfolio",
-   "source_name": "thehousingguild",
-   "url": "https://thehousingguild.appfolio.com/listings/detail/2d649992-3766-45c4-b54a-62b7ae1eaaff",
-   "title": "Stunning Top-Floor Penthouse with Sweeping City Views!!!",
-   "address_full": "750 Van Ness Ave #1304 , San Francisco, CA 94102",
-   "rent": 5695,
-   "beds": 2.0,
-   "baths": 2.0,
-   "sqft": 1075,
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
+   "title": "Newly Renovated One-Bedroom w/AC in the heart of SF",
+   "address_full": "2330 1/2 Taylor Street, Unit F, San Francisco, CA 94133",
+   "rent": 5100,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 725,
    "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
+   "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
    },
    "features": {
-    "parking": true,
+    "parking": null,
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/9e10fc5e-b17c-45fd-986d-5162079af035/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/f63dbe67-1565-4026-91f3-816531a009b5/medium.jpg",
    "affordable": false,
    "income_note": null,
-   "first_seen": "2026-11-29",
+   "first_seen": "2026-11-30",
    "price_history": [
     [
-     "2026-11-29",
-     5995
-    ],
-    [
-     "2026-12-01",
-     5850
-    ],
-    [
-     "2026-12-09",
-     5695
+     "2026-11-30",
+     5100
     ]
    ]
   },
@@ -4099,40 +3967,6 @@
     [
      "2026-12-22",
      6500
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:valstockmanagement:b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/b19fa4f4-dfbb-4149-b696-32deb8e8bb9d",
-   "title": "Newly Renovated One-Bedroom w/AC in the heart of SF",
-   "address_full": "2330 1/2 Taylor Street, Unit F, San Francisco, CA 94133",
-   "rent": 5100,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 725,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/f63dbe67-1565-4026-91f3-816531a009b5/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     5100
     ]
    ]
   },
@@ -4309,7 +4143,7 @@
    "url": "https://valstockmanagement.appfolio.com/listings/detail/0649397b-7bef-4c8e-ad5c-5a586e5fa733",
    "title": "Modern Corner Room w/Private Bath in Chinatown/ North Beach!!!",
    "address_full": "1362 Powell Street, Unit 04, San Francisco, CA 94133",
-   "rent": 1750,
+   "rent": 1950,
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 120,
@@ -4333,6 +4167,10 @@
     [
      "2026-12-24",
      1750
+    ],
+    [
+     "2026-12-29",
+     1950
     ]
    ]
   },
@@ -4371,40 +4209,6 @@
    ]
   },
   {
-   "id": "appfolio:valstockmanagement:5f1349af-0f8d-49e1-8be6-28d111ab6dd8",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/5f1349af-0f8d-49e1-8be6-28d111ab6dd8",
-   "title": "Bay Window | Newly Renovated Room | WALK SCORE OF 99!",
-   "address_full": "1362 Powell Street, Unit 19, San Francisco, CA 94133",
-   "rent": 1400,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 100,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/32dd64ee-948b-4601-a7eb-bc6572d4fadd/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-24",
-   "price_history": [
-    [
-     "2026-12-24",
-     1400
-    ]
-   ]
-  },
-  {
    "id": "appfolio:valstockmanagement:1dd7850f-5702-46d6-83ab-4cc5de65fb14",
    "source": "appfolio",
    "source_name": "valstockmanagement",
@@ -4435,6 +4239,40 @@
     [
      "2026-11-30",
      1345
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:5f1349af-0f8d-49e1-8be6-28d111ab6dd8",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/5f1349af-0f8d-49e1-8be6-28d111ab6dd8",
+   "title": "Bay Window | Newly Renovated Room | WALK SCORE OF 99!",
+   "address_full": "1362 Powell Street, Unit 19, San Francisco, CA 94133",
+   "rent": 1400,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 100,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/32dd64ee-948b-4601-a7eb-bc6572d4fadd/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-24",
+   "price_history": [
+    [
+     "2026-12-24",
+     1400
     ]
    ]
   },
@@ -4473,40 +4311,6 @@
    ]
   },
   {
-   "id": "appfolio:valstockmanagement:843fa4df-3b3f-4e60-88c7-2188d49f62a9",
-   "source": "appfolio",
-   "source_name": "valstockmanagement",
-   "url": "https://valstockmanagement.appfolio.com/listings/detail/843fa4df-3b3f-4e60-88c7-2188d49f62a9",
-   "title": "Newly Remodeled room with bay window in the Heart of North Beach/ Chinatown",
-   "address_full": "1362 Powell Street, Unit 33, San Francisco, CA 94133",
-   "rent": 1400,
-   "beds": 0.0,
-   "baths": 0.0,
-   "sqft": 100,
-   "available": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": true
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/44fd92a5-2652-4bdc-9eb7-503b8b04539e/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     1400
-    ]
-   ]
-  },
-  {
    "id": "appfolio:valstockmanagement:ccb1d71c-50d3-4f1a-8476-4ed4646eba74",
    "source": "appfolio",
    "source_name": "valstockmanagement",
@@ -4537,6 +4341,40 @@
     [
      "2026-12-22",
      1450
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:valstockmanagement:843fa4df-3b3f-4e60-88c7-2188d49f62a9",
+   "source": "appfolio",
+   "source_name": "valstockmanagement",
+   "url": "https://valstockmanagement.appfolio.com/listings/detail/843fa4df-3b3f-4e60-88c7-2188d49f62a9",
+   "title": "Newly Remodeled room with bay window in the Heart of North Beach/ Chinatown",
+   "address_full": "1362 Powell Street, Unit 33, San Francisco, CA 94133",
+   "rent": 1400,
+   "beds": 0.0,
+   "baths": 0.0,
+   "sqft": 100,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/valstockmanagement/images/44fd92a5-2652-4bdc-9eb7-503b8b04539e/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-11-30",
+   "price_history": [
+    [
+     "2026-11-30",
+     1400
     ]
    ]
   },
