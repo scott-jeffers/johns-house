@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LJEZREA5:Studio",
@@ -773,7 +773,7 @@
     "outdoor": null,
     "laundry": null
    },
-   "image": "https://images.cdn.appfolio.com/amsires/images/a517a788-c4a8-4bca-ac53-18cb76203fd2/medium.jpg",
+   "image": "https://images.cdn.appfolio.com/amsires/images/496ad56c-2603-4c1f-89c7-1392a9af708e/medium.jpg",
    "affordable": false,
    "income_note": null,
    "first_seen": "2026-12-22",
@@ -890,9 +890,9 @@
    "baths": 3.5,
    "sqft": 3973,
    "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
+   "pets": "Cats allowed, Dogs not allowed",
    "pet_flags": {
-    "cats": false,
+    "cats": true,
     "dogs": false,
     "large_dogs": false
    },
@@ -2435,6 +2435,74 @@
    ]
   },
   {
+   "id": "appfolio:gaetanirealestate:52f0c4dc-bc5d-4101-a90a-3301bb2cd463",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/52f0c4dc-bc5d-4101-a90a-3301bb2cd463",
+   "title": "Beautiful Marina 1 Bedroom Condo w/ Amazing Views, Laundry On-Site, Parking & Storage Included \u2013 Steps from Marina Green!",
+   "address_full": "3835 Scott Street #302 , San Francisco, CA 94123",
+   "rent": 5795,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/f9c1294e-88fd-4fbc-b981-3a1062dd5299/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-30",
+   "price_history": [
+    [
+     "2026-12-30",
+     5795
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:gaetanirealestate:c409988a-d4e1-4680-a6d5-cc0cb1287a8c",
+   "source": "appfolio",
+   "source_name": "gaetanirealestate",
+   "url": "https://gaetanirealestate.appfolio.com/listings/detail/c409988a-d4e1-4680-a6d5-cc0cb1287a8c",
+   "title": "Spacious Top Floor Marina 1BR w/ Hardwood Floors & Walk-In-Closet!",
+   "address_full": "3655 Fillmore Street, Unit #11, San Francisco, CA 94123",
+   "rent": 5795,
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 1043,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/gaetanirealestate/images/35dc0f6b-279e-4997-9b14-850c0821f438/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-30",
+   "price_history": [
+    [
+     "2026-12-30",
+     5795
+    ]
+   ]
+  },
+  {
    "id": "appfolio:gaetanirealestate:fb3b1828-66cf-405d-ab29-656b98e3f7d8",
    "source": "appfolio",
    "source_name": "gaetanirealestate",
@@ -3535,40 +3603,6 @@
    ]
   },
   {
-   "id": "appfolio:padillaproperties:f1ef3620-fbc7-4833-b571-59c328a07493",
-   "source": "appfolio",
-   "source_name": "padillaproperties",
-   "url": "https://padillaproperties.appfolio.com/listings/detail/f1ef3620-fbc7-4833-b571-59c328a07493",
-   "title": "",
-   "address_full": "973 Haight ST, #2, San Francisco, CA 94117",
-   "rent": 2400,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/padillaproperties/images/099686c2-7327-405c-a319-45edbecd49c7/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-30",
-   "price_history": [
-    [
-     "2026-11-30",
-     2400
-    ]
-   ]
-  },
-  {
    "id": "appfolio:ralstonmgmt:016eb823-57f7-4990-a5ea-a3ecb6c0486f",
    "source": "appfolio",
    "source_name": "ralstonmgmt",
@@ -3857,48 +3891,6 @@
     [
      "2026-12-10",
      2985
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:thehousingguild:b9f1a85f-f46d-431f-8a6b-dcd32599b98d",
-   "source": "appfolio",
-   "source_name": "thehousingguild",
-   "url": "https://thehousingguild.appfolio.com/listings/detail/b9f1a85f-f46d-431f-8a6b-dcd32599b98d",
-   "title": "ADORABLE, TOP FLOOR NOB HILL ONE BEDROOM!!!",
-   "address_full": "1332 California St - 10, San Francisco, CA 94109",
-   "rent": 3550,
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": "building"
-   },
-   "image": "https://images.cdn.appfolio.com/thehousingguild/images/ed1212ee-9932-49d2-8423-6f0139d3b80e/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-11-29",
-   "price_history": [
-    [
-     "2026-11-29",
-     3850
-    ],
-    [
-     "2026-12-01",
-     3650
-    ],
-    [
-     "2026-12-18",
-     3550
     ]
    ]
   },
