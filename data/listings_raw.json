@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "listings": [
   {
    "id": "dahlia:a0W7y00000LqaPtEAJ:Studio",
@@ -958,7 +958,7 @@
    "beds": 1.0,
    "baths": 1.5,
    "sqft": 1100,
-   "available": "1/1/27",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -1056,7 +1056,7 @@
    "beds": 3.0,
    "baths": 2.0,
    "sqft": 1500,
-   "available": "1/1/27",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -1128,7 +1128,7 @@
    "beds": 2.0,
    "baths": 2.0,
    "sqft": 1250,
-   "available": "1/1/27",
+   "available": "NOW",
    "pets": "Cats allowed, Dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1348,40 +1348,6 @@
    ]
   },
   {
-   "id": "appfolio:apg:dfdbb701-0973-4a7c-951f-254334e75adf",
-   "source": "appfolio",
-   "source_name": "Apartment Group (APG)",
-   "url": "https://apg.appfolio.com/listings/detail/dfdbb701-0973-4a7c-951f-254334e75adf",
-   "title": "Newer Studios with Outdoor Amenities!",
-   "address_full": "345 6th St, Unit 801, San Francisco, CA 94103",
-   "rent": 2830,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 430,
-   "available": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": true,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/apg/images/24bb91c2-aa77-4b2e-8647-c6282f4ad8a5/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-31",
-   "price_history": [
-    [
-     "2026-12-31",
-     2830
-    ]
-   ]
-  },
-  {
    "id": "appfolio:apg:6beb34a2-434e-47ac-bd4a-1a231294f9cd",
    "source": "appfolio",
    "source_name": "Apartment Group (APG)",
@@ -1392,7 +1358,7 @@
    "beds": 3.0,
    "baths": 2.0,
    "sqft": 960,
-   "available": "1/1/27",
+   "available": "NOW",
    "pets": "Cats allowed, Small dogs allowed",
    "pet_flags": {
     "cats": true,
@@ -1518,6 +1484,40 @@
    ]
   },
   {
+   "id": "appfolio:chandlerproperties:0cc239ad-4b08-4f5c-940c-3777b1222ec6",
+   "source": "appfolio",
+   "source_name": "Chandler Properties",
+   "url": "https://chandlerproperties.appfolio.com/listings/detail/0cc239ad-4b08-4f5c-940c-3777b1222ec6",
+   "title": "Modern Top-Floor Studio in the Heart of Hayes Valley",
+   "address_full": "207 Gough Street, #53, San Francisco, CA 94102-5961",
+   "rent": 3500,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/0f095ab1-7c83-4e9e-9a20-0f1f82d494e8/medium.jpg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2026-12-22",
+   "price_history": [
+    [
+     "2026-12-22",
+     3500
+    ]
+   ]
+  },
+  {
    "id": "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1598,40 +1598,6 @@
    ]
   },
   {
-   "id": "appfolio:chandlerproperties:0cc239ad-4b08-4f5c-940c-3777b1222ec6",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/0cc239ad-4b08-4f5c-940c-3777b1222ec6",
-   "title": "Modern Top-Floor Studio in the Heart of Hayes Valley",
-   "address_full": "207 Gough Street, #53, San Francisco, CA 94102-5961",
-   "rent": 3500,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/0f095ab1-7c83-4e9e-9a20-0f1f82d494e8/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-22",
-   "price_history": [
-    [
-     "2026-12-22",
-     3500
-    ]
-   ]
-  },
-  {
    "id": "appfolio:chandlerproperties:e77bd778-0533-4339-abe5-4154e95e5a97",
    "source": "appfolio",
    "source_name": "Chandler Properties",
@@ -1662,40 +1628,6 @@
     [
      "2026-12-18",
      1925
-    ]
-   ]
-  },
-  {
-   "id": "appfolio:chandlerproperties:e8b24d56-e21d-496c-80e0-4de922af6ae1",
-   "source": "appfolio",
-   "source_name": "Chandler Properties",
-   "url": "https://chandlerproperties.appfolio.com/listings/detail/e8b24d56-e21d-496c-80e0-4de922af6ae1",
-   "title": "Top Floor, Charming 2-Bedroom Apartment in SOMA",
-   "address_full": "43 McCoppin Street, #43, San Francisco, CA 94103",
-   "rent": 3695,
-   "beds": 2.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "pet_flags": {
-    "cats": false,
-    "dogs": false,
-    "large_dogs": false
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/chandlerproperties/images/0fbac36d-a4f5-434f-b03c-c795344fa75b/medium.jpg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-17",
-   "price_history": [
-    [
-     "2026-12-17",
-     3695
     ]
    ]
   },
@@ -2442,7 +2374,7 @@
    "beds": 0.0,
    "baths": 1.0,
    "sqft": 300,
-   "available": "1/1/27",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -2472,7 +2404,7 @@
    "beds": 1.0,
    "baths": 1.0,
    "sqft": 650,
-   "available": "1/1/27",
+   "available": "NOW",
    "pets": null,
    "pet_flags": null,
    "features": {
@@ -3290,40 +3222,6 @@
    ]
   },
   {
-   "id": "appfolio:lkjrealty:68eb852e-e704-4cc0-9a0c-192f3dec4d10",
-   "source": "appfolio",
-   "source_name": "lkjrealty",
-   "url": "https://lkjrealty.appfolio.com/listings/detail/68eb852e-e704-4cc0-9a0c-192f3dec4d10",
-   "title": "Charming Sunny Studio w/Updated Kitchen",
-   "address_full": "2300 N Point St Apt 203, San Francisco, CA 94123-1439",
-   "rent": 3000,
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": null,
-   "available": "1/20/27",
-   "pets": "Cats allowed",
-   "pet_flags": {
-    "cats": true,
-    "dogs": null,
-    "large_dogs": null
-   },
-   "features": {
-    "parking": null,
-    "outdoor": null,
-    "laundry": null
-   },
-   "image": "https://images.cdn.appfolio.com/lkjrealty/images/d500ca38-72a7-4801-bc06-6ce6fb063773/medium.jpeg",
-   "affordable": false,
-   "income_note": null,
-   "first_seen": "2026-12-29",
-   "price_history": [
-    [
-     "2026-12-29",
-     3000
-    ]
-   ]
-  },
-  {
    "id": "appfolio:lkjrealty:617e238c-fd95-4d5c-a584-d06b66afef17",
    "source": "appfolio",
    "source_name": "lkjrealty",
@@ -3694,6 +3592,74 @@
     [
      "2026-12-04",
      10000
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:thehousingguild:3ffc5205-be59-40dd-8e08-4dd49d070d64",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/3ffc5205-be59-40dd-8e08-4dd49d070d64",
+   "title": "Stunning 3-Level, 4BR/3BA Home + Bonus Room & Solar in Bernal Heights!",
+   "address_full": "106 Gates St, San Francisco, CA 94110",
+   "rent": 9900,
+   "beds": 4.0,
+   "baths": 3.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "pet_flags": {
+    "cats": true,
+    "dogs": true,
+    "large_dogs": true
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": null
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/ff10cdbc-af6f-4c80-931a-49ffa3090974/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2027-01-01",
+   "price_history": [
+    [
+     "2027-01-01",
+     9900
+    ]
+   ]
+  },
+  {
+   "id": "appfolio:thehousingguild:ae1ee2ca-396b-4105-88b2-42f5b3ee7dc5",
+   "source": "appfolio",
+   "source_name": "thehousingguild",
+   "url": "https://thehousingguild.appfolio.com/listings/detail/ae1ee2ca-396b-4105-88b2-42f5b3ee7dc5",
+   "title": "Bright Nob Hill Studio | Updated Kitchen, Large Walk-In Closet & Laundry!!!",
+   "address_full": "1345 Taylor St. - #9, San Francisco, CA 94108",
+   "rent": 2200,
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "NOW",
+   "pets": "Cats not allowed, Dogs not allowed",
+   "pet_flags": {
+    "cats": false,
+    "dogs": false,
+    "large_dogs": false
+   },
+   "features": {
+    "parking": null,
+    "outdoor": null,
+    "laundry": "building"
+   },
+   "image": "https://images.cdn.appfolio.com/thehousingguild/images/c1f8f694-b262-45ce-a37d-4d7a475b7caf/medium.jpeg",
+   "affordable": false,
+   "income_note": null,
+   "first_seen": "2027-01-01",
+   "price_history": [
+    [
+     "2027-01-01",
+     2200
     ]
    ]
   },
